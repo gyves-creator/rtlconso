@@ -194,7 +194,7 @@ def page(titre, contenu, description="", canonique="/", extra_head="", actif="",
     <p>{e(SITE['nom'])} est un site d'information indépendant sur la consommation, sans lien avec le groupe RTL. Nos articles ne remplacent pas un conseil juridique personnalisé.</p></div>
     <nav><strong>Actualité</strong>{nav.replace('<a href="/conseils"', '<a hidden href="/conseils"')}</nav>
     <nav><strong>Conseils</strong>{pied_guides}</nav>
-    <nav><strong>Le site</strong><a href="/a-propos">Qui sommes-nous</a><a href="/charte-editoriale">Charte éditoriale</a><a href="/contact">Contact</a><a href="{SITE.get('url_mentions', '/mentions-legales')}">Mentions légales</a><a href="{SITE.get('url_confidentialite', '/politique-de-confidentialite')}">Confidentialité et cookies</a><a href="/conditions-generales-dutilisation">Conditions d'utilisation</a><a href="/newsletter">Newsletter</a><a href="/rss.xml">Flux RSS</a></nav>
+    <nav><strong>Le site</strong><a href="/a-propos">Qui sommes-nous</a><a href="/charte-editoriale">Charte éditoriale</a><a href="/contact">Contact</a><a href="{SITE.get('url_mentions', '/mentions-legales')}">Mentions légales</a><a href="{SITE.get('url_confidentialite', '/politique-de-confidentialite')}">Confidentialité et cookies</a><a href="/conditions-generales-dutilisation">Conditions d'utilisation</a>{'<a href="/newsletter">Newsletter</a>' if NL.get("formulaire") else ""}<a href="/rss.xml">Flux RSS</a></nav>
   </div>
   <p class="copyright">© 2023-{maintenant().year} {e(SITE['nom'])}. Photos : Wikimedia Commons (licences libres).</p>
 </footer>

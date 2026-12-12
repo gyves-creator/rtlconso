@@ -1,8 +1,9 @@
 name: Newsletter
 
 on:
-  schedule:
-    - cron: "7 6 * * 1"     # chaque lundi à 7h07, heure de Paris en hiver (8h07 en été)
+  # Newsletter désactivée pour le moment. Pour la réactiver : remettre les deux lignes ci-dessous (sans #).
+  # schedule:
+  #   - cron: "7 6 * * 1"     # chaque lundi à 7h07, heure de Paris en hiver
   workflow_dispatch:
     inputs:
       mode:
