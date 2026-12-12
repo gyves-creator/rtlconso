@@ -19,6 +19,7 @@ site:
     article_bas: ""
   ga4: "G-KC185H4JKD"             # repris de l'ancien site
   contact: "contact@rtlconso.fr"
+  directeur_publication: "Françis Gaubert"
   # adresses des anciennes pages légales WordPress (gardées telles quelles, avec leur barre finale)
   url_mentions: "/mentions-legales/"
   url_confidentialite: "/politique-de-confidentialite/"

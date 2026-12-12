@@ -568,6 +568,12 @@ def page_guide(g, tous):
     sommaire = ""
     titres = re.findall(r"<h2[^>]*>(.*?)</h2>", g["corps_html"], flags=re.S)
     corps = g["corps_html"]
+    if url == SITE.get("url_mentions") and SITE.get("directeur_publication"):
+        # ajout obligatoire (loi pour la confiance dans l'économie numérique) sous l'ancien texte, gardé tel quel
+        corps += (f'<h2>Éditeur et directeur de publication</h2><p>Site édité par {e(SITE["nom"])}, site d\'information indépendant '
+                  f'sans lien avec le groupe RTL. Directeur de la publication : {e(SITE["directeur_publication"])}. '
+                  f'Contact : {e(SITE.get("contact", ""))}.</p><p>Les articles d\'actualité sont rédigés par intelligence artificielle '
+                  f'selon notre <a href="/charte-editoriale">charte éditoriale</a>.</p>')
     if len(titres) >= 3:
         items = []
         for i, t in enumerate(titres, 1):
