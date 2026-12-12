@@ -5,9 +5,8 @@
 site:
   nom: "RTL Conso"
   slogan: "L'actualité de la consommation : prix, arnaques, rappels de produits et vos droits"
-  # Règle 1 : l'accueil garde le title et la meta description de l'ancien WordPress, au mot près.
-  titre_accueil: "Rachat de crédit : Conseils et étude gratuite"
-  description_accueil: "Nous vous aidons à trouver un rachat de crédit au meilleur tarif grâce à notre expertise et nos compétences"
+  titre_accueil: "RTL Conso : prix, arnaques, rappels de produits et droits des consommateurs"
+  description_accueil: "Prix et pouvoir d'achat, arnaques, rappels de produits, droits des consommateurs, énergie, banque, télécoms et alimentation : l'actualité de la consommation, chaque jour."
   domaine: "rtlconso.fr"        # À CONFIRMER : avec ou sans www (comme l'ancien site)
   langue: "fr"
   fuseau: "Europe/Paris"
