@@ -10,7 +10,7 @@ $fichier = Join-Path $bureau "rtlconso_en_cours.txt"
 
 [xml]$plan = (Invoke-WebRequest -UseBasicParsing "https://rtlconso.fr/sitemap.xml").Content
 $articles = foreach ($u in $plan.urlset.url) {
-    if ($u.loc -like "*/actualite/*" -and $u.lastmod) {
+    if ($u.loc -like "*/actualite/?*" -and $u.lastmod) {
         [pscustomobject]@{ Url = $u.loc; Date = ([datetimeoffset]::Parse($u.lastmod)).ToLocalTime().DateTime }
     }
 }
