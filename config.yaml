@@ -1,0 +1,222 @@
+# ─────────────────────────────────────────────────────────────
+#  rtlconso.fr — configuration (c'est le seul fichier à modifier)
+# ─────────────────────────────────────────────────────────────
+
+site:
+  nom: "RTL Conso"
+  slogan: "L'actualité de la consommation : prix, arnaques, rappels de produits et vos droits"
+  # Règle 1 : l'accueil garde le title et la meta description de l'ancien WordPress, au mot près.
+  titre_accueil: "Rachat de crédit : Conseils et étude gratuite"
+  description_accueil: "Nous vous aidons à trouver un rachat de crédit au meilleur tarif grâce à notre expertise et nos compétences"
+  domaine: "rtlconso.fr"        # À CONFIRMER : avec ou sans www (comme l'ancien site)
+  langue: "fr"
+  fuseau: "Europe/Paris"
+  mention_ia: "Article rédigé par intelligence artificielle à partir des sources citées ci-dessus, selon les règles fixées par la rédaction de RTL Conso dans sa charte éditoriale. Il ne remplace pas un conseil juridique personnalisé."
+  afficher_sources: true
+  adsense_client: "ca-pub-2944434087067586"
+  adsense_emplacements:
+    article_haut: ""
+    article_bas: ""
+  ga4: ""                        # À COMPLÉTER : ID G-… de l'ancien thème s'il existe, sinon un nouveau
+  contact: "contact@rtlconso.fr"
+  # adresses des anciennes pages légales WordPress (gardées telles quelles, avec leur barre finale)
+  url_mentions: "/mentions-legales/"
+  url_confidentialite: "/politique-de-confidentialite/"
+  responsables:                  # À CONFIRMER
+    - nom: "Henri Gilbert"
+      lien: "https://www.linkedin.com/in/henri-gilbert-a4a1b2298/"
+    - nom: "Louis Martin"
+      lien: "https://www.linkedin.com/in/louis-martin-738121260/"
+
+publication:
+  articles_par_jour: 6
+  max_par_passage: 2
+  heure_debut: 7
+  heure_fin: 21
+  creneaux:
+    7: 2
+    11: 1
+    14: 2
+    18: 1
+  fenetre_heures: 36
+  mots_min: 250
+  matiere_min: 400
+  medias_exclus: ["note", "note.com", "medium", "medium.com", "reddit", "reddit.com", "quora", "substack", "substack.com", "blogspot", "wordpress.com", "tumblr", "over-blog", "hautetfort", "jeuxvideo.com", "doctissimo", "linkedin.com", "facebook.com", "x.com", "twitter.com", "youtube.com", "dealabs", "ma-reduc", "igraal", "poulpeo"]
+  # Exclus de toutes les rubriques : bourse, bons plans et promos, sport, people, faits divers hors consommation
+  exclure_partout: '\bbourse\b|cac ?40|cours de (l.)?action|dividende|\bcrypto|bitcoin|bon(s)? plan|code(s)? promo|\bpromo\b|black friday|cyber monday|french days|prime day|vente(s)? flash|\bdeal\b|bonne affaire|à saisir|prix cassé|meilleure(s)? offre(s)? du moment|-\d+ ?%|chez amazon|football|\bpsg\b|\bmatch\b|mercato|ligue 1|ligue des champions|rugby|tennis|cyclisme|jeux olympiques|formule 1|\bpeople\b|célébrit|star de|téléréalité|horoscope|meurtre|homicide|assassin|féminicide|viol\b|braquage|garde à vue|tué par balle|météo du jour'
+
+newsletter:
+  nom: "La semaine conso"
+  liste_brevo: 0                 # À COMPLÉTER : n° de la nouvelle liste Brevo
+  formulaire: ""                 # À COMPLÉTER : adresse du formulaire Brevo
+  expediteur_nom: "RTL Conso"
+  expediteur_email: "contact@rtlconso.fr"
+  nb_articles: 8
+
+breves:
+  par_passage: 2
+  max_par_jour: 30
+  heure_debut: 6
+  heure_fin: 21
+  fenetre_heures: 12
+
+ia:
+  fournisseurs:   # essayés dans l'ordre : Groq (rapide, fiable), puis Gemini en secours
+    - nom: groq
+      url: "https://api.groq.com/openai/v1/chat/completions"
+      cle_env: GROQ_API_KEY
+      modele: "openai/gpt-oss-120b"
+    - nom: gemini
+      natif: true
+      cle_env: GEMINI_API_KEY
+      modele: "gemini-3.8-flash"
+      delai: 45
+
+
+_consignes_droit: &consignes_droit |
+  Sujet de droit de la consommation. Règles impératives :
+  - Distingue ce qui est en vigueur (loi, décret publié, décision de justice) de ce qui est annoncé, proposé ou en débat.
+  - Un délai, un montant ou une condition ne s'écrit que s'il figure dans les textes fournis. Nomme l'interlocuteur
+    (vendeur, médiateur, SignalConso, conciliateur de justice, association de consommateurs) sans inventer de procédure.
+
+rubriques:
+  - nom: Rappels de produits
+    slug: rappels-produits
+    quota: 2
+    priorite: 6
+    intro: "Aliments, jouets, appareils, véhicules : les produits rappelés en France, d'après les fiches officielles RappelConso, et ce qu'il faut faire si vous les avez achetés."
+    photos_defaut: ["Supermarket shelf", "Supermarket aisle", "Grocery store", "Shopping cart", "Food packaging"]
+    filtre: 'rappel|rappelé|retir[ée]s? de la vente|retrait-rappel|rappelconso|listeria|salmonell|e\.? ?coli|contaminat|corps étranger|allergène'
+    consignes: |
+      Sujet rappel de produit. Les fiches « RappelConso (gouvernement) » sont la source officielle : leurs informations priment.
+      - Donne les éléments d'identification (marque, références, lots, dates) tels qu'ils figurent dans la fiche.
+      - Termine par la conduite à tenir et les modalités de remboursement indiquées par la fiche.
+      - Si plusieurs fiches concernent le même produit ou le même motif, regroupe-les.
+      - Pour un risque sanitaire, n'ajoute aucun symptôme ni traitement qui ne figure pas dans la fiche.
+    flux:
+      - "rappelconso:"
+      - "https://www.bing.com/news/search?q=rappel%20conso%20produit&format=rss&setlang=fr-FR&cc=FR"
+      - https://news.google.com/rss/search?q=%22rappel%20conso%22%20OR%20%22rappel%20de%20produit%22%20OR%20%22rappel%C3%A9s%22%20supermarch%C3%A9s%20when%3A2d&hl=fr&gl=FR&ceid=FR:fr
+
+  - nom: Prix & pouvoir d'achat
+    slug: prix-pouvoir-achat
+    quota: 1
+    priorite: 4
+    intro: "Inflation, prix en rayon, carburants, loyers, aides et prestations : ce qui change pour votre budget."
+    photos_defaut: ["Supermarket checkout", "Price tag", "Euro banknotes", "Shopping basket", "Gas station France"]
+    filtre: 'prix|inflation|pouvoir d.achat|hausse|baisse|tarif|budget|carburant|loyer|insee|smic|allocation|prime|chèque|aide|shrinkflation|réduflation'
+    exclure: 'prix nobel|grand prix|prix littéraire|prix goncourt|remise de prix|prix du jury'
+    consignes: |
+      Sujet prix et pouvoir d'achat. Règles :
+      - Tout chiffre (prix, taux, évolution) est attribué à sa source (Insee, ministère, enseigne, association) avec sa période.
+      - Ne compare pas des chiffres de périodes ou de sources différentes s'ils ne sont pas présentés ainsi dans les textes.
+    flux:
+      - "https://www.bing.com/news/search?q=pouvoir%20d%27achat&format=rss&setlang=fr-FR&cc=FR"
+      - "https://www.bing.com/news/search?q=hausse%20des%20prix%20consommateurs&format=rss&setlang=fr-FR&cc=FR"
+      - https://news.google.com/rss/search?q=%22pouvoir%20d%27achat%22%20OR%20inflation%20OR%20%22prix%20en%20rayon%22%20OR%20%22prix%20des%20carburants%22%20when%3A2d&hl=fr&gl=FR&ceid=FR:fr
+
+  - nom: Arnaques & litiges
+    slug: arnaques-litiges
+    quota: 1
+    priorite: 5
+    intro: "Escroqueries, démarchage abusif, faux sites, pratiques commerciales trompeuses : les alertes et les recours pour se défendre."
+    photos_defaut: ["Smartphone scam", "Phishing", "Credit card fraud", "Telephone call", "Computer security"]
+    filtre: 'arnaque|escroquer|fraude|hameçonnage|phishing|faux (site|conseiller|sms|mail)|démarchage|pratique(s)? commerciale(s)? trompeuse|dgccrf|signalconso|litige|médiateur|amende|sanction|class action|action de groupe|plainte'
+    consignes: |
+      Sujet arnaque ou litige. Règles :
+      - Décris le mode opératoire tel qu'il est rapporté, sans donner de mode d'emploi aux escrocs.
+      - Une entreprise mise en cause : précise s'il s'agit d'une enquête, d'une plainte, d'une amende ou d'une condamnation, et attribue chaque accusation.
+      - Termine si c'est utile par les réflexes de protection et le lieu de signalement mentionnés dans les textes (SignalConso, Pharos, 33700, banque).
+    flux:
+      - "https://www.bing.com/news/search?q=arnaque%20consommateurs&format=rss&setlang=fr-FR&cc=FR"
+      - "https://www.bing.com/news/search?q=DGCCRF&format=rss&setlang=fr-FR&cc=FR"
+      - https://news.google.com/rss/search?q=arnaque%20OR%20escroquerie%20OR%20hame%C3%A7onnage%20consommateurs%20OR%20DGCCRF%20when%3A2d&hl=fr&gl=FR&ceid=FR:fr
+
+  - nom: Droits des consommateurs
+    slug: droits-consommateurs
+    quota: 1
+    priorite: 4
+    intro: "Garanties, rétractation, résiliation, nouvelles lois et décisions de justice : ce que vous pouvez exiger."
+    photos_defaut: ["Consumer protection", "Courthouse France", "Contract signing", "Customer service", "Receipt"]
+    filtre: 'droit(s)? des consommateurs|consommateur|garantie|rétractation|résiliation|ufc|que choisir|60 millions|clcv|association de consommateurs|loi|décret|cour de cassation|tribunal|cnil|réparabilité|obsolescence'
+    exclure: 'élection|sondage'
+    consignes: *consignes_droit
+    flux:
+      - "https://www.bing.com/news/search?q=droits%20des%20consommateurs&format=rss&setlang=fr-FR&cc=FR"
+      - "https://www.bing.com/news/search?q=UFC-Que%20Choisir&format=rss&setlang=fr-FR&cc=FR"
+      - https://news.google.com/rss/search?q=%22droits%20des%20consommateurs%22%20OR%20%22UFC-Que%20Choisir%22%20OR%20%2260%20millions%20de%20consommateurs%22%20OR%20CLCV%20when%3A2d&hl=fr&gl=FR&ceid=FR:fr
+
+  - nom: Énergie
+    slug: energie
+    quota: 1
+    intro: "Électricité, gaz, fioul, carburants, rénovation : les tarifs, les aides et les règles qui changent."
+    photos_defaut: ["Electricity meter", "Linky", "Gas meter", "Radiator", "Heat pump"]
+    filtre: 'électricité|\bgaz\b|tarif réglementé|\btrv\b|\bcre\b|edf|engie|totalenergies|fioul|chèque énergie|linky|maprimerénov|rénovation énergétique|\bdpe\b|pompe à chaleur|carburant|accise'
+    consignes: *consignes_droit
+    flux:
+      - "https://www.bing.com/news/search?q=prix%20%C3%A9lectricit%C3%A9%20gaz%20consommateurs&format=rss&setlang=fr-FR&cc=FR"
+      - https://news.google.com/rss/search?q=%22tarif%20r%C3%A9glement%C3%A9%22%20OR%20%22prix%20de%20l%27%C3%A9lectricit%C3%A9%22%20OR%20%22ch%C3%A8que%20%C3%A9nergie%22%20OR%20MaPrimeR%C3%A9nov%20when%3A2d&hl=fr&gl=FR&ceid=FR:fr
+
+  - nom: Banque & assurance
+    slug: banque-assurance
+    quota: 1
+    intro: "Frais bancaires, crédit, épargne réglementée, assurance habitation, auto et santé : les changements qui vous concernent."
+    photos_defaut: ["Bank branch France", "Credit card", "Automated teller machine", "Insurance contract", "Euro coins"]
+    filtre: 'banque|bancaire|crédit|prêt|taux|livret a|\blep\b|épargne|assurance|assureur|mutuelle|complémentaire santé|\bacpr\b|banque de france|surendettement|frais|découvert|carte bancaire|virement'
+    exclure: 'banque alimentaire|banque de données|banque d.images'
+    consignes: |
+      Sujet banque ou assurance. Règles :
+      - Aucun conseil de placement ni recommandation d'établissement. Taux et frais : seulement ceux des textes fournis, avec leur date.
+      - Précise si une mesure est en vigueur, annoncée ou proposée.
+    flux:
+      - "https://www.bing.com/news/search?q=frais%20bancaires&format=rss&setlang=fr-FR&cc=FR"
+      - "https://www.bing.com/news/search?q=assurance%20habitation%20tarifs&format=rss&setlang=fr-FR&cc=FR"
+      - https://news.google.com/rss/search?q=%22frais%20bancaires%22%20OR%20%22livret%20A%22%20OR%20%22cr%C3%A9dit%20immobilier%22%20OR%20assureurs%20cotisations%20when%3A2d&hl=fr&gl=FR&ceid=FR:fr
+
+  - nom: Télécoms
+    slug: telecoms
+    quota: 1
+    intro: "Forfaits mobiles, box internet, fibre, démarchage téléphonique : l'actualité des opérateurs vue côté abonnés."
+    photos_defaut: ["Smartphone", "Optical fiber", "Wi-Fi router", "Mobile phone", "Telephone exchange"]
+    filtre: 'forfait|box|fibre|opérateur|orange|\bsfr\b|bouygues telecom|\bfree\b|arcep|démarchage téléphonique|bloctel|abonnement|résiliation|cuivre|5g|itinérance|streaming|abonnés'
+    exclure: 'free party|en free|free-lance|orange mécanique'
+    consignes: *consignes_droit
+    flux:
+      - "https://www.bing.com/news/search?q=op%C3%A9rateurs%20forfaits%20abonn%C3%A9s&format=rss&setlang=fr-FR&cc=FR"
+      - "https://www.bing.com/news/search?q=Arcep&format=rss&setlang=fr-FR&cc=FR"
+      - https://news.google.com/rss/search?q=Arcep%20OR%20%22d%C3%A9marchage%20t%C3%A9l%C3%A9phonique%22%20OR%20%22hausse%20de%20forfait%22%20OR%20%22box%20internet%22%20when%3A2d&hl=fr&gl=FR&ceid=FR:fr
+
+  - nom: Alimentation
+    slug: alimentation
+    quota: 1
+    intro: "Étiquetage, qualité, origine, additifs, contrôles sanitaires et prix de l'alimentation."
+    photos_defaut: ["Supermarket food", "Fresh vegetables market", "Food label", "Grocery shopping", "Bakery France"]
+    filtre: 'aliment|alimentaire|nutri-?score|étiquetage|additif|pesticide|origine|produit laitier|viande|fruits|légumes|supermarché|grande distribution|leclerc|carrefour|intermarché|lidl|auchan|système u|agroalimentaire|anses'
+    consignes: |
+      Sujet alimentation. Règles :
+      - Pour un risque sanitaire, distingue l'avis officiel (Anses, ministère) d'une étude isolée ou d'une alerte d'association.
+      - Aucune recommandation de marque ni d'enseigne.
+    flux:
+      - "https://www.bing.com/news/search?q=Nutri-Score&format=rss&setlang=fr-FR&cc=FR"
+      - "https://www.bing.com/news/search?q=s%C3%A9curit%C3%A9%20alimentaire%20consommateurs&format=rss&setlang=fr-FR&cc=FR"
+      - https://news.google.com/rss/search?q=Nutri-Score%20OR%20%C3%A9tiquetage%20alimentaire%20OR%20%22prix%20alimentaires%22%20OR%20Anses%20alimentation%20when%3A2d&hl=fr&gl=FR&ceid=FR:fr
+
+  - nom: International
+    slug: international
+    quota: 1
+    secours: true      # ne publie que si l'actualité française n'a pas suffi
+    intro: "Ce qui se passe ailleurs en Europe et dans le monde pour les consommateurs, expliqué en français."
+    photos_defaut: ["Supermarket", "Shopping cart", "Shopping street"]
+    filtre: 'consumer|recall|scam|fraud|price|inflation|energy bill|bank fees|telecom|food safety|european commission|\beu\b'
+    exclure: 'stock|shares|nasdaq|dow jones|deal of the day|coupon|black friday|best .* to buy|celebrity|sport'
+    consignes: |
+      Les dépêches sont en anglais et concernent l'étranger. Règles impératives :
+      - Écris en français, avec une traduction fidèle : ne rajoute rien. Dis dès le chapeau dans quel pays cela se passe.
+      - Ne transpose jamais une règle étrangère à la France. Une règle européenne : précise si elle est adoptée, en vigueur ou en projet.
+    flux:
+      - "https://www.bing.com/news/search?q=consumer%20protection%20EU&format=rss&setlang=en-GB&cc=GB"
+      - "https://www.bing.com/news/search?q=product%20recall%20Europe&format=rss&setlang=en-GB&cc=GB"
+
+# Rubriques « conseils » : pages reprises de l'ancien site (pas alimentées par le robot).
+sections:
+  - {nom: Crédit & rachat de crédit, slug: credit, intro: "Rachat de crédit consommation et immobilier : comprendre l'opération, ses coûts et ses conditions."}
