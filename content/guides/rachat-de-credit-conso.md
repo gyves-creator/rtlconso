@@ -3,7 +3,8 @@ titre: 'Rachat de crédit conso : Demande gratuite'
 titre_exact: 'Rachat de crédit à la consommation : comment ça marche ?'
 h1: 'Rachat de crédit conso : Demande gratuite'
 url: /rachat-de-credit-conso/
-rubrique: credit
+rubrique: le-site
+cache: true
 date: '2023-10-03T20:19:05+00:00'
 maj: '2023-10-15T02:01:47+00:00'
 format: html

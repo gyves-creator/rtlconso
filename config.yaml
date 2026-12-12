@@ -220,5 +220,4 @@ rubriques:
 # Rubriques « conseils » : pages reprises de l'ancien site (pas alimentées par le robot).
 sections:
   - {nom: Nos dossiers conso, slug: dossiers, intro: "Prix, budget, alimentation, énergie, argent, droits : nos dossiers sur la consommation au quotidien."}
-  - {nom: Crédit & rachat de crédit, slug: credit, intro: "Rachat de crédit consommation et immobilier : comprendre l'opération, ses coûts et ses conditions."}
   - {nom: Le site, slug: le-site, intro: "Rédaction, mentions légales et confidentialité."}

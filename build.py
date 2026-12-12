@@ -730,20 +730,21 @@ def main():
     for a in actus:
         a["type"] = "actu"
     guides = charger_guides()
+    visibles = [g for g in guides if not g.get("cache")]   # pages gardées en ligne mais absentes des menus et listes
     pages = charger_pages()
-    tous = actus + guides
+    tous = actus + visibles
 
     breves = charger_breves()
-    page_accueil(actus, guides, breves)
+    page_accueil(actus, visibles, breves)
     page_fil(actus, breves)
     page_actualite(actus)
     for slug in ACTU:
         page_rubrique(slug, actus)
-    page_guides(guides)
+    page_guides(visibles)
     for a in actus:
         page_article(a, tous)
     for g in guides:
-        page_guide(g, guides)
+        page_guide(g, visibles)
     pages_fixes(pages)
     pages_newsletter()
     n301, n410 = htaccess()
