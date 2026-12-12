@@ -1,0 +1,42 @@
+{
+  "slug": "rappel-tortillas-chez-lidl-auchan-risque-botulisme",
+  "titre": "Rappel de tortillas chez Lidl et Auchan pour risque de botulisme",
+  "chapeau": "Deux produits de tortillas commercialisés en France font l'objet d'un rappel sanitaire suite à la détection du Clostridium botulinum. Les enseignes concernées invitent les consommateurs à ne plus consommer les articles et à les rapporter pour obtenir un remboursement.",
+  "corps": "## Tortillas « Toque du chef » rappelées chez Lidl\nLe distributeur Lidl a retiré de la vente ses tortillas « Toque du chef » aux saveurs nature et oignon. Les références concernées portent les codes GTIN 4335619209497 et 4335619209480, couvrant l'ensemble des lots commercialisés. Le rappel, valable sur tout le territoire français, résulte d'une analyse ayant mis en évidence la présence du **Clostridium botulinum**, bactérie responsable du botulisme. Les autorités sanitaires rappellent que cette toxine peut se développer dans les produits mal conservés ou mal stérilisés. Les consommateurs doivent immédiatement cesser toute consommation, rapporter les emballages au point de vente et les détruire. Un remboursement est proposé aux clients concernés.\n\n## Tortilla chorizo Auchan La Cocina en España rappelée\nAuchan a également lancé un rappel pour sa tortilla chorizo 500 g commercialisée sous la marque « Auchan La Cocina en España ». Le lot concerné porte le code GTIN 3596710529575, avec une date limite de consommation au 2 février 2027. Le produit, disponible dans tous les hypermarchés Auchan en France depuis le 6 novembre 2026, est suspecté de contenir le même agent pathogène, le **Clostridium botulinum**. Les recommandations sanitaires sont identiques : ne plus consommer le produit et se rapprocher du point de vente pour obtenir le remboursement prévu.\n\n## Que faire en cas de doute ?\nSi vous avez acheté l'un de ces produits, conservez le ticket de caisse et le conditionnement, puis retournez-le au magasin d'achat. En l'absence de symptômes, il n'est pas nécessaire de consulter un médecin, mais toute manifestation neurologique dans les dix jours suivant la consommation doit entraîner une consultation médicale immédiate. Les remboursements sont assurés par les enseignes concernées.",
+  "mots_cles": [
+    "botulisme",
+    "rappel",
+    "tortilla",
+    "Lidl",
+    "Auchan"
+  ],
+  "rubrique": "rappels-produits",
+  "publie_le": "2026-12-12T22:53:02+00:00",
+  "photo": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/df/Somain_-_Lidl_%2801%29.JPG/1280px-Somain_-_Lidl_%2801%29.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "credit": "Jérémy-Günther-Heinz Jähnick",
+    "licence": "CC BY-SA 3.0",
+    "licence_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Somain_-_Lidl_(01).JPG",
+    "legende": "Depicted place: Lidl Somain",
+    "source": "Wikimedia Commons"
+  },
+  "sources": [
+    {
+      "media": "Passeport Santé",
+      "titre": "Rappel produit : tortillas Lidl Toque du chef pour suspicion de botulisme",
+      "url": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQUUY0LTBFN2hoTnNWODV1N0VaVUtsUnpHZGZJMjItYVl5UC1YVExDM3JqUlhXUGtiNWpHWGthUGZPYTF4dFVZVmJqNWw2Q29KUXlXNkp2TFF2b0hMZ1NPRGNjbXpPTWpvdi10b3c3QzNkTE8zV3dpT3NhUHNLYlRvQy04M2pPb3I2dHJhQmh4RkRfcVVpU0R5NjZlOWhrYTQ4aFFsWFlLMGFQLVk2aUNyQUk3cWJqb3o2dU0ya2VIYktUdw?oc=5"
+    },
+    {
+      "media": "RappelConso (gouvernement)",
+      "titre": "Rappel : tortilla (toque du chef)",
+      "url": "https://rappel.conso.gouv.fr/fiche-rappel/24389/interne"
+    },
+    {
+      "media": "PasseportSanté via MSN",
+      "titre": "Rappel conso : tortilla au chorizo Auchan suspectée de contamination bactérienne",
+      "url": "https://www.msn.com/fr-fr/actualite/other/rappel-conso-tortilla-au-chorizo-auchan-suspect%C3%A9e-de-contamination-bact%C3%A9rienne/ar-AA2jnFgg"
+    }
+  ],
+  "modele": "groq/openai/gpt-oss-120b"
+}

@@ -1,0 +1,43 @@
+{
+  "slug": "marche-jouet-11-2026-grace-kidultes",
+  "titre": "Le marché du jouet +11 % en 2026 grâce aux kidultes",
+  "chapeau": "En 2026, le secteur du jouet enregistre une hausse de 11 % malgré la baisse du pouvoir d’achat des ménages. Cette progression est tirée par l’essor des « kidultes », des produits sous licence et des cartes à collectionner.",
+  "corps": "Le chiffre d’affaires du secteur du jouet progresse de 11 % en 2026, selon Frédérique Tutt, experte du cabinet Circana. Cette performance permettrait au marché de dépasser la barre des 5 milliards d’euros, un record pour l’année.\n\n## Kidultes, licences et cartes à collectionner, moteurs de la croissance\nLe segment des « kidultes », c’est‑à‑dire les jouets destinés aux adultes et aux adolescents de plus de 12 ans, progresse de plus de 16 % sur un an et représente aujourd’hui un tiers des ventes, indique Christophe Drevet, directeur général de la Fédération française des industries jouet‑puériculture (FFJP). Les produits dérivés sous licence, quant à eux, affichent une hausse de plus de 25 % en un an et contribuent également à un tiers du marché. Les cartes à collectionner connaissent la plus forte dynamique, avec une augmentation de 47 % cette année, toujours selon la FFJP. Les jeux de société, puzzles et cartes à jouer progressent de 15 % sur le même laps de temps.\n\n## Consommateurs ajustent leurs dépenses mais maintiennent le budget jouet\nDans les points de vente, certains parents déclarent réduire d’autres postes de dépense pour préserver le budget des cadeaux. Une designer textile de 42 ans indique qu’elle privilégie la réduction de ses achats de vêtements et de sorties, tandis qu’une créatrice de vitrines de 44 ans préfère ne plus offrir de cadeaux aux adultes afin de ne pas pénaliser ses enfants. Ces témoignages illustrent la façon dont les ménages réorganisent leurs priorités sans sacrifier les jouets pour les fêtes.\n\nLe marché du jouet montre ainsi une résistance notable face à la conjoncture économique marquée par une inflation persistante et des prix du carburant élevés. Les gains de parts de marché proviennent principalement d’une offre élargie aux adultes et d’une forte activité autour des licences et des cartes à collectionner, qui compensent la baisse de la natalité et le ralentissement général de la consommation.",
+  "mots_cles": [
+    "marché du jouet",
+    "kidultes",
+    "pouvoir d’achat",
+    "cartes à collectionner",
+    "inflation"
+  ],
+  "rubrique": "prix-pouvoir-achat",
+  "publie_le": "2026-12-12T22:53:17+00:00",
+  "photo": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/40/Supermarket_checkout_Tegut_Tauberbischofsheim.jpg/1280px-Supermarket_checkout_Tegut_Tauberbischofsheim.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "credit": "Triplec85",
+    "licence": "CC BY-SA 4.0",
+    "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Supermarket_checkout_Tegut_Tauberbischofsheim.jpg",
+    "legende": "Supermarket checkout Tegut Tauberbischofsheim",
+    "source": "Wikimedia Commons",
+    "cle": "commons:File:Supermarket checkout Tegut Tauberbischofsheim.jpg"
+  },
+  "sources": [
+    {
+      "media": "France 24",
+      "titre": "Le traîneau du Père Noël se remplit malgré la crise du pouvoir d'achat",
+      "url": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxQZ2dnRnp0ZFJxQnBpc25sVkVfczd3aUVuXzBmcUtsLVB5Sm1JSC1vdFk1b2VuTEJuUHpZY1Njc2dwNUl3WkNLWjZUbEI0bUpVdEo3amhMVUFJMVF3eXRTd2JMTHdnRk9Vd2lMelJpbHF2aWdHeGlGZHZZR1QyQU5YblRjLTE5R0M4T0luWkl0amdTdXRkZ0U5QmxuUXVXanQ2S1BlanR5OE9pQ0lBeWZYMmROTnRubTJuRWxnMlVCenNLSjB6ZzlZZzA4T1E4LWdYb1c5bnMwT2lENEk?oc=5"
+    },
+    {
+      "media": "Le Télégramme",
+      "titre": "« Le père Noël ne connaît pas la crise » : le marché du jouet défie la baisse du pouvoir d’achat grâce à l’essor des « kidultes » et aux cartes à collectionner",
+      "url": "https://www.letelegramme.fr/pouvoir-d-achat/le-pere-noel-ne-connait-pas-la-crise-le-marche-du-jouet-defie-la-baisse-du-pouvoir-dachat-grace-a-lessor-des-kidultes-et-aux-cartes-a-collectionner-7178034.php"
+    },
+    {
+      "media": "Sud Ouest",
+      "titre": "Noël : malgré la crise du pouvoir d’achat, le marché du jouet résiste, tracté par les « kidultes » et les cartes à collectionner",
+      "url": "https://www.sudouest.fr/ile-de-france/paris/noel-malgre-la-crise-du-pouvoir-d-achat-le-marche-du-jouet-resiste-tracte-par-les-kidultes-et-les-cartes-a-collectionner-31887639.php"
+    }
+  ],
+  "modele": "groq/openai/gpt-oss-120b"
+}
