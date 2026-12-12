@@ -136,6 +136,7 @@ def main():
         bilan.append({"url": chemin, "titre": x["titre"], "description": bool(x["description"]), "h1": x["nb_h1"],
                       "mots": len(re.sub(r"<[^>]+>", " ", x["html"]).split())})
         print(f"✓ {chemin}")
+    (RACINE / "legacy").mkdir(exist_ok=True)
     for f in ("ads.txt",):
         r = requests.get(f"{SITE}/{f}", headers=UA, timeout=30)
         if r.ok:
