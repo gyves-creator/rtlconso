@@ -1,0 +1,872 @@
+[
+ {
+  "url": "/politique-de-confidentialite/",
+  "titre": "politique-de-confidentialité",
+  "description": false,
+  "h1": 1,
+  "mots": 348
+ },
+ {
+  "url": "/redacteurs/",
+  "titre": "Notre équipe de rédacteurs",
+  "description": false,
+  "h1": 1,
+  "mots": 294
+ },
+ {
+  "url": "/rachat-de-credit-immobilier/",
+  "titre": "Rachat de crédit immobilier : Définition et fonctionnement",
+  "description": true,
+  "h1": 1,
+  "mots": 695
+ },
+ {
+  "url": "/rachat-de-credit-conso/",
+  "titre": "Rachat de crédit à la consommation : comment ça marche ?",
+  "description": true,
+  "h1": 1,
+  "mots": 705
+ },
+ {
+  "url": "/actualite/",
+  "titre": "Actualité financière, bancaire et sociale"
+ },
+ {
+  "url": "/",
+  "titre": "Rachat de crédit : Conseils et étude gratuite",
+  "accueil": true
+ },
+ {
+  "url": "/mentions-legales/",
+  "titre": "Mentions légales",
+  "description": false,
+  "h1": 1,
+  "mots": 225
+ },
+ {
+  "url": "/rebond-de-la-consommation/",
+  "titre": "Consommation : attention, le risque derrière ce rebond surprenant !",
+  "description": false,
+  "h1": 1,
+  "mots": 635
+ },
+ {
+  "url": "/votre-ancien-telephone-vaut-une-fortune/",
+  "titre": "Ancien téléphone : attention, vous pourriez posséder un trésor!",
+  "description": false,
+  "h1": 1,
+  "mots": 634
+ },
+ {
+  "url": "/le-scandale-des-aliments-contamines/",
+  "titre": "Attention à votre assiette : la sombre vérité derrière les aliments contaminés!",
+  "description": false,
+  "h1": 1,
+  "mots": 595
+ },
+ {
+  "url": "/le-scandale-des-produits-chimiques-toxiques/",
+  "titre": "Pollution chimique : attention, ce que vous ignorez sur les dangers cachés !",
+  "description": false,
+  "h1": 1,
+  "mots": 646
+ },
+ {
+  "url": "/le-scandale-du-dieselgate/",
+  "titre": "Dieselgate : attention, cette erreur monumentale qui a choqué des millions!",
+  "description": false,
+  "h1": 1,
+  "mots": 589
+ },
+ {
+  "url": "/le-scandale-des-donnees-facebook/",
+  "titre": "Données facebook : attention, le danger caché que vous ignorez !",
+  "description": false,
+  "h1": 1,
+  "mots": 660
+ },
+ {
+  "url": "/boire-que-des-boissons-sucrees/",
+  "titre": "Santé : attention aux boissons sucrées, la raison va vous surprendre!",
+  "description": false,
+  "h1": 1,
+  "mots": 636
+ },
+ {
+  "url": "/les-produits-laitiers/",
+  "titre": "Produits laitiers : attention, danger! pourquoi 87,4% des français devraient s'en méfier?",
+  "description": false,
+  "h1": 1,
+  "mots": 661
+ },
+ {
+  "url": "/manger-des-aliments-perimes/",
+  "titre": "Aliments périmés : pourquoi vous risquez gros en les consommant !",
+  "description": false,
+  "h1": 1,
+  "mots": 569
+ },
+ {
+  "url": "/5-idee-de-destination-pour-partir-en-vacance-cet-hiver/",
+  "titre": "Vacances d'hiver : 5 destinations incontournables pour une évasion parfaite !",
+  "description": false,
+  "h1": 1,
+  "mots": 660
+ },
+ {
+  "url": "/blanchir-le-fond-des-toilettes/",
+  "titre": "Toilettes: attention, 5 erreurs courantes à éviter pour un fond impeccable!",
+  "description": false,
+  "h1": 1,
+  "mots": 674
+ },
+ {
+  "url": "/la-folie-des-marrons-chauds-l-hiver/",
+  "titre": "Marrons chauds en hiver : pourquoi leur succès est-il alarmant pour votre santé ?",
+  "description": false,
+  "h1": 1,
+  "mots": 650
+ },
+ {
+  "url": "/pertes-de-points-permis-de-conduire/",
+  "titre": "Permis de conduire : les 7 erreurs qui vous feront perdre des points instantanément !",
+  "description": false,
+  "h1": 1,
+  "mots": 625
+ },
+ {
+  "url": "/medicaments-contre-ronflement/",
+  "titre": "Ronflement : alerte ! les risques insoupçonnés des médicaments anti-ronflement",
+  "description": false,
+  "h1": 1,
+  "mots": 665
+ },
+ {
+  "url": "/amende-construction-sans-permis-de-construire/",
+  "titre": "Urbanisme: risque d'amende xxl, évitez cette erreur fatale en construisant!",
+  "description": false,
+  "h1": 1,
+  "mots": 582
+ },
+ {
+  "url": "/cout-plan-vigipirate/",
+  "titre": "Sécurité nationale : le coût exorbitant du plan vigipirate révélé !",
+  "description": false,
+  "h1": 1,
+  "mots": 675
+ },
+ {
+  "url": "/produits-qui-fonctionnent-contre-punaise-de-lit/",
+  "titre": "Punaises de lit : attention ! les solutions n°1 pour éradiquer l'infestation chez vous",
+  "description": false,
+  "h1": 1,
+  "mots": 600
+ },
+ {
+  "url": "/tarif-reglemente-electricite/",
+  "titre": "Électricité : pourquoi le tarif réglementé pourrait vous coûter cher, la vérité dévoilée !",
+  "description": false,
+  "h1": 1,
+  "mots": 616
+ },
+ {
+  "url": "/attention-arnaque-au-serurrier/",
+  "titre": "Alerte : ne tombez pas dans le piège de cette nouvelle arnaque au serrurier !",
+  "description": false,
+  "h1": 1,
+  "mots": 627
+ },
+ {
+  "url": "/prime-exceptionnelle-fonction-publique/",
+  "titre": "Prime exceptionnelle : comment l'obtenir dans la fonction publique ? les détails chocs !",
+  "description": false,
+  "h1": 1,
+  "mots": 592
+ },
+ {
+  "url": "/acheter-des-bitcoins/",
+  "titre": "Danger ! les risques cachés que personne ne vous dit sur l'achat de bitcoins",
+  "description": false,
+  "h1": 1,
+  "mots": 651
+ },
+ {
+  "url": "/rappel-lait-candia/",
+  "titre": "Alerte : pourquoi vous devez éviter le lait candia dès maintenant (les raisons vont vous surprendre) !",
+  "description": false,
+  "h1": 1,
+  "mots": 656
+ },
+ {
+  "url": "/reduire-l-eau-de-son-bain/",
+  "titre": "Stop! réduire l'eau de votre bain pourrait sauver votre vie (la raison va vous choquer)",
+  "description": false,
+  "h1": 1,
+  "mots": 604
+ },
+ {
+  "url": "/la-mutuelle-indispensable/",
+  "titre": "Stop! ne souscrivez pas avant de connaître cette mutuelle révolutionnaire",
+  "description": false,
+  "h1": 1,
+  "mots": 681
+ },
+ {
+  "url": "/risque-telephone-portable-sur-les-enfants/",
+  "titre": "Attention! votre enfant et son téléphone: le danger numéro 1 méconnu",
+  "description": false,
+  "h1": 1,
+  "mots": 623
+ },
+ {
+  "url": "/interdire-telephone-portable-a-l-ecole/",
+  "titre": "Pourquoi bannir le téléphone à l'école pourrait être une terrible erreur (la raison est choquante)",
+  "description": false,
+  "h1": 1,
+  "mots": 701
+ },
+ {
+  "url": "/premiers-prix-ou-produits-de-marque/",
+  "titre": "Évitez cette erreur coûteuse : pourquoi choisir le premier prix peut vous trahir !",
+  "description": false,
+  "h1": 1,
+  "mots": 641
+ },
+ {
+  "url": "/peur-des-rappels-produits/",
+  "titre": "Alerte! les rappels de produits qui peuvent mettre votre vie en danger",
+  "description": false,
+  "h1": 1,
+  "mots": 610
+ },
+ {
+  "url": "/acheter-billet-avion-en-ligne-ou-agence/",
+  "titre": "Évitez l'erreur n°1 en achetant vos billets d'avion - voici pourquoi!",
+  "description": false,
+  "h1": 1,
+  "mots": 720
+ },
+ {
+  "url": "/les-5-secrets-pour-payer-moins-cher-ses-courses/",
+  "titre": "Stop ! ne payez plus vos courses trop cher : voici 5 astuces surprenantes",
+  "description": false,
+  "h1": 1,
+  "mots": 648
+ },
+ {
+  "url": "/top-5-des-produits-achetes-par-les-menages-en-grande-surface/",
+  "titre": "Alerte économies : les 5 produits que vous devriez éviter en grande surface !",
+  "description": false,
+  "h1": 1,
+  "mots": 628
+ },
+ {
+  "url": "/ampoule-economique/",
+  "titre": "Stop gaspillage: cette ampoule révolutionnaire réduit votre facture d'électricité !",
+  "description": false,
+  "h1": 1,
+  "mots": 206
+ },
+ {
+  "url": "/tenue-automne-shein/",
+  "titre": "Attention, fashionistas ! la tenue shein d'automne qui fait sensation : ne la manquez pas !",
+  "description": false,
+  "h1": 1,
+  "mots": 644
+ },
+ {
+  "url": "/mefiez-vous-des-medicaments-antirhume/",
+  "titre": "Stop! ces médicaments antirhume pourraient vous mettre en danger, voici pourquoi",
+  "description": false,
+  "h1": 1,
+  "mots": 604
+ },
+ {
+  "url": "/que-ferait-les-francais-si-riche/",
+  "titre": "Devenir riche : voici ce que les français feraient de millions inattendus !",
+  "description": false,
+  "h1": 1,
+  "mots": 628
+ },
+ {
+  "url": "/budget-de-la-securite-sociale/",
+  "titre": "Attention : ce que le nouveau budget de la sécurité sociale signifie réellement pour votre avenir !",
+  "description": false,
+  "h1": 1,
+  "mots": 634
+ },
+ {
+  "url": "/iphone-ou-samsung/",
+  "titre": "Samsung ou iphone : le choix qui pourrait vous surprendre !",
+  "description": false,
+  "h1": 1,
+  "mots": 606
+ },
+ {
+  "url": "/produits-congeles-supermarche/",
+  "titre": "Attention : ces produits congelés du supermarché que vous ne devriez jamais acheter !",
+  "description": false,
+  "h1": 1,
+  "mots": 679
+ },
+ {
+  "url": "/consommer-un-produit-avant-de-le-payer-en-magasin/",
+  "titre": "Attention, danger! voici pourquoi vous ne devriez jamais consommer un produit avant de le payer!",
+  "description": false,
+  "h1": 1,
+  "mots": 629
+ },
+ {
+  "url": "/code-inscrit-sur-les-oeufs-en-magasin/",
+  "titre": "Attention! ce que révèle le code sur vos œufs va vous surprendre",
+  "description": false,
+  "h1": 1,
+  "mots": 655
+ },
+ {
+  "url": "/avis-essence-a-prix-coutant/",
+  "titre": "Essence à prix coûtant : la vérité choquante derrière cette offre alléchante !",
+  "description": false,
+  "h1": 1,
+  "mots": 621
+ },
+ {
+  "url": "/comment-economiser-sur-les-frais-de-livraison/",
+  "titre": "Réduisez vos frais de livraison : les astuces surprenantes que personne ne vous dévoile !",
+  "description": false,
+  "h1": 1,
+  "mots": 695
+ },
+ {
+  "url": "/le-couponing-en-magasin/",
+  "titre": "Stop! ne faites jamais vos courses sans ces astuces de couponing révolutionnaires",
+  "description": false,
+  "h1": 1,
+  "mots": 595
+ },
+ {
+  "url": "/qui-est-le-moins-cher-auchan-ou-geant-casino/",
+  "titre": "Auchan vs géant casino : lequel épargne vraiment votre portefeuille ? révélation choc !",
+  "description": false,
+  "h1": 1,
+  "mots": 717
+ },
+ {
+  "url": "/mange-bio/",
+  "titre": "Stop! 5 dangers cachés derrière les aliments 'bio' que vous devez connaître",
+  "description": false,
+  "h1": 1,
+  "mots": 651
+ },
+ {
+  "url": "/le-compteur-linky-electricite/",
+  "titre": "Attention! les dangers cachés de votre compteur linky pourraient vous surprendre",
+  "description": false,
+  "h1": 1,
+  "mots": 614
+ },
+ {
+  "url": "/inflation-et-baisse-consommation-des-menages/",
+  "titre": "Attention : l'inflation menace votre pouvoir d'achat ! comment consommer malin ?",
+  "description": false,
+  "h1": 1,
+  "mots": 319
+ },
+ {
+  "url": "/comprendre-le-nutri-score/",
+  "titre": "Nutri-score décodé : les secrets surprenants pour choisir ce qui est vraiment bon pour vous !",
+  "description": false,
+  "h1": 1,
+  "mots": 665
+ },
+ {
+  "url": "/pret-immobilier-taux-zero/",
+  "titre": "Décrochez votre prêt immobilier à 0% : voici comment faire, même si vous pensez ne pas être éligible !",
+  "description": false,
+  "h1": 1,
+  "mots": 694
+ },
+ {
+  "url": "/que-valent-les-produits-proposes-par-les-influenceurs/",
+  "titre": "Attention! la vérité choquante derrière les produits des influenceurs dévoilée",
+  "description": false,
+  "h1": 1,
+  "mots": 628
+ },
+ {
+  "url": "/durabilite-produit-ikea/",
+  "titre": "Durabilité des produits ikea : la vérité choquante que vous devez connaître !",
+  "description": false,
+  "h1": 1,
+  "mots": 714
+ },
+ {
+  "url": "/que-valent-les-produits-lidl-a-petit-prix/",
+  "titre": "Produits lidl à bas prix : la vérité choquante derrière leurs incroyables offres !",
+  "description": false,
+  "h1": 1,
+  "mots": 656
+ },
+ {
+  "url": "/abonnement-netflix-augmentation/",
+  "titre": "Alerte! votre abonnement netflix va coûter plus cher - voici pourquoi (et ce que vous pouvez faire)",
+  "description": false,
+  "h1": 1,
+  "mots": 310
+ },
+ {
+  "url": "/montant-pension-ideale-pour-un-couple/",
+  "titre": "Comment atteindre les 3 450 €/mois : le secret d'une retraite heureuse en couple révélé !",
+  "description": false,
+  "h1": 1,
+  "mots": 612
+ },
+ {
+  "url": "/le-moyen-le-plus-economique-pour-chauffer-de-l-eau/",
+  "titre": "Comment chauffer votre eau et économiser une fortune : la méthode surprenante !",
+  "description": false,
+  "h1": 1,
+  "mots": 642
+ },
+ {
+  "url": "/appareil-electrique-comment-reduire-leur-consommation/",
+  "titre": "Stoppez le gaspillage : la méthode surprenante pour réduire de 65% votre consommation électrique !",
+  "description": false,
+  "h1": 1,
+  "mots": 600
+ },
+ {
+  "url": "/que-valent-vraiment-les-robots-connectes-qui-cuisinent-seul/",
+  "titre": "Robots de cuisine autonomes : la vérité choquante derrière leur efficacité !",
+  "description": false,
+  "h1": 1,
+  "mots": 613
+ },
+ {
+  "url": "/comment-nettoyer-a-la-perfection-le-verre-de-votre-four/",
+  "titre": "Dites adieu à la saleté : votre vitre de four impeccable en 3 étapes surprenantes !",
+  "description": false,
+  "h1": 1,
+  "mots": 603
+ },
+ {
+  "url": "/que-valent-les-produits-vendus-a-la-foire/",
+  "titre": "Arnaque ou bonne affaire? le vrai du faux des produits à la foire dévoilé!",
+  "description": false,
+  "h1": 1,
+  "mots": 675
+ },
+ {
+  "url": "/combien-gagne-le-joueur-qui-remporte-le-ballon-d-or/",
+  "titre": "Le salaire incroyable du vainqueur du ballon d'or dévoilé : vous serez stupéfaits !",
+  "description": false,
+  "h1": 1,
+  "mots": 653
+ },
+ {
+  "url": "/voiture-diesel-ou-essence-laquelle-est-la-plus-economique/",
+  "titre": "Essence ou diesel : la réponse choc sur la plus économique pourrait vous surprendre !",
+  "description": false,
+  "h1": 1,
+  "mots": 654
+ },
+ {
+  "url": "/les-montres-connectees-ne-seduisent-plus/",
+  "titre": "Alerte : les montres connectées perdent leur magie, voici pourquoi !",
+  "description": false,
+  "h1": 1,
+  "mots": 669
+ },
+ {
+  "url": "/argent/",
+  "titre": "Découvrez le secret pour maximiser chaque centime de votre argent au quotidien !",
+  "description": false,
+  "h1": 1,
+  "mots": 683
+ },
+ {
+  "url": "/sante/",
+  "titre": "Le prix choc de notre santé révélé : Ce que vous dépensez vraiment chaque année !",
+  "description": false,
+  "h1": 1,
+  "mots": 661
+ },
+ {
+  "url": "/consommation/",
+  "titre": "Consommer aux meilleurs prix : Secrets et astuces",
+  "description": false,
+  "h1": 1,
+  "mots": 662
+ },
+ {
+  "url": "/top-10-des-montres-les-plus-cheres-du-monde/",
+  "titre": "Découvrez les 10 montres qui coûtent une fortune : vous n'imaginerez jamais la 3ème !",
+  "description": false,
+  "h1": 1,
+  "mots": 670
+ },
+ {
+  "url": "/payer-droit-de-succession-avant-percevoir-heritage/",
+  "titre": "Attention : devez-vous vraiment payer les droits de succession avant de toucher votre héritage ?",
+  "description": false,
+  "h1": 1,
+  "mots": 663
+ },
+ {
+  "url": "/chateau-de-versaille-de-nouveau-evacue/",
+  "titre": "Le Château de Versailles à nouveau évacué pour des raisons de sécurité",
+  "description": false,
+  "h1": 1,
+  "mots": 422
+ },
+ {
+  "url": "/age-pour-rediger-testament/",
+  "titre": "À quel âge rédiger votre testament ? les risques d'attendre sont choquants !",
+  "description": false,
+  "h1": 1,
+  "mots": 640
+ },
+ {
+  "url": "/duree-de-mariage-minimum-pour-avoir-la-pension-de-reversion/",
+  "titre": "Seulement x années de mariage pour toucher la pension de réversion ? la vérité révélée !",
+  "description": false,
+  "h1": 1,
+  "mots": 631
+ },
+ {
+  "url": "/decrocher-un-stage-remunere/",
+  "titre": "Comment j'ai obtenu un stage rémunéré en seulement 7 jours : méthode infaillible !",
+  "description": false,
+  "h1": 1,
+  "mots": 578
+ },
+ {
+  "url": "/comment-obtenir-un-cdi/",
+  "titre": "Cdi: la méthode surprenante pour décrocher le contrat que tout le monde s'arrache!",
+  "description": false,
+  "h1": 1,
+  "mots": 651
+ },
+ {
+  "url": "/panique-carrefour-bonneveine-a-marseille/",
+  "titre": "Panique à Carrefour Bonneveine à Marseille suite à une rumeur d'une prise d'otage par un homme armé",
+  "description": false,
+  "h1": 1,
+  "mots": 553
+ },
+ {
+  "url": "/salaire-moyen-job-d-hiver/",
+  "titre": "Décrochez un job d'hiver et gagnez jusqu'à 2700€ par mois - voici comment !",
+  "description": false,
+  "h1": 1,
+  "mots": 232
+ },
+ {
+  "url": "/heritage-alain-delon/",
+  "titre": "Alain delon : les détails chocs et inattendus de son héritage !",
+  "description": false,
+  "h1": 1,
+  "mots": 597
+ },
+ {
+  "url": "/lancer-un-business-en-ligne-en-2023/",
+  "titre": "Vous voulez gagner 5 762€/mois? voici comment démarrer votre business en ligne dès maintenant!",
+  "description": false,
+  "h1": 1,
+  "mots": 532
+ },
+ {
+  "url": "/gagner-de-l-argent-avec-des-podcasts/",
+  "titre": "Vous rêvez de revenus passifs? voici comment les podcasts peuvent vous rendre riche!",
+  "description": false,
+  "h1": 1,
+  "mots": 631
+ },
+ {
+  "url": "/top-5-des-facons-de-gagner-de-l-argent-sans-travailler/",
+  "titre": "Gagnez 1 211 108€ en un an : voici les 5 méthodes incroyables sans lever le petit doigt!",
+  "description": false,
+  "h1": 1,
+  "mots": 575
+ },
+ {
+  "url": "/investir-dans-scpi/",
+  "titre": "Vous rêvez d'une fortune? voici comment les scpi pourraient faire de vous le prochain millionnaire!",
+  "description": false,
+  "h1": 1,
+  "mots": 632
+ },
+ {
+  "url": "/investir-dans-l-or/",
+  "titre": "Pourquoi 87,4% des français choisissent l'or comme refuge? vous devriez faire de même!",
+  "description": false,
+  "h1": 1,
+  "mots": 611
+ },
+ {
+  "url": "/salaire-des-medecins/",
+  "titre": "Comment ces médecins gagnent-ils 1 391 402 € par an? la réponse va vous surprendre!",
+  "description": false,
+  "h1": 1,
+  "mots": 624
+ },
+ {
+  "url": "/budget-minimum-pour-devenir-proprietaire-d-une-maison/",
+  "titre": "Vous rêvez d'une maison? Découvrez combien économiser pour franchir le pas!",
+  "description": false,
+  "h1": 1,
+  "mots": 713
+ },
+ {
+  "url": "/probabilite-de-gagner-au-loto/",
+  "titre": "Voici la raison stupéfiante pour laquelle vous ne gagnerez jamais au loto",
+  "description": false,
+  "h1": 1,
+  "mots": 617
+ },
+ {
+  "url": "/top-5-des-metiers-qui-rapportent-le-plus/",
+  "titre": "Top 5 des métiers les mieux rémunérés",
+  "description": false,
+  "h1": 1,
+  "mots": 616
+ },
+ {
+  "url": "/payer-moins-cher-billet-d-avion/",
+  "titre": "Voici la méthode ultime qui vous permet de payer moins cher votre billet d'avion !",
+  "description": false,
+  "h1": 1,
+  "mots": 590
+ },
+ {
+  "url": "/augmenter-son-pouvoir-d-achat/",
+  "titre": "Vous rêvez d'une vie plus aisée? voici comment booster radicalement votre pouvoir d'achat en 2023!",
+  "description": false,
+  "h1": 1,
+  "mots": 571
+ },
+ {
+  "url": "/placement-fond-euros-ou-unite-de-compte/",
+  "titre": "Vous hésitez entre fonds euros et unité de compte? la réponse choc qui pourrait changer votre vie financière!",
+  "description": false,
+  "h1": 1,
+  "mots": 593
+ },
+ {
+  "url": "/addiction-aux-paris-sportifs-et-casino-en-ligne/",
+  "titre": "Attention! l'erreur fatale que 87,4% des joueurs commettent avec les paris en ligne",
+  "description": false,
+  "h1": 1,
+  "mots": 623
+ },
+ {
+  "url": "/salaires-chefs-d-entreprise-en-france/",
+  "titre": "Vous ne croirez jamais combien gagnent ces pdg en france !",
+  "description": false,
+  "h1": 1,
+  "mots": 597
+ },
+ {
+  "url": "/les-meilleurs-produits-d-epargne-en-2023/",
+  "titre": "Ces produits d'épargne 2023 vont booster votre argent !",
+  "description": false,
+  "h1": 1,
+  "mots": 557
+ },
+ {
+  "url": "/angoisse-financiere-inflation/",
+  "titre": "Attention! l'inflation menace votre porte-monnaie: voici comment vous protéger!",
+  "description": false,
+  "h1": 1,
+  "mots": 582
+ },
+ {
+  "url": "/loi-sur-le-rachat-de-credit/",
+  "titre": "Attention! ne faites jamais cette erreur avec le rachat de crédit - voici pourquoi",
+  "description": false,
+  "h1": 1,
+  "mots": 608
+ },
+ {
+  "url": "/insatisfaction-au-travail/",
+  "titre": "Envie de tout plaquer au boulot ? vous n'êtes pas seul : la raison est surprenante !",
+  "description": false,
+  "h1": 1,
+  "mots": 643
+ },
+ {
+  "url": "/baisse-prix-carburant/",
+  "titre": "Vous ne croirez jamais pourquoi le prix du carburant a chuté aujourd'hui!",
+  "description": false,
+  "h1": 1,
+  "mots": 611
+ },
+ {
+  "url": "/baisse-des-prix-en-immobilier/",
+  "titre": "Attention! votre maison perd-elle de la valeur? la chute inattendue des prix immobiliers!",
+  "description": false,
+  "h1": 1,
+  "mots": 599
+ },
+ {
+  "url": "/le-taux-d-endettement-maximal-de-35/",
+  "titre": "Attention! pourquoi ne devriez-vous jamais dépasser ce taux d'endettement de 35%?",
+  "description": false,
+  "h1": 1,
+  "mots": 602
+ },
+ {
+  "url": "/comment-obtenir-pret-immobilier-en-2023/",
+  "titre": "Voici comment décrocher votre prêt immobilier en 2023 – vous ne croirez pas à cette astuce !",
+  "description": false,
+  "h1": 1,
+  "mots": 598
+ },
+ {
+  "url": "/banques-pretent-de-moins-en-moins/",
+  "titre": "Attention! votre banque pourrait refuser votre prêt – voici pourquoi",
+  "description": false,
+  "h1": 1,
+  "mots": 609
+ },
+ {
+  "url": "/hausse-des-taux-pret-immobilier/",
+  "titre": "Attention, votre maison pourrait coûter plus cher : la mauvaise nouvelle sur les taux de prêt!",
+  "description": false,
+  "h1": 1,
+  "mots": 605
+ },
+ {
+  "url": "/pret-bancaire-accorde-malgre-fort-endettement/",
+  "titre": "Vous êtes surendetté? voici comment ce prêt a été accordé malgré tout!",
+  "description": false,
+  "h1": 1,
+  "mots": 681
+ },
+ {
+  "url": "/placer-son-argent-sans-risque/",
+  "titre": "Vous placez encore votre argent à la banque? découvrez cette méthode sûre à 99,4%!",
+  "description": false,
+  "h1": 1,
+  "mots": 578
+ },
+ {
+  "url": "/que-risque-sur-l-epargne-d-une-faillite-bancaire/",
+  "titre": "Attention ! votre épargne en danger en cas de faillite bancaire ? voici ce qu'il faut savoir.",
+  "description": false,
+  "h1": 1,
+  "mots": 556
+ },
+ {
+  "url": "/garder-de-l-argent-liquide-chez-soi/",
+  "titre": "Attention : pourquoi garder de l'argent liquide chez vous pourrait être une erreur fatale!",
+  "description": false,
+  "h1": 1,
+  "mots": 601
+ },
+ {
+  "url": "/laisser-trop-d-argent-sur-son-compte-courant/",
+  "titre": "Attention! laissez-vous trop d'argent sur votre compte? découvrez pourquoi c'est une grave erreur!",
+  "description": false,
+  "h1": 1,
+  "mots": 608
+ },
+ {
+  "url": "/ou-placer-son-argent-en-2023/",
+  "titre": "Vous avez de l'argent à investir en 2023? voici la stratégie n°1 à adopter absolument!",
+  "description": false,
+  "h1": 1,
+  "mots": 484
+ },
+ {
+  "url": "/gagner-de-l-argent-en-repondant-a-des-sondages/",
+  "titre": "Vous ne croirez jamais combien j'ai gagné juste en répondant à ces sondages!",
+  "description": false,
+  "h1": 1,
+  "mots": 606
+ },
+ {
+  "url": "/inegalite-de-salaire-hommes-et-femmes/",
+  "titre": "Vous ne croirez pas l'écart de salaire entre hommes et femmes en 2023!",
+  "description": false,
+  "h1": 1,
+  "mots": 659
+ },
+ {
+  "url": "/montant-de-l-argent-de-poches-chez-les-ados/",
+  "titre": "97,6% des ados reçoivent ça comme argent de poche : vous seriez surpris !",
+  "description": false,
+  "h1": 1,
+  "mots": 604
+ },
+ {
+  "url": "/exemple-de-gaspillage-d-argent-public/",
+  "titre": "Vous ne croirez jamais comment votre argent est gaspillé par l'état!",
+  "description": false,
+  "h1": 1,
+  "mots": 514
+ },
+ {
+  "url": "/attention-aux-paris-sportifs-et-poker-en-ligne/",
+  "titre": "Attention! les risques des paris sportifs et poker en ligne que vous ignorez sûrement.",
+  "description": false,
+  "h1": 1,
+  "mots": 572
+ },
+ {
+  "url": "/se-chauffer-pas-cher-en-hiver/",
+  "titre": "Vous avez froid? voici comment économiser sur votre chauffage cet hiver!",
+  "description": false,
+  "h1": 1,
+  "mots": 566
+ },
+ {
+  "url": "/devalorisation-du-prix-d-une-television-dans-le-temps/",
+  "titre": "Vous ne croirez jamais à quelle vitesse le prix des télévisions s'effondre!",
+  "description": false,
+  "h1": 1,
+  "mots": 570
+ },
+ {
+  "url": "/que-vaut-les-articles-premier-prix/",
+  "titre": "Vous risquez gros avec ces articles premier prix : voici pourquoi!",
+  "description": false,
+  "h1": 1,
+  "mots": 622
+ },
+ {
+  "url": "/portable-neuf-ou-reconditionne-lequel-est-le-moins-cher/",
+  "titre": "Pourquoi payer plus? la vérité surprenante derrière les portables neufs vs. reconditionnés!",
+  "description": false,
+  "h1": 1,
+  "mots": 568
+ },
+ {
+  "url": "/location-recuperer-son-depot-garantie/",
+  "titre": "Ne perdez pas un centime ! voici comment récupérer tout votre dépôt de garantie.",
+  "description": false,
+  "h1": 1,
+  "mots": 633
+ },
+ {
+  "url": "/heritage-succession-grands-principes/",
+  "titre": "Vous héritez ? les erreurs fatales à éviter lors d'une succession!",
+  "description": false,
+  "h1": 1,
+  "mots": 613
+ },
+ {
+  "url": "/mariage-concubinage-choix-le-moins-cher/",
+  "titre": "Pourquoi ce choix pourrait vous coûter cher : mariage ou concubinage?",
+  "description": false,
+  "h1": 1,
+  "mots": 638
+ },
+ {
+  "url": "/eaux-de-pluie-obligation-des-particuliers/",
+  "titre": "Ne faites jamais cette erreur avec vos eaux de pluie : voici ce que tout particulier doit savoir!",
+  "description": false,
+  "h1": 1,
+  "mots": 632
+ }
+]
