@@ -82,6 +82,7 @@ _consignes_droit: &consignes_droit |
 rubriques:
   - nom: Rappels de produits
     slug: rappels-produits
+    menu: "Rappels"
     quota: 2
     priorite: 6
     intro: "Aliments, jouets, appareils, véhicules : les produits rappelés en France, d'après les fiches officielles RappelConso, et ce qu'il faut faire si vous les avez achetés."
@@ -100,6 +101,7 @@ rubriques:
 
   - nom: Prix & pouvoir d'achat
     slug: prix-pouvoir-achat
+    menu: "Prix"
     quota: 1
     priorite: 4
     intro: "Inflation, prix en rayon, carburants, loyers, aides et prestations : ce qui change pour votre budget."
@@ -117,6 +119,7 @@ rubriques:
 
   - nom: Arnaques & litiges
     slug: arnaques-litiges
+    menu: "Arnaques"
     quota: 1
     priorite: 5
     intro: "Escroqueries, démarchage abusif, faux sites, pratiques commerciales trompeuses : les alertes et les recours pour se défendre."
@@ -134,6 +137,7 @@ rubriques:
 
   - nom: Droits des consommateurs
     slug: droits-consommateurs
+    menu: "Vos droits"
     quota: 1
     priorite: 4
     intro: "Garanties, rétractation, résiliation, nouvelles lois et décisions de justice : ce que vous pouvez exiger."
@@ -148,6 +152,7 @@ rubriques:
 
   - nom: Énergie
     slug: energie
+    menu: "Énergie"
     quota: 1
     intro: "Électricité, gaz, fioul, carburants, rénovation : les tarifs, les aides et les règles qui changent."
     photos_defaut: ["Electricity meter", "Linky", "Gas meter", "Radiator", "Heat pump"]
@@ -159,6 +164,7 @@ rubriques:
 
   - nom: Banque & assurance
     slug: banque-assurance
+    menu: "Banque"
     quota: 1
     intro: "Frais bancaires, crédit, épargne réglementée, assurance habitation, auto et santé : les changements qui vous concernent."
     photos_defaut: ["Bank branch France", "Credit card", "Automated teller machine", "Insurance contract", "Euro coins"]
@@ -175,6 +181,7 @@ rubriques:
 
   - nom: Télécoms
     slug: telecoms
+    menu: "Télécoms"
     quota: 1
     intro: "Forfaits mobiles, box internet, fibre, démarchage téléphonique : l'actualité des opérateurs vue côté abonnés."
     photos_defaut: ["Smartphone", "Optical fiber", "Wi-Fi router", "Mobile phone", "Telephone exchange"]
@@ -188,6 +195,7 @@ rubriques:
 
   - nom: Alimentation
     slug: alimentation
+    menu: "Alimentation"
     quota: 1
     intro: "Étiquetage, qualité, origine, additifs, contrôles sanitaires et prix de l'alimentation."
     photos_defaut: ["Supermarket food", "Fresh vegetables market", "Food label", "Grocery shopping", "Bakery France"]
@@ -203,6 +211,7 @@ rubriques:
 
   - nom: International
     slug: international
+    menu: "Monde"
     quota: 1
     secours: true      # ne publie que si l'actualité française n'a pas suffi
     intro: "Ce qui se passe ailleurs en Europe et dans le monde pour les consommateurs, expliqué en français."

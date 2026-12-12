@@ -156,7 +156,7 @@ LOGO_SVG = ('<svg class="oeil" viewBox="0 0 64 40" aria-hidden="true">'
 
 def page(titre, contenu, description="", canonique="/", extra_head="", actif="", titre_exact=None, index=True, sans_description=False):
     nav = f'<a href="/le-fil"{" class=actif" if actif == "fil" else ""}>Le fil</a>'
-    nav += "".join(f'<a href="/rubrique/{s}"{" class=actif" if s == actif else ""}>{e(r["nom"])}</a>' for s, r in ACTU.items())
+    nav += "".join(f'<a href="/rubrique/{s}"{" class=actif" if s == actif else ""}>{e(r.get("menu") or r["nom"])}</a>' for s, r in ACTU.items() if not r.get("secours"))
     nav += f'<a href="/conseils"{" class=actif" if actif == "guides" or actif in SECTIONS else ""}>Conseils</a>'
     titre_complet = titre_exact or (f"{titre} | {SITE['nom']}" if titre != SITE["nom"] else f"{SITE['nom']} : {SITE['slogan']}")
     robots = ('<meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1">\n'
