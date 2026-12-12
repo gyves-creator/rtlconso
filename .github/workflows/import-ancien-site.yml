@@ -1,0 +1,36 @@
+name: Import de l'ancien site
+
+# Copie unique des pages de l'ancien WordPress (lancée automatiquement quand le script change, ou à la main).
+on:
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: ["outils/import_wordpress.py"]
+
+permissions:
+  contents: write
+
+concurrency:
+  group: publication
+  cancel-in-progress: false
+
+jobs:
+  importer:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install -r requirements.txt
+      - run: python outils/import_wordpress.py
+      - name: Enregistrer les pages copiées
+        if: always()
+        run: |
+          git config user.name "rtlconso-robot"
+          git config user.email "rtlconso-robot@users.noreply.github.com"
+          git add content state legacy archives-wordpress
+          git diff --cached --quiet || git commit -m "Import des pages de l'ancien WordPress"
+          git pull --rebase origin main
+          git push

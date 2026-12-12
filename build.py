@@ -457,11 +457,25 @@ def page_rubrique(slug, actus):
     ecrire(f"/rubrique/{slug}", page(r["nom"], contenu, intro, f"/rubrique/{slug}", actif=slug, index=bool(liste)))
 
 
+def _ancienne_actualite():
+    """Ancienne page WordPress « Actualité » (/actualite/) : gardée à la même adresse, avec son title, sa description et son H1."""
+    return lire_json(RACINE / "state" / "ancienne_actualite.json", None)
+
+
+URL_ACTUALITE = "/actualite/" if (RACINE / "state" / "ancienne_actualite.json").exists() else "/actualite"
+
+
 def page_actualite(actus):
-    contenu = (ariane([("Accueil", "/"), ("Actualité", "/actualite")]) + '<h1 class="titre-rubrique">Toute l\'actualité</h1>'
+    anc = _ancienne_actualite() or {}
+    h1 = anc.get("h1") or "Toute l'actualité"
+    contenu = (ariane([("Accueil", "/"), ("Actualité", URL_ACTUALITE)]) + f'<h1 class="titre-rubrique">{e(h1)}</h1>'
                '<p class="intro">Prix, arnaques, rappels de produits, droits, énergie, banque, télécoms, alimentation : toutes nos informations, de la plus récente à la plus ancienne.</p>')
     contenu += '<div class="grille grille-rubrique">' + "".join(carte(a) for a in actus[:90]) + "</div>" if actus else "<p>Les premiers articles arrivent bientôt.</p>"
-    ecrire("/actualite", page("Actualité", contenu, "Toute l'actualité de la consommation : prix, arnaques, rappels de produits, droits des consommateurs.", "/actualite"))
+    if anc.get("html"):
+        contenu += f'<section class="bloc texte-accueil"><div class="texte">{anc["html"]}</div></section>'
+    desc = anc.get("description") if anc else "Toute l'actualité de la consommation : prix, arnaques, rappels de produits, droits des consommateurs."
+    ecrire(URL_ACTUALITE, page("Actualité", contenu, desc, URL_ACTUALITE, titre_exact=anc.get("titre_exact"),
+                               sans_description=bool(anc) and not anc.get("description")))
 
 
 def page_guides(guides):
@@ -623,12 +637,13 @@ def htaccess():
         "RewriteRule ^(wp-login\\.php|xmlrpc\\.php|wp-admin|wp-cron\\.php|wp-signup\\.php|wp-trackback\\.php|readme\\.html|license\\.txt) - [G,L]",
         "RewriteRule ^(feed|comments/feed)/?$ /rss.xml [R=301,L]",
         "RewriteRule ^(author|category|tag)/ / [R=301,L]",
-        "RewriteRule ^actualite/page/[0-9]+/?$ /actualite [R=301,L]",
+        f"RewriteRule ^actualite/page/[0-9]+/?$ {URL_ACTUALITE} [R=301,L]",
         "RewriteCond %{QUERY_STRING} (^|&)(p|page_id|cat|s)= [NC]",
         "RewriteRule ^(index\\.php)?$ /? [R=301,L]",
         "RewriteRule ^index\\.php$ / [R=301,L]",
         "",
         "# Adresses propres, sans extension ni barre finale : /actualite/mon-article est servie depuis actualite/mon-article.html",
+        "RewriteCond %{DOCUMENT_ROOT}/$1/index.html !-f",
         "RewriteCond %{DOCUMENT_ROOT}/$1.html -f",
         "RewriteRule ^([a-z0-9/-]+?)/$ /$1 [R=301,L]",
         "# Anciennes pages WordPress gardées avec leur barre finale (dossier/index.html) : /page -> /page/",
@@ -677,7 +692,7 @@ def flux_et_sitemaps(actus, guides, pages):
         lm = f"<lastmod>{lastmod}</lastmod>" if lastmod else ""
         return f"<url><loc>{e(absolu(u))}</loc>{lm}</url>"
     dernier = actus[0]["publie_le"] if actus else None
-    urls = [url_xml("/", dernier), url_xml("/actualite", dernier), url_xml("/le-fil"), url_xml("/conseils")]
+    urls = [url_xml("/", dernier), url_xml(URL_ACTUALITE, dernier), url_xml("/le-fil"), url_xml("/conseils")]
     urls += [url_xml(f"/rubrique/{s}") for s in ACTU if any(a["rubrique"] == s for a in actus)]
     urls += [url_xml(f"/conseils/{s}") for s in SECTIONS if any(g["rubrique"] == s for g in guides)]
     urls += [url_xml(url_de(a), a["publie_le"]) for a in actus]

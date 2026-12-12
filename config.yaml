@@ -17,7 +17,7 @@ site:
   adsense_emplacements:
     article_haut: ""
     article_bas: ""
-  ga4: ""                        # À COMPLÉTER : ID G-… de l'ancien thème s'il existe, sinon un nouveau
+  ga4: "G-KC185H4JKD"             # repris de l'ancien site
   contact: "contact@rtlconso.fr"
   # adresses des anciennes pages légales WordPress (gardées telles quelles, avec leur barre finale)
   url_mentions: "/mentions-legales/"
@@ -219,4 +219,6 @@ rubriques:
 
 # Rubriques « conseils » : pages reprises de l'ancien site (pas alimentées par le robot).
 sections:
+  - {nom: Nos dossiers conso, slug: dossiers, intro: "Prix, budget, alimentation, énergie, argent, droits : nos dossiers sur la consommation au quotidien."}
   - {nom: Crédit & rachat de crédit, slug: credit, intro: "Rachat de crédit consommation et immobilier : comprendre l'opération, ses coûts et ses conditions."}
+  - {nom: Le site, slug: le-site, intro: "Rédaction, mentions légales et confidentialité."}
