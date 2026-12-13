@@ -1,0 +1,38 @@
+{
+  "slug": "mtn-benin-expose-inquietudes-fiscales-couverture-arcep",
+  "titre": "MTN Bénin expose ses inquiétudes fiscales et de couverture à l’ARCEP",
+  "chapeau": "MTN Bénin a présenté à l’ARCEP ses préoccupations concernant les taxes et les exigences de couverture du réseau mobile. L’ARCEP a déclaré être prête à examiner les propositions tout en rappelant aux opérateurs d’améliorer la qualité du service aux abonnés.",
+  "corps": "## Rencontre du 10 décembre entre MTN Bénin et l’ARCEP\nLe 10 décembre, une délégation de MTN Bénin, dirigée par Uche Ofodile, s’est rendue au siège de l’Autorité de régulation des communications électroniques et des postes (ARCEP) pour exposer ses revendications. L’opérateur a soulevé deux axes majeurs : le poids des redevances fiscales appliquées au secteur et les obligations de couverture du réseau mobile dans l’ensemble du territoire.\n\n## Propositions sur les taxes et la couverture du réseau\nMTN Bénin a demandé une révision des redevances du secteur ainsi qu’une adaptation des critères de mesure de la performance des réseaux aux spécificités géographiques. L’entreprise a également évoqué les contraintes d’investissement dans les zones où la rentabilité est faible, rappelant que les exigences de couverture peuvent impacter la viabilité économique des sites d’accès.\n\n## Position de l’ARCEP\nDans une communication du 12 décembre, l’ARCEP a indiqué avoir pris acte des propositions sans annoncer de modification immédiate des taxes ni des obligations de couverture. Le régulateur a toutefois insisté sur la nécessité d’améliorer rapidement la qualité des prestations offertes aux abonnés. Il a confirmé être prêt à étudier les suggestions de l’opérateur dans le cadre de la concertation engagée le 2 décembre.\n\nLa concertation entre l’ARCEP et les opérateurs a débuté le 2 décembre. Au cours d’une réunion du 7 décembre avec les fournisseurs d’accès à Internet, les coûts d’infrastructure et les contraintes d’investissement dans les zones peu rentables avaient déjà été abordés. Ces échanges montrent que la question des taxes et de la couverture s’inscrit dans un débat plus large sur la viabilité des réseaux dans les zones à faible densité.\n\n## Que faire les consommateurs ?\nLes abonnés qui constatent une dégradation de la qualité du service peuvent signaler le problème directement à l’ARCEP via son site internet ou par courrier. Cette démarche permet à l’autorité de suivre les difficultés rencontrées sur le terrain et d’éventuellement intervenir auprès des opérateurs.",
+  "mots_cles": [
+    "MTN Bénin",
+    "ARCEP",
+    "taxes télécom",
+    "couverture réseau",
+    "qualité service"
+  ],
+  "rubrique": "telecoms",
+  "publie_le": "2026-12-13T06:19:33+00:00",
+  "photo": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e1/MTN_Mast_in_kaduna_state1.jpg/1280px-MTN_Mast_in_kaduna_state1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "credit": "Anasskoko",
+    "licence": "CC BY-SA 4.0",
+    "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:MTN_Mast_in_kaduna_state1.jpg",
+    "legende": "MTN mast in kaduna",
+    "source": "Wikimedia Commons",
+    "cle": "commons:File:MTN Mast in kaduna state1.jpg"
+  },
+  "sources": [
+    {
+      "media": "BENIN WEB TV",
+      "titre": "MTN Bénin soumet à l’ARCEP ses préoccupations sur les taxes et la couverture du réseau",
+      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPeEliTkVJd0pwS1U4T1RwSm9GdS1VMFp6N3ZKWTZlekNvZHRlajdHOTB2ZG9sZkVZak4wdXJJellfeUFCYUswT21sYV9wVHZsM1hwSUxnckNQd29jYjk3VTJzWHBySmFRc3g5Z19VRkZiZ2ZwLVk3NUYtbHJkN1BmWXM3UQ?oc=5"
+    },
+    {
+      "media": "Benin Web TV",
+      "titre": "MTN Bénin soumet à l’ARCEP ses préoccupations sur les taxes et la couverture du réseau",
+      "url": "https://beninwebtv.com/benin-mtn-arcep-taxes-couverture-reseau-decembre-2026/"
+    }
+  ],
+  "modele": "groq/openai/gpt-oss-120b"
+}

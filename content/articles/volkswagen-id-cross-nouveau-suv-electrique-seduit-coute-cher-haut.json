@@ -1,0 +1,33 @@
+{
+  "slug": "volkswagen-id-cross-nouveau-suv-electrique-seduit-coute-cher-haut",
+  "titre": "Volkswagen ID.Cross : le nouveau SUV électrique qui séduit mais coûte cher en haut de gamme",
+  "chapeau": "Volkswagen élargit sa gamme ID avec le SUV urbain ID.Cross, présenté comme une version robuste de la citadine ID.Polo. Le modèle séduit en version de base, mais les finitions haut de gamme affichent un prix élevé.",
+  "corps": "## Un SUV électrique au design urbain\nVolkswagen poursuit le déploiement de sa gamme de véhicules électriques ID en ajoutant le SUV ID.Cross. Conçu pour les déplacements en ville, il partage sa plate‑forme technique avec la petite ID.Polo. Selon UFC‑Que Choisir, le véhicule se distingue par une bonne qualité de fabrication et des prestations routières satisfaisantes.\n\n## Version de base ou finitions haut de gamme ?\nL’analyse souligne que la version d’entrée de gamme de l’ID.Cross reste attractive pour les consommateurs recherchant un véhicule électrique compact et fiable. En revanche, les options et finitions supérieures augmentent sensiblement le prix, ce qui peut rendre le modèle moins accessible. Les acheteurs sont invités à comparer les différentes configurations afin d’ajuster leur budget aux besoins réels.\n\n## Conseils pratiques pour les futurs acquéreurs\nPour les consommateurs intéressés, il est recommandé de :\n- Vérifier les équipements inclus dans chaque finition ;\n- Demander un devis détaillé auprès du concessionnaire ;\n- Consulter les offres de financement ou de location‑longue durée proposées par le constructeur.\nCes démarches permettent de mieux anticiper le coût total d’acquisition et d’éviter les mauvaises surprises lors de la signature du contrat.\n\n## Où obtenir plus d’informations ?\nUFC‑Que Choisir invite les lecteurs à consulter son site pour accéder à l’article complet et aux tests détaillés. Les consommateurs peuvent également se rendre chez un concessionnaire Volkswagen pour un essai routier et obtenir des précisions sur les options disponibles.",
+  "mots_cles": [
+    "Volkswagen",
+    "SUV électrique",
+    "ID.Cross",
+    "consommateur",
+    "prix"
+  ],
+  "rubrique": "droits-consommateurs",
+  "publie_le": "2026-12-13T06:19:18+00:00",
+  "photo": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e9/Volkswagen_ID._Cross_IAA_2025_DSC_1830.jpg/1280px-Volkswagen_ID._Cross_IAA_2025_DSC_1830.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "credit": "Alexander-93",
+    "licence": "CC BY-SA 4.0",
+    "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Volkswagen_ID._Cross_IAA_2025_DSC_1830.jpg",
+    "legende": "Volkswagen_ID. Cross_IAA_2025 at IAA 2025",
+    "source": "Wikimedia Commons",
+    "cle": "commons:File:Volkswagen ID. Cross IAA 2025 DSC 1830.jpg"
+  },
+  "sources": [
+    {
+      "media": "UFC-Que Choisir",
+      "titre": "Volkswagen ID.Cross - Premières impressions",
+      "url": "https://www.quechoisir.org/actualite-volkswagen-id-cross-premieres-impressions-n180108/"
+    }
+  ],
+  "modele": "groq/openai/gpt-oss-120b"
+}
