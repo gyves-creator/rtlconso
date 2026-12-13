@@ -192,5 +192,23 @@
     "titres_sources": [
       "Vacances d'hiver : VVF adapte ses offres face à l'inflation"
     ]
+  },
+  {
+    "titre": "Pouvoir d'achat du pin en hausse au marché de Hoang Hoa Tham",
+    "texte": "Le pouvoir d'achat du pin au marché de Hoang Hoa Tham augmenterait à l'approche de Noël. Cette hausse refléterait la demande saisonnière des consommateurs.",
+    "rubrique": "prix-pouvoir-achat",
+    "publie_le": "2026-12-13T14:18:35+00:00",
+    "titres_sources": [
+      "Le pouvoir d'achat du pin au marché aux fleurs de Hoang Hoa Tham augmente à l'approche de Noël"
+    ]
+  },
+  {
+    "titre": "Le président de la FNSEA alerte sur une baisse des prix alimentaires",
+    "texte": "Le président de la FNSEA, Arnaud Rousseau, déclarerait qu'il ne faut pas subir une nouvelle baisse des prix alimentaires. Il soulignerait que les prix restent en hausse dans les supermarchés et que la dynamique persiste.",
+    "rubrique": "prix-pouvoir-achat",
+    "publie_le": "2026-12-13T14:18:35+00:00",
+    "titres_sources": [
+      "«Pas question de subir à nouveau une baisse des prix» : le patron des agriculteurs prévient sur vos courses"
+    ]
   }
 ]
