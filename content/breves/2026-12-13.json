@@ -228,5 +228,23 @@
     "titres_sources": [
       "Taux de change FIX, TIIE, UDI et inflation aujourd'hui"
     ]
+  },
+  {
+    "titre": "Salaires 2027 : hausse moyenne insuffisante face à l’inflation",
+    "texte": "Les salaires en 2027 pourraient augmenter en moyenne, mais ne compenseraient pas l’inflation. Les salariés continueraient à voir leur pouvoir d’achat diminuer.",
+    "rubrique": "prix-pouvoir-achat",
+    "publie_le": "2026-12-13T16:18:34+00:00",
+    "titres_sources": [
+      "Salaires 2027 : la hausse moyenne ne compense pas l’inflation"
+    ]
+  },
+  {
+    "titre": "Latecoere confronté à l’inflation et à la hausse des coûts",
+    "texte": "Latecoere pourrait voir ses résultats affectés par l’inflation et la hausse des coûts. L’entreprise anticiperait une pression sur ses marges.",
+    "rubrique": "prix-pouvoir-achat",
+    "publie_le": "2026-12-13T16:18:34+00:00",
+    "titres_sources": [
+      "Latecoere : impacté par l'inflation et la hausse des coûts"
+    ]
   }
 ]
