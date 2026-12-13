@@ -101,5 +101,23 @@
     "titres_sources": [
       "Décembre sous tension : quand les repères du quotidien vacillent entre hausse du Smic, énergie et arbitrages de fin d’année"
     ]
+  },
+  {
+    "titre": "Manifestation qualifiée de sacrifice financier pour le pouvoir d’achat",
+    "texte": "Selon Kaolin radio, une manifestation serait présentée comme un sacrifice financier visant à soutenir le pouvoir d’achat. Les manifestants demanderaient des mesures d’allègement du coût de la vie.",
+    "rubrique": "prix-pouvoir-achat",
+    "publie_le": "2026-12-13T09:48:35+00:00",
+    "titres_sources": [
+      "Manifestation : un sacrifice financier pour le pouvoir d’achat"
+    ]
+  },
+  {
+    "titre": "Option Tempo d'EDF : 818 000 abonnés, -85 600 depuis le pic de mai 2025",
+    "texte": "Selon www.actual-immo.fr, l’option Tempo d’EDF compterait 818 000 logements abonnés, soit 85 600 de moins qu’au pic enregistré en mai 2025. Cette baisse reflète un désengagement des foyers de l’offre tarifaire.",
+    "rubrique": "energie",
+    "publie_le": "2026-12-13T09:48:35+00:00",
+    "titres_sources": [
+      "Option Tempo d'EDF : 818 000 logements abonnés, mais 85 600 de moins qu'au pic de mai 2025"
+    ]
   }
 ]
