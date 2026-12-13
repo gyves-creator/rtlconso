@@ -37,5 +37,23 @@
     "titres_sources": [
       "Changement de chauffage : voici les nouveaux montants d'aides pour installer une pompe à chaleur air-eau"
     ]
+  },
+  {
+    "titre": "MaPrimeRénov' 2027 : incertitude sur l’examen des dossiers",
+    "texte": "Le dispositif MaPrimeRénov' sera recentré en 2027, mais aucune indication n’a été donnée sur l’organisme chargé d’étudier les dossiers. Cette question reste en suspens.",
+    "rubrique": "energie",
+    "publie_le": "2026-12-13T06:48:36+00:00",
+    "titres_sources": [
+      "MaPrimeRénov’ en 2027 : qui examinera votre dossier après le recentrage annoncé ?"
+    ]
+  },
+  {
+    "titre": "Fed : inflation inquiète, nouvelles hausses de taux envisagées",
+    "texte": "Les responsables de la Réserve fédérale déclarent que l’inflation demeure une préoccupation majeure et envisagent deux à trois relèvements supplémentaires des taux d’intérêt. Aucun calendrier précis n’a été communiqué.",
+    "rubrique": "prix-pouvoir-achat",
+    "publie_le": "2026-12-13T06:48:36+00:00",
+    "titres_sources": [
+      "Les responsables de la Fed restent préoccupés par l'inflation et envisagent de relever les taux d'intérêt deux à trois fois de plus."
+    ]
   }
 ]
