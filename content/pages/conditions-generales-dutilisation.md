@@ -9,7 +9,7 @@ Les présentes conditions encadrent l'utilisation du site **rtlconso.fr**, site 
 
 ## Un site d'information, sans vente
 
-RTL Conso ne vend aucun produit et ne propose aucun service financier, juridique ou de courtage. Les informations publiées sont générales : elles ne tiennent pas compte de votre situation personnelle et ne remplacent pas l'avis d'un professionnel (avocat, association de consommateurs, conseiller bancaire).
+Le Fil Conso ne vend aucun produit et ne propose aucun service financier, juridique ou de courtage. Les informations publiées sont générales : elles ne tiennent pas compte de votre situation personnelle et ne remplacent pas l'avis d'un professionnel (avocat, association de consommateurs, conseiller bancaire).
 
 ## Contenus
 

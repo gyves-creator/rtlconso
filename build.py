@@ -191,7 +191,7 @@ def page(titre, contenu, description="", canonique="/", extra_head="", actif="",
 <footer class="pied">
   <div class="pied-grille">
     <div><a href="/" class="logo petit">{LOGO_SVG}<span>{e(SITE["nom"])}</span></a>
-    <p>{e(SITE['nom'])} est un site d'information indépendant sur la consommation, sans lien avec le groupe RTL. Nos articles ne remplacent pas un conseil juridique personnalisé.</p></div>
+    <p>{e(SITE['nom'])} est un site d'information indépendant sur la consommation. Nos articles ne remplacent pas un conseil juridique personnalisé.</p></div>
     <nav><strong>Actualité</strong>{nav.replace('<a href="/conseils"', '<a hidden href="/conseils"')}</nav>
     <nav><strong>Conseils</strong>{pied_guides}</nav>
     <nav><strong>Le site</strong><a href="/a-propos">Qui sommes-nous</a><a href="/charte-editoriale">Charte éditoriale</a><a href="/contact">Contact</a><a href="{SITE.get('url_mentions', '/mentions-legales')}">Mentions légales</a><a href="{SITE.get('url_confidentialite', '/politique-de-confidentialite')}">Confidentialité et cookies</a><a href="/conditions-generales-dutilisation">Conditions d'utilisation</a>{'<a href="/newsletter">Newsletter</a>' if NL.get("formulaire") else ""}<a href="/rss.xml">Flux RSS</a></nav>
@@ -387,11 +387,11 @@ def lignes_fil(actus, breves, n=None, avec_jour=False):
 def page_fil(actus, breves):
     limite = maintenant() - timedelta(days=7)
     recents = [a for a in actus if dt(a["publie_le"]) >= limite]
-    contenu = (ariane([("Accueil", "/"), ("Le fil", "/le-fil")]) + '<h1 class="titre-rubrique">Le fil conso</h1>'
+    contenu = (ariane([("Accueil", "/"), ("Le fil", "/le-fil")]) + '<h1 class="titre-rubrique">Le fil en continu</h1>'
                '<p class="intro">Toutes les informations de la filière, au fil de l\'eau : nos articles et nos brèves des 7 derniers jours, mis à jour toutes les 30 minutes.</p>')
     contenu += (f'<ol class="fil-direct fil-complet">{lignes_fil(recents, breves, avec_jour=True)}</ol>' if recents or breves
                 else "<p>Les premières brèves arrivent bientôt.</p>")
-    ecrire("/le-fil", page("Le fil conso", contenu, "Le fil d'information de la consommation : brèves et articles, mis à jour toutes les 30 minutes.", "/le-fil", actif="fil"))
+    ecrire("/le-fil", page("Le fil en continu", contenu, "Le fil d'information de la consommation : brèves et articles, mis à jour toutes les 30 minutes.", "/le-fil", actif="fil"))
 
 
 def page_accueil(actus, guides, breves=()):
@@ -571,7 +571,7 @@ def page_guide(g, tous):
     if url == SITE.get("url_mentions") and SITE.get("directeur_publication"):
         # ajout obligatoire (loi pour la confiance dans l'économie numérique) sous l'ancien texte, gardé tel quel
         corps += (f'<h2>Éditeur et directeur de publication</h2><p>Site édité par {e(SITE["nom"])}, site d\'information indépendant '
-                  f'sans lien avec le groupe RTL. Directeur de la publication : {e(SITE["directeur_publication"])}. '
+                  f'indépendant. Directeur de la publication : {e(SITE["directeur_publication"])}. '
                   f'Contact : {e(SITE.get("contact", ""))}.</p><p>Les articles d\'actualité sont rédigés par intelligence artificielle '
                   f'selon notre <a href="/charte-editoriale">charte éditoriale</a>.</p>')
     if len(titres) >= 3:

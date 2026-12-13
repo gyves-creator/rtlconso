@@ -12,7 +12,7 @@ RACINE = Path(__file__).resolve().parent.parent
 ARTICLES = RACINE / "content" / "articles"
 ETAT = RACINE / "state"
 
-USER_AGENT = "RtlConsoBot/1.0 (site d'actualite consommation; robot de veille RSS)"
+USER_AGENT = "FilConsoBot/1.0 (site d'actualite consommation; robot de veille RSS)"
 
 MOTS_VIDES = set(
     """avec dans pour sur sous entre vers chez sans mais plus moins tres apres avant

@@ -3,14 +3,14 @@
 # ─────────────────────────────────────────────────────────────
 
 site:
-  nom: "RTL Conso"
+  nom: "Le Fil Conso"
   slogan: "L'actualité de la consommation : prix, arnaques, rappels de produits et vos droits"
-  titre_accueil: "RTL Conso : prix, arnaques, rappels de produits et droits des consommateurs"
+  titre_accueil: "Le Fil Conso : prix, arnaques, rappels de produits et droits des consommateurs"
   description_accueil: "Prix et pouvoir d'achat, arnaques, rappels de produits, droits des consommateurs, énergie, banque, télécoms et alimentation : l'actualité de la consommation, chaque jour."
   domaine: "rtlconso.fr"        # À CONFIRMER : avec ou sans www (comme l'ancien site)
   langue: "fr"
   fuseau: "Europe/Paris"
-  mention_ia: "Article rédigé par intelligence artificielle à partir des sources citées ci-dessus, selon les règles fixées par la rédaction de RTL Conso dans sa charte éditoriale. Il ne remplace pas un conseil juridique personnalisé."
+  mention_ia: "Article rédigé par intelligence artificielle à partir des sources citées ci-dessus, selon les règles fixées par la rédaction du Fil Conso dans sa charte éditoriale. Il ne remplace pas un conseil juridique personnalisé."
   afficher_sources: true
   adsense_client: "ca-pub-2944434087067586"
   adsense_emplacements:
@@ -49,7 +49,7 @@ newsletter:
   nom: "La semaine conso"
   liste_brevo: 0                 # À COMPLÉTER : n° de la nouvelle liste Brevo
   formulaire: ""                 # À COMPLÉTER : adresse du formulaire Brevo
-  expediteur_nom: "RTL Conso"
+  expediteur_nom: "Le Fil Conso"
   expediteur_email: "contact@rtlconso.fr"
   nb_articles: 8
 

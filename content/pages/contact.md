@@ -1,9 +1,9 @@
 ---
 titre: "Contact"
 url: /contact
-description: "Contacter la rédaction de RTL Conso : signaler une erreur, poser une question ou proposer un sujet."
+description: "Contacter la rédaction du Fil Conso : signaler une erreur, poser une question ou proposer un sujet."
 ---
-Vous pouvez écrire à la rédaction de RTL Conso à l'adresse suivante :
+Vous pouvez écrire à la rédaction du Fil Conso à l'adresse suivante :
 
 **{{contact}}**
 
@@ -17,4 +17,4 @@ Nous lisons tous les messages et répondons généralement sous quelques jours o
 
 ## Ce que nous ne pouvons pas faire
 
-RTL Conso ne vend aucun produit et ne peut pas traiter les litiges personnels : pour un différend avec un professionnel, adressez-vous à son service client puis au médiateur de la consommation dont il dépend, à une association de consommateurs, ou signalez-le sur SignalConso (signal.conso.gouv.fr).
+Le Fil Conso ne vend aucun produit et ne peut pas traiter les litiges personnels : pour un différend avec un professionnel, adressez-vous à son service client puis au médiateur de la consommation dont il dépend, à une association de consommateurs, ou signalez-le sur SignalConso (signal.conso.gouv.fr).

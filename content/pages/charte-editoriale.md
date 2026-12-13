@@ -1,7 +1,7 @@
 ---
 titre: "Charte éditoriale"
 url: /charte-editoriale
-description: "Les règles de travail de la rédaction de RTL Conso : sources, usage de l'intelligence artificielle, prix et droits, indépendance et corrections."
+description: "Les règles de travail de la rédaction du Fil Conso : sources, usage de l'intelligence artificielle, prix et droits, indépendance et corrections."
 ---
 ## Des faits vérifiables
 
