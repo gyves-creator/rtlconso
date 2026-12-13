@@ -73,5 +73,24 @@
     "titres_sources": [
       "MaPrimeRénov' : malgré un nouveau coup de rabot, «l'ambition est la même», assure Vincent Jeanbrun"
     ]
+  },
+  {
+    "titre": "Démarchage téléphonique : horaires, tentatives et sanctions",
+    "texte": "Le démarchage téléphonique serait limité à des horaires légaux, à quatre tentatives maximum et au consentement préalable, après le dispositif Bloctel. Des amendes seraient appliquées aux appels non conformes, y compris ceux réalisés par des robots IA.",
+    "rubrique": "telecoms",
+    "publie_le": "2026-12-13T08:48:37+00:00",
+    "titres_sources": [
+      "Horaires légaux et consentement face au démarchage téléphonique",
+      "Horaires légaux et consentement face au démarchage téléphonique"
+    ]
+  },
+  {
+    "titre": "Aide à Paris avant les fêtes : CAF, retraite, chèque énergie",
+    "texte": "À Paris, il serait possible d’obtenir une aide de la CAF, un dispositif pour les retraités et un chèque énergie avant les fêtes. Des points d’information seraient accessibles dans les mairies et les centres sociaux pour orienter les bénéficiaires.",
+    "rubrique": "energie",
+    "publie_le": "2026-12-13T08:48:37+00:00",
+    "titres_sources": [
+      "Paris : CAF, retraite, chèque énergie, où trouver de l’aide avant les fêtes ?"
+    ]
   }
 ]
