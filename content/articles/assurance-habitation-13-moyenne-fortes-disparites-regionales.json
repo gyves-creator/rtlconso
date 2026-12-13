@@ -1,0 +1,33 @@
+{
+  "slug": "assurance-habitation-13-moyenne-fortes-disparites-regionales",
+  "titre": "Assurance habitation : +13 % en moyenne, fortes disparités régionales",
+  "chapeau": "L’assurance multirisque habitation a progressé de 13 % en un an, le coût moyen passant de 274 € à 310 € selon le baromètre Assurland.com. Les hausses varient largement d’un département à l’autre, avec des augmentations de plus de 25 % dans le Jura et près de 28 % dans le Territoire de Belfort.",
+  "corps": "## 13 % de hausse nationale, soit 36 € de plus\nEn France, le coût annuel moyen d’une assurance habitation est passé de 274 € à 310 €, soit une augmentation de 13 % (+36 €) en seulement douze mois, d’après le baromètre publié en juillet par le comparateur Assurland.com. Les experts du site soulignent que cette hausse s’inscrit dans un contexte de tensions du marché.\n\n## Des disparités territoriales marquées\nLes augmentations ne sont pas uniformes. Le Jura enregistre une hausse de 25 % (certains relevés indiquent « plus de 27 % »), l’Ain 18 %, le Rhône 17 % et la Haute‑Loire 14 %. Au niveau départemental, le Territoire de Belfort affiche la plus forte progression avec +27,2 %, tandis que la Somme ne progresse que de 1,1 %.\n\n## Évolution selon France Assureurs\nPour la fédération représentant 254 assureurs, la prime moyenne d’une multirisque habitation était de 262 € hors taxes en 2021, a atteint 323 € en 2025, puis a progressé de 7,8 % entre 2025 et 2026. Les écarts régionaux restent importants : la Bretagne reste la moins chère avec 244 €/an, la Corse 361 €/an, l’Occitanie 346 €/an. Au niveau des départements, la Haute‑Loire arrive en 25ᵉ position avec 320 €/an, proche du record national du Tarn‑et‑Garonne à 395 €/an, tandis que la Loire est la moins chère avec 277 €/an et la Lozère 200 €/an.\n\n## Que faire face à cette hausse ?\nLes assurés peuvent demander à leur assureur des explications détaillées sur l’évolution de leur prime et vérifier s’ils sont éligibles à des réductions (ex. : amélioration du domicile, changement de franchise). Il est également possible de comparer les offres via des sites spécialisés afin d’identifier une solution plus adaptée à leurs besoins.",
+  "mots_cles": [
+    "assurance habitation",
+    "hausse primes",
+    "disparités régionales",
+    "Assurland",
+    "France Assureurs"
+  ],
+  "rubrique": "banque-assurance",
+  "publie_le": "2026-12-13T13:19:16+00:00",
+  "photo": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/6/69/WIEDMER_Jean-Pierre.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "credit": "HSBC Assurances",
+    "licence": "CC BY-SA 3.0",
+    "licence_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:WIEDMER_Jean-Pierre.jpg",
+    "legende": "Portrait institutionnel, HSBC Assurances",
+    "source": "Wikimedia Commons",
+    "cle": "commons:File:WIEDMER Jean-Pierre.jpg"
+  },
+  "sources": [
+    {
+      "media": "Le Progrès",
+      "titre": "Infographies Assurance habitation : découvrez l'évolution des prix dans votre département",
+      "url": "https://www.leprogres.fr/economie/2026/12/13/assurance-habitation-decouvrez-l-evolution-des-prix-dans-votre-departement"
+    }
+  ],
+  "modele": "groq/openai/gpt-oss-120b"
+}

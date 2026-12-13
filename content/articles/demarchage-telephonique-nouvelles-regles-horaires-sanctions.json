@@ -1,0 +1,33 @@
+{
+  "slug": "demarchage-telephonique-nouvelles-regles-horaires-sanctions",
+  "titre": "Démarchage téléphonique : nouvelles règles, horaires et sanctions",
+  "chapeau": "Depuis la fin de Bloctel, tout appel commercial doit être précédé d’un consentement explicite du consommateur. Le cadre, en vigueur depuis le 11 août 2026, fixe des horaires stricts, un plafond d’appels et prévoit des amendes lourdes en cas de non‑respect.",
+  "corps": "## Consentement préalable obligatoire\nTout professionnel qui souhaite contacter un particulier doit obtenir un accord clair et actif du consommateur. Cette autorisation, valable au maximum un an, est révocable à tout moment et doit être exprimée par une case à cocher ou une mention équivalente. En l’absence de cet accord, l’appel est considéré comme une infraction, même si le consommateur a déjà souscrit à un autre produit du même opérateur.\n\n## Horaires légaux et limite d’appels\nLorsque le consentement est présent ou qu’un contrat lie déjà les deux parties, les appels ne peuvent être passés que du lundi au vendredi, entre 10 h et 13 h puis entre 14 h et 20 h. Les sollicitations entre 13 h et 14 h, après 20 h, le week‑end ou les jours fériés sont interdites, sauf rendez‑vous explicitement convenu. Un même professionnel ou son sous‑traitant ne peut excéder quatre tentatives d’appel sur trente jours calendaires, les appels sans réponse étant comptés dans ce plafond. Un refus oral clair impose à l’appelant un délai de carence de soixante jours avant toute nouvelle prise de contact.\n\n## Contournement et mesures techniques\nDes robots d’intelligence artificielle sont parfois utilisés pour tester les lignes et masquer l’origine des appels, notamment via des numéros routés depuis l’étranger. L’ARCEP oblige les opérateurs à authentifier l’origine des appels grâce au mécanisme MAN, afin de limiter les usurpations de numéros. Sur le téléphone personnel, il reste recommandé de bloquer les numéros masqués ou inconnus qui contournent le filtrage opérateur.\n\n## Sanctions et nullité des contrats\nTout contrat conclu à la suite d’un démarchage illégal, dépourvu de consentement préalable, est nul de plein droit. La DGCCRF peut infliger des amendes administratives allant jusqu’à 75 000 € pour une personne physique et 375 000 € pour une société en cas de récidive. Les consommateurs victimes d’appels illicites peuvent signaler les faits à la DGCCRF via son site officiel pour déclencher les procédures de contrôle.",
+  "mots_cles": [
+    "démarchage téléphonique",
+    "consentement préalable",
+    "horaires légaux",
+    "DGCCRF",
+    "ARCEP"
+  ],
+  "rubrique": "arnaques-litiges",
+  "publie_le": "2026-12-13T13:18:41+00:00",
+  "photo": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9c/Palais_Bourbon%2C_Paris_7e%2C_NW_View_140402_1.jpg/1280px-Palais_Bourbon%2C_Paris_7e%2C_NW_View_140402_1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "credit": "DXR",
+    "licence": "Public domain",
+    "licence_url": "",
+    "page": "https://commons.wikimedia.org/wiki/File:Palais_Bourbon,_Paris_7e,_NW_View_140402_1.jpg",
+    "legende": "The Palais Bourbon , currently used as the seat of the Assemblée Nationale , the French lower house",
+    "source": "Wikimedia Commons",
+    "cle": "commons:File:Palais Bourbon, Paris 7e, NW View 140402 1.jpg"
+  },
+  "sources": [
+    {
+      "media": "Linformatique.org",
+      "titre": "Horaires légaux et consentement face au démarchage téléphonique",
+      "url": "https://www.linformatique.org/horaires-legaux-consentement-demarchage-telephonique-france/"
+    }
+  ],
+  "modele": "groq/openai/gpt-oss-120b"
+}
