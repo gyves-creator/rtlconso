@@ -30,7 +30,7 @@ site:
 
 publication:
   articles_par_jour: 6
-  max_par_passage: 2
+  max_par_passage: 4      # rattrapage : si le robot est lancé moins souvent que prévu, il rattrape son retard (avant : 2)
   heure_debut: 7
   heure_fin: 21
   creneaux:
@@ -55,6 +55,7 @@ newsletter:
 
 breves:
   par_passage: 2
+  max_par_passage: 4      # rattrapage des brèves en retard (jamais plus de 4 par passage, ni plus de max_par_jour)
   max_par_jour: 30
   heure_debut: 6
   heure_fin: 21

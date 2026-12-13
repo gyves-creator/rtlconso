@@ -68,6 +68,14 @@ def passage(cfg, rubriques, recents, liens_utilises, journal=print, nombre=None)
     if restant <= 0:
         journal("Brèves : plafond du jour atteint")
         return 0
+    if p.get("max_par_passage"):
+        # rattrapage : objectif cumulé réparti sur la journée ; en retard, on publie jusqu'à max_par_passage
+        import math
+        debut, fin = p.get("heure_debut", 6), p.get("heure_fin", 23)
+        avancement = min(1.0, (h.hour + h.minute / 60 - debut + 0.5) / max(1, fin - debut))
+        deja_jour = p.get("max_par_jour", 99) - restant
+        retard = math.ceil(p.get("max_par_jour", 30) * avancement) - deja_jour
+        nombre = max(nombre, min(p["max_par_passage"], retard))
     nombre = min(nombre, restant)
     deja = breves_recentes()
     titres_deja = [b["titre"] for b in deja] + [t for b in deja for t in b.get("titres_sources", [])]
