@@ -19,5 +19,23 @@
     "titres_sources": [
       "DPE : 1,15 million de passoires thermiques sorties par la réforme"
     ]
+  },
+  {
+    "titre": "Répartition des accidents routiers entre assureurs – fichier Agira",
+    "texte": "Le fichier Agira indiquerait que les assureurs se partagent les accidents et le passif liés à la route. Cette répartition viserait à répartir les coûts entre les compagnies selon les responsabilités.",
+    "rubrique": "banque-assurance",
+    "publie_le": "2026-12-13T05:48:38+00:00",
+    "titres_sources": [
+      "Fichier Agira : comment les assureurs se partagent vos accidents et votre passif sur la route"
+    ]
+  },
+  {
+    "titre": "Nouveaux montants d’aides pour installer une pompe à chaleur air‑eau",
+    "texte": "Le dispositif d’aide couvrirait partiellement le coût d’une pompe à chaleur air‑eau pour le chauffage. Les montants attribués dépendraient du type de logement et des revenus du foyer.",
+    "rubrique": "energie",
+    "publie_le": "2026-12-13T05:48:38+00:00",
+    "titres_sources": [
+      "Changement de chauffage : voici les nouveaux montants d'aides pour installer une pompe à chaleur air-eau"
+    ]
   }
 ]
