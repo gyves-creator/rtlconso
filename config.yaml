@@ -43,7 +43,7 @@ publication:
   matiere_min: 400
   medias_exclus: ["note", "note.com", "medium", "medium.com", "reddit", "reddit.com", "quora", "substack", "substack.com", "blogspot", "wordpress.com", "tumblr", "over-blog", "hautetfort", "jeuxvideo.com", "doctissimo", "linkedin.com", "facebook.com", "x.com", "twitter.com", "youtube.com", "dealabs", "ma-reduc", "igraal", "poulpeo"]
   # Exclus de toutes les rubriques : bourse, bons plans et promos, sport, people, faits divers hors consommation
-  exclure_partout: '\bbourse\b|cac ?40|cours de (l.)?action|dividende|\bcrypto|bitcoin|bon(s)? plan|code(s)? promo|\bpromo\b|black friday|cyber monday|french days|prime day|vente(s)? flash|\bdeal\b|bonne affaire|à saisir|prix cassé|meilleure(s)? offre(s)? du moment|-\d+ ?%|chez amazon|football|\bpsg\b|\bmatch\b|mercato|ligue 1|ligue des champions|rugby|tennis|cyclisme|jeux olympiques|formule 1|\bpeople\b|célébrit|star de|téléréalité|horoscope|meurtre|homicide|assassin|féminicide|viol\b|braquage|garde à vue|tué par balle|météo du jour'
+  exclure_partout: '\bbourse\b|cac ?40|cours de (l.)?action|dividende|\bcrypto|bitcoin|bon(s)? plan|code(s)? promo|\bpromo\b|black friday|cyber monday|french days|prime day|vente(s)? flash|\bdeal\b|bonne affaire|à saisir|prix cassé|meilleure(s)? offre(s)? du moment|-\d+ ?%|chez amazon|football|\bpsg\b|\bmatch\b|mercato|ligue 1|ligue des champions|rugby|tennis|cyclisme|jeux olympiques|formule 1|\bpeople\b|célébrit|star de|téléréalité|horoscope|meurtre|homicide|assassin|féminicide|viol\b|braquage|garde à vue|tué par balle|météo du jour|bénin|sénégal|côte d.ivoire|cameroun|maroc|algérie|tunisie|burkina|\bmali\b|\btogo\b|gabon|congo|madagascar|guinée|\bniger\b|\bmtn\b|\bmoov\b'
 
 newsletter:
   nom: "La semaine conso"
@@ -114,6 +114,9 @@ rubriques:
       - Tout chiffre (prix, taux, évolution) est attribué à sa source (Insee, ministère, enseigne, association) avec sa période.
       - Ne compare pas des chiffres de périodes ou de sources différentes s'ils ne sont pas présentés ainsi dans les textes.
     flux:
+      - "https://www.bing.com/news/search?q=prix%20carburant%20France&format=rss&setlang=fr-FR&cc=FR"
+      - "https://www.bing.com/news/search?q=inflation%20Insee%20prix&format=rss&setlang=fr-FR&cc=FR"
+      - "https://www.bing.com/news/search?q=prix%20alimentaires%20hausse&format=rss&setlang=fr-FR&cc=FR"
       - "https://www.bing.com/news/search?q=pouvoir%20d%27achat&format=rss&setlang=fr-FR&cc=FR"
       - "https://www.bing.com/news/search?q=hausse%20des%20prix%20consommateurs&format=rss&setlang=fr-FR&cc=FR"
       - https://news.google.com/rss/search?q=%22pouvoir%20d%27achat%22%20OR%20inflation%20OR%20%22prix%20en%20rayon%22%20OR%20%22prix%20des%20carburants%22%20when%3A2d&hl=fr&gl=FR&ceid=FR:fr
@@ -132,6 +135,9 @@ rubriques:
       - Une entreprise mise en cause : précise s'il s'agit d'une enquête, d'une plainte, d'une amende ou d'une condamnation, et attribue chaque accusation.
       - Termine si c'est utile par les réflexes de protection et le lieu de signalement mentionnés dans les textes (SignalConso, Pharos, 33700, banque).
     flux:
+      - "https://www.bing.com/news/search?q=arnaque%20escroquerie%20victimes&format=rss&setlang=fr-FR&cc=FR"
+      - "https://www.bing.com/news/search?q=faux%20conseiller%20bancaire%20arnaque&format=rss&setlang=fr-FR&cc=FR"
+      - "https://www.bing.com/news/search?q=DGCCRF%20amende&format=rss&setlang=fr-FR&cc=FR"
       - "https://www.bing.com/news/search?q=arnaque%20consommateurs&format=rss&setlang=fr-FR&cc=FR"
       - "https://www.bing.com/news/search?q=DGCCRF&format=rss&setlang=fr-FR&cc=FR"
       - https://news.google.com/rss/search?q=arnaque%20OR%20escroquerie%20OR%20hame%C3%A7onnage%20consommateurs%20OR%20DGCCRF%20when%3A2d&hl=fr&gl=FR&ceid=FR:fr
@@ -147,6 +153,9 @@ rubriques:
     exclure: 'élection|sondage'
     consignes: *consignes_droit
     flux:
+      - "https://www.bing.com/news/search?q=droit%20consommateur%20nouvelle%20loi&format=rss&setlang=fr-FR&cc=FR"
+      - "https://www.bing.com/news/search?q=r%C3%A9siliation%20abonnement%20consommateurs&format=rss&setlang=fr-FR&cc=FR"
+      - "https://www.bing.com/news/search?q=60%20millions%20de%20consommateurs&format=rss&setlang=fr-FR&cc=FR"
       - "https://www.bing.com/news/search?q=droits%20des%20consommateurs&format=rss&setlang=fr-FR&cc=FR"
       - "https://www.bing.com/news/search?q=UFC-Que%20Choisir&format=rss&setlang=fr-FR&cc=FR"
       - https://news.google.com/rss/search?q=%22droits%20des%20consommateurs%22%20OR%20%22UFC-Que%20Choisir%22%20OR%20%2260%20millions%20de%20consommateurs%22%20OR%20CLCV%20when%3A2d&hl=fr&gl=FR&ceid=FR:fr
@@ -160,6 +169,9 @@ rubriques:
     filtre: 'électricité|\bgaz\b|tarif réglementé|\btrv\b|\bcre\b|edf|engie|totalenergies|fioul|chèque énergie|linky|maprimerénov|rénovation énergétique|\bdpe\b|pompe à chaleur|carburant|accise'
     consignes: *consignes_droit
     flux:
+      - "https://www.bing.com/news/search?q=tarif%20%C3%A9lectricit%C3%A9%202027&format=rss&setlang=fr-FR&cc=FR"
+      - "https://www.bing.com/news/search?q=prix%20du%20gaz%20consommateurs&format=rss&setlang=fr-FR&cc=FR"
+      - "https://www.bing.com/news/search?q=ch%C3%A8que%20%C3%A9nergie&format=rss&setlang=fr-FR&cc=FR"
       - "https://www.bing.com/news/search?q=prix%20%C3%A9lectricit%C3%A9%20gaz%20consommateurs&format=rss&setlang=fr-FR&cc=FR"
       - https://news.google.com/rss/search?q=%22tarif%20r%C3%A9glement%C3%A9%22%20OR%20%22prix%20de%20l%27%C3%A9lectricit%C3%A9%22%20OR%20%22ch%C3%A8que%20%C3%A9nergie%22%20OR%20MaPrimeR%C3%A9nov%20when%3A2d&hl=fr&gl=FR&ceid=FR:fr
 
@@ -176,6 +188,9 @@ rubriques:
       - Aucun conseil de placement ni recommandation d'établissement. Taux et frais : seulement ceux des textes fournis, avec leur date.
       - Précise si une mesure est en vigueur, annoncée ou proposée.
     flux:
+      - "https://www.bing.com/news/search?q=livret%20A%20taux&format=rss&setlang=fr-FR&cc=FR"
+      - "https://www.bing.com/news/search?q=assurance%20auto%20hausse%20tarifs&format=rss&setlang=fr-FR&cc=FR"
+      - "https://www.bing.com/news/search?q=cr%C3%A9dit%20immobilier%20taux&format=rss&setlang=fr-FR&cc=FR"
       - "https://www.bing.com/news/search?q=frais%20bancaires&format=rss&setlang=fr-FR&cc=FR"
       - "https://www.bing.com/news/search?q=assurance%20habitation%20tarifs&format=rss&setlang=fr-FR&cc=FR"
       - https://news.google.com/rss/search?q=%22frais%20bancaires%22%20OR%20%22livret%20A%22%20OR%20%22cr%C3%A9dit%20immobilier%22%20OR%20assureurs%20cotisations%20when%3A2d&hl=fr&gl=FR&ceid=FR:fr
@@ -190,6 +205,9 @@ rubriques:
     exclure: 'free party|en free|free-lance|orange mécanique'
     consignes: *consignes_droit
     flux:
+      - "https://www.bing.com/news/search?q=Free%20Mobile%20forfait&format=rss&setlang=fr-FR&cc=FR"
+      - "https://www.bing.com/news/search?q=box%20internet%20hausse%20prix&format=rss&setlang=fr-FR&cc=FR"
+      - "https://www.bing.com/news/search?q=d%C3%A9marchage%20t%C3%A9l%C3%A9phonique&format=rss&setlang=fr-FR&cc=FR"
       - "https://www.bing.com/news/search?q=op%C3%A9rateurs%20forfaits%20abonn%C3%A9s&format=rss&setlang=fr-FR&cc=FR"
       - "https://www.bing.com/news/search?q=Arcep&format=rss&setlang=fr-FR&cc=FR"
       - https://news.google.com/rss/search?q=Arcep%20OR%20%22d%C3%A9marchage%20t%C3%A9l%C3%A9phonique%22%20OR%20%22hausse%20de%20forfait%22%20OR%20%22box%20internet%22%20when%3A2d&hl=fr&gl=FR&ceid=FR:fr
@@ -206,6 +224,9 @@ rubriques:
       - Pour un risque sanitaire, distingue l'avis officiel (Anses, ministère) d'une étude isolée ou d'une alerte d'association.
       - Aucune recommandation de marque ni d'enseigne.
     flux:
+      - "https://www.bing.com/news/search?q=UFC-Que%20Choisir%20alimentation&format=rss&setlang=fr-FR&cc=FR"
+      - "https://www.bing.com/news/search?q=%C3%A9tiquetage%20alimentaire&format=rss&setlang=fr-FR&cc=FR"
+      - "https://www.bing.com/news/search?q=Anses%20alimentation&format=rss&setlang=fr-FR&cc=FR"
       - "https://www.bing.com/news/search?q=Nutri-Score&format=rss&setlang=fr-FR&cc=FR"
       - "https://www.bing.com/news/search?q=s%C3%A9curit%C3%A9%20alimentaire%20consommateurs&format=rss&setlang=fr-FR&cc=FR"
       - https://news.google.com/rss/search?q=Nutri-Score%20OR%20%C3%A9tiquetage%20alimentaire%20OR%20%22prix%20alimentaires%22%20OR%20Anses%20alimentation%20when%3A2d&hl=fr&gl=FR&ceid=FR:fr

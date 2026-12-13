@@ -77,12 +77,19 @@ def _message_utilisateur(evenement, rubrique):
 
 
 _META = re.compile(r"[^.!?\n]*(sources? consultées?|selon les (informations|sources) disponibles|(dépêches|sources|texte fourni|informations fournies|informations communiquées)[^.!?\n]{0,40}\b(ne|n['’]) ?(précis|détaill|mentionn|comport|indiqu|fourni)|aucun(e)? [^.!?\n]{0,60}\b(n['’]est|n['’]a été|n['’]ont été|ne sont|ne figure)[^.!?\n]{0,20}(fourni|indiqu|communiqu|précis|détaill|mentionn|disponible)|aucune donnée supplémentaire|seule donnée disponible|dans les dépêches)[^.!?\n]*[.!?][ \t]*", re.I)
-_INTERTITRES_CREUX = re.compile(r"^## *(implications?|conséquences?|perspectives?|contexte|enjeux?|en résumé|conclusion)\b.*\n+", re.I | re.M)
+_INTERTITRES_CREUX = re.compile(r"^## *(implications?|conséquences?|perspectives?|contexte|enjeux?|en résumé|conclusion|ce qu.il faut retenir|autres (nouveautés|changements)|détails|informations complémentaires|pour aller plus loin)\b.*\n+", re.I | re.M)
+
+
+# Dernière partie qui résume ou commente (« Ce que cela change pour le consommateur ») : supprimée entièrement
+_PARTIE_BILAN = re.compile(r"\n*^## *(ce que (cela|ça) change|ce qu.il faut retenir|en résumé|en bref|conclusion|bilan|pour conclure|notre avis)\b[^\n]*\n(?:(?!^## ).*\n?)*\Z", re.I | re.M)
 
 
 def nettoyer_corps(corps):
-    """Retire les phrases qui parlent des sources et les intertitres creux."""
+    """Retire les phrases qui parlent des sources, la partie finale de bilan et les intertitres creux."""
+    corps = _PARTIE_BILAN.sub("", corps.strip() + "\n")
     corps = _META.sub("", corps)
+    # dernière phrase qui fait la morale (« Ces mesures permettent de… », « En suivant ces conseils… »)
+    corps = re.sub(r"\n+(Ces (mesures|conseils|réflexes|gestes|précautions)|En suivant ces|En adoptant ces|Ainsi,)[^\n]*\s*\Z", "", corps.strip())
     corps = _INTERTITRES_CREUX.sub("", corps)
     return re.sub(r"\n{3,}", "\n\n", corps).strip()
 
