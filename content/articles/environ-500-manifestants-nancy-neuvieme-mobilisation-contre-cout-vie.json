@@ -1,0 +1,33 @@
+{
+  "slug": "environ-500-manifestants-nancy-neuvieme-mobilisation-contre-cout-vie",
+  "titre": "Environ 500 manifestants à Nancy pour la neuvième mobilisation contre le coût de la vie",
+  "chapeau": "Samedi après‑midi, entre 400 et 500 personnes ont défilé à Nancy, appelées par la CGT et Solidaires 54. C’est la neuvième manifestation depuis le 17 octobre, date de l’acte initial contre la vie chère.",
+  "corps": "## Départ à 14 h depuis la place Carnot\nLa marche a commencé à 14 h, au cœur de la place Carnot. Les participants ont scandé des slogans anti‑police et anti‑Macron, ainsi que des chants antifascistes. Des poubelles ont été renversées le long du parcours, ce qui a entraîné l’intervention des forces de l’ordre.\n\n## Encadrement policier du centre‑ville\nLes policiers ont bouclé l’hypercentre de Nancy pour sécuriser le déroulement du cortège. Cette présence renforcée a limité les débordements et a permis de contenir les incidents liés aux poubelles renversées.\n\n## Bilan de participation comparé aux mobilisations précédentes\nLe rassemblement compte entre 400 et 500 manifestants, bien en dessous des 4 000 personnes recensées lors des manifestations d’octobre et de novembre. Cette baisse de participation reflète, selon les organisateurs, un certain essoufflement du mouvement.\n\nIl s’agit de la neuvième mobilisation depuis le 17 octobre, date marquant le lancement d’une série de protestations contre la hausse du coût de la vie. La CGT et le collectif Solidaires 54 ont de nouveau appelé à la rue pour dénoncer la « vie chère ».\n\nLes autorités locales n’ont pas signalé de blessés. Les participants ont été invités à respecter les consignes de sécurité et à éviter tout débordement supplémentaire. Le mouvement continue de s’articuler autour de revendications liées au pouvoir d’achat, sans indication d’une nouvelle date de rassemblement.",
+  "mots_cles": [
+    "manifestation",
+    "Nancy",
+    "pouvoir d'achat",
+    "CGT",
+    "Solidaires 54"
+  ],
+  "rubrique": "prix-pouvoir-achat",
+  "publie_le": "2026-12-13T17:19:09+00:00",
+  "photo": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/58/Gare_de_Nancy_-_place_Thiers_02.jpg/1280px-Gare_de_Nancy_-_place_Thiers_02.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "credit": "Pymouss",
+    "licence": "CC BY-SA 4.0",
+    "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Gare_de_Nancy_-_place_Thiers_02.jpg",
+    "legende": "Gare de Nancy-Ville , main entrance.",
+    "source": "Wikimedia Commons",
+    "cle": "commons:File:Gare de Nancy - place Thiers 02.jpg"
+  },
+  "sources": [
+    {
+      "media": "L'Est Républicain",
+      "titre": "Accueil Faits-divers - Justice Neuvième mobilisation pour le pouvoir d’achat à Nancy : qui manifeste encore ?",
+      "url": "https://www.estrepublicain.fr/faits-divers-justice/2026/12/12/neuvieme-mobilisation-pour-le-pouvoir-d-achat-a-nancy-qui-manifeste-encore"
+    }
+  ],
+  "modele": "groq/openai/gpt-oss-120b"
+}
