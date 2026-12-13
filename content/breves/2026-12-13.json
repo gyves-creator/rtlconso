@@ -55,5 +55,23 @@
     "titres_sources": [
       "Les responsables de la Fed restent préoccupés par l'inflation et envisagent de relever les taux d'intérêt deux à trois fois de plus."
     ]
+  },
+  {
+    "titre": "MaPrimeRénov' : la prime chute selon le revenu",
+    "texte": "Le montant de la subvention pour l'installation d'une pompe à chaleur diminue avec le revenu du ménage, passant de 5 000 € à 3 000 €, puis devient nul au-delà d'un certain seuil.",
+    "rubrique": "energie",
+    "publie_le": "2026-12-13T08:18:35+00:00",
+    "titres_sources": [
+      "MaPrimeRénov' : à partir de quel revenu la prime pour une pompe à chaleur passe de 5 000 € à 3 000 €, puis à 0 €"
+    ]
+  },
+  {
+    "titre": "Vincent Jeanbrun confirme l'ambition de MaPrimeRénov'",
+    "texte": "Même après le nouveau rabot de la prime, l'objectif du dispositif reste identique, selon le porte-parole du gouvernement, Vincent Jeanbrun.",
+    "rubrique": "energie",
+    "publie_le": "2026-12-13T08:18:35+00:00",
+    "titres_sources": [
+      "MaPrimeRénov' : malgré un nouveau coup de rabot, «l'ambition est la même», assure Vincent Jeanbrun"
+    ]
   }
 ]
