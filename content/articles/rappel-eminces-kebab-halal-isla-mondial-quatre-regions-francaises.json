@@ -1,0 +1,33 @@
+{
+  "slug": "rappel-eminces-kebab-halal-isla-mondial-quatre-regions-francaises",
+  "titre": "Rappel d’émincés de kebab halal Isla Mondial dans quatre régions françaises",
+  "chapeau": "Des barquettes d’émincés de kebab halal Isla Mondial, vendues chez Carrefour, Leclerc et Intermarché, sont rappelées pour un défaut de fabrication. Le rappel, lancé le 8 décembre 2026, concerne les produits distribués en Auvergne‑Rhône‑Alpes, Grand Est, Hauts‑de‑France et Île‑de‑France.",
+  "corps": "## Rappel dans quatre régions françaises\nDepuis le mardi 8 décembre 2026, la Direction générale de la concurrence, de la consommation et de la répression des fraudes (DGCCRF) a publié un rappel concernant des barquettes d’émincés de kebab halal de la marque Isla Mondial. Le défaut signalé porte sur le processus de fabrication, susceptible de provoquer un gonflement du produit.\n\n## Identification du produit concerné\nLe produit rappelé est conditionné sous atmosphère protectrice en deux barquettes sécables de 90 g chacune, soit un total de 180 g par emballage. Il a été commercialisé du 3 au 7 décembre 2026 dans les points de vente Carrefour, E.Leclerc et les magasins du groupe Intermarché. La date limite de consommation indiquée est le 29 janvier 2027. Le produit bénéficie de la certification halal délivrée par l’organisme de certification et de contrôle AVS.\n\n## Zones de distribution\nLes lots concernés ont été distribués dans les régions Auvergne‑Rhône‑Alpes, Grand Est, Hauts‑de‑France et Île‑de‑France. Les consommateurs ayant acheté ces barquettes dans les enseignes mentionnées sont invités à se référer aux informations d’identification du lot précis communiquées par le service Rappel Conso.\n\n## Démarches à suivre\nLes consommateurs peuvent rapporter le produit au point de vente où il a été acheté ou contacter le service client d’Isla Mondial pour obtenir les modalités de remboursement ou d’échange.",
+  "mots_cles": [
+    "rappel produit",
+    "kebab halal",
+    "Isla Mondial",
+    "défaut fabrication",
+    "consommateur"
+  ],
+  "rubrique": "rappels-produits",
+  "publie_le": "2026-12-13T10:18:51+00:00",
+  "photo": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/72/Roque_Agando%2C_Parque_nacional_de_Garajonay%2C_La_Gomera%2C_Espa%C3%B1a%2C_2012-12-14%2C_DD_01.jpg/1280px-Roque_Agando%2C_Parque_nacional_de_Garajonay%2C_La_Gomera%2C_Espa%C3%B1a%2C_2012-12-14%2C_DD_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "credit": "Diego Delso",
+    "licence": "CC BY-SA 3.0",
+    "licence_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Roque_Agando,_Parque_nacional_de_Garajonay,_La_Gomera,_Espa%C3%B1a,_2012-12-14,_DD_01.jpg",
+    "legende": "Roque Agando (Agando rock) belongs to the Garajonay National Park ( UNESCO World Heritage Site ) and is not far from San Sebastián de la Gomera , capital of the island of La Gomera , Canary Islands , ",
+    "source": "Wikimedia Commons",
+    "cle": "commons:File:Roque Agando, Parque nacional de Garajonay, La Gomera, España, 2012-12-14, DD 01.jpg"
+  },
+  "sources": [
+    {
+      "media": "Al-Kanz",
+      "titre": "Halal : rappel d’émincés de kebab Isla Mondial",
+      "url": "https://www.al-kanz.org/2026/12/12/halal-rappel-poulet-kebab-isla-mondial/"
+    }
+  ],
+  "modele": "groq/openai/gpt-oss-120b"
+}
