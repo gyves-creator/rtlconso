@@ -248,5 +248,24 @@
     "titres_sources": [
       "Maurice lance un programme pour réduire ses importations alimentaires"
     ]
+  },
+  {
+    "titre": "Essonne : stations-service les moins chères le 14 décembre 2026",
+    "texte": "Le lundi 14 décembre 2026, les stations-service d’Essonne affichent les prix les plus bas du pays. Les tarifs diffèrent d’un établissement à l’autre, voire au sein d’une même commune.",
+    "rubrique": "prix-pouvoir-achat",
+    "publie_le": "2026-12-14T17:49:52+00:00",
+    "titres_sources": [
+      "Prix des carburants en Essonne : voici les stations les moins chères ce lundi 14 décembre",
+      "Prix des carburants : voici les tarifs en France ce lundi 14 décembre 2026"
+    ]
+  },
+  {
+    "titre": "Inflation novembre 2026 : fioul +52,6 % et produits frais +9,5 %",
+    "texte": "En novembre 2026, l’Insee indique une inflation de 2,8 %. Le prix du fioul a progressé de 52,6 % tandis que les produits frais ont augmenté de plus de 9,5 %.",
+    "rubrique": "prix-pouvoir-achat",
+    "publie_le": "2026-12-14T17:49:52+00:00",
+    "titres_sources": [
+      "L’Insee chiffre l’inflation à 2,8 % en novembre 2026, ces dépenses du quotidien flambent toujours"
+    ]
   }
 ]
