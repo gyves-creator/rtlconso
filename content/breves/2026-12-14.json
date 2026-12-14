@@ -209,5 +209,25 @@
       "Les prix du gazole et du sans-plomb baissent en novembre, les ventes de carburants routiers augmentent",
       "Prix des carburants : la baisse se poursuit, le gazole passe sous la barre des 2 euros"
     ]
+  },
+  {
+    "titre": "Appels de démarchage persistants quatre mois après l’interdiction",
+    "texte": "Le démarchage téléphonique non sollicité serait toujours présent sur les lignes françaises quatre mois après son interdiction du 11 août. Les consommateurs continuent de recevoir des appels intempestifs malgré la mesure légale.",
+    "rubrique": "telecoms",
+    "publie_le": "2026-12-14T14:49:43+00:00",
+    "titres_sources": [
+      "Démarchage téléphonique : quatre mois après son interdiction, pourquoi nos téléphones continuent-ils de sonner",
+      "Démarchage téléphonique : quatre mois après son interdiction, pourquoi nos téléphones continuent-ils de sonner ?"
+    ]
+  },
+  {
+    "titre": "Le superéthanol E85 menacé avant la réunion européenne de 2035",
+    "texte": "Le superéthanol E85 serait menacé de disparition à l’approche de la réunion européenne décisive sur les moteurs autorisés après 2035. Cette perspective inquiéterait automobilistes et agriculteurs français.",
+    "rubrique": "prix-pouvoir-achat",
+    "publie_le": "2026-12-14T14:49:43+00:00",
+    "titres_sources": [
+      "Vers la fin du superéthanol E85, le « carburant du pouvoir d’achat » ? Pourquoi Bruxelles fait trembler automobilistes et agriculteurs français",
+      "Vers la fin du superéthanol E85, le « carburant du pouvoir d’achat » ? Pourquoi Bruxelles fait trembler automobilistes et agriculteurs français"
+    ]
   }
 ]
