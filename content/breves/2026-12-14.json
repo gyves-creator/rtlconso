@@ -19,5 +19,41 @@
       "Face aux prix du gaz, ce nouveau forfait promet une facture de chauffage divisée par deux",
       "Face aux prix du gaz, ce nouveau forfait promet une facture de chauffage divisée par deux"
     ]
+  },
+  {
+    "titre": "Rappel haché de dinde 350 g – risque salmonelle",
+    "texte": "Le haché de dinde 350 g de la marque Volandrie fait l’objet d’un rappel en raison de la présence de salmonelles, responsables de la salmonellose. Les consommateurs doivent ne pas consommer le produit.",
+    "rubrique": "rappels-produits",
+    "publie_le": "2026-12-14T08:18:38+00:00",
+    "titres_sources": [
+      "Rappel : haché de dinde 350g – volandrie"
+    ]
+  },
+  {
+    "titre": "Rappel veilleuse LED multicolore – danger de choc électrique",
+    "texte": "La veilleuse automatique LED multicolore à brancher sur prise murale, commercialisée sous la référence Formula Baby, est rappelée pour défaut de résistance mécanique de son enveloppe de protection, pouvant entraîner un choc électrique. Les utilisateurs sont invités à ne pas l’utiliser.",
+    "rubrique": "rappels-produits",
+    "publie_le": "2026-12-14T08:18:38+00:00",
+    "titres_sources": [
+      "Rappel : veilleuse automatique led multicolore à brancher sur prise murale (formula baby)"
+    ]
+  },
+  {
+    "titre": "Rappel sachet 5 kg de pommes de terre – risque corps étrangers",
+    "texte": "Le sac de 5 kg de pommes de terre de la gamme Eco + est rappelé en raison d’un risque de présence de corps étrangers métalliques, inertes ou de verre, plastique, papier ou textile, dans le conditionnement. Les consommateurs doivent éviter de consommer ce produit.",
+    "rubrique": "rappels-produits",
+    "publie_le": "2026-12-14T08:18:38+00:00",
+    "titres_sources": [
+      "Rappel : pommes de terre de consommation - 5 kg - eco +"
+    ]
+  },
+  {
+    "titre": "Rappel pâtes alphabet – risque de blessures",
+    "texte": "Les pâtes alphabet sont rappelées car elles présentent un danger de blessures pour les consommateurs. Il est recommandé de ne pas les consommer tant que le rappel n’est pas levé.",
+    "rubrique": "rappels-produits",
+    "publie_le": "2026-12-14T08:18:38+00:00",
+    "titres_sources": [
+      "Rappel conso : ces pâtes alphabet ne doivent pas être consommées"
+    ]
   }
 ]
