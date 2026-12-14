@@ -55,5 +55,23 @@
     "titres_sources": [
       "Rappel conso : ces pâtes alphabet ne doivent pas être consommées"
     ]
+  },
+  {
+    "titre": "Électricité : prévision de plus de 110 €/MWh en 2027, hausse de 75 %",
+    "texte": "Les prix de l’électricité dépasseraient 110 €/MWh en 2027, après une hausse de 75 % en trois mois. La Tribune estime qu’attendre une baisse n’est pas une stratégie efficace.",
+    "rubrique": "prix-pouvoir-achat",
+    "publie_le": "2026-12-14T08:48:50+00:00",
+    "titres_sources": [
+      "OPINION - « Contrat d'électricité : attendre une baisse des prix n'est pas une stratégie »"
+    ]
+  },
+  {
+    "titre": "Rappel des céréales chocolat Le Fourgon pour risque de verre",
+    "texte": "Des céréales et mueslis chocolatés Le Fourgon pourraient contenir des fragments de verre, selon un rappel produit en France. Les consommateurs sont invités à ne pas consommer le lot concerné et à le retourner au point de vente.",
+    "rubrique": "rappels-produits",
+    "publie_le": "2026-12-14T08:48:50+00:00",
+    "titres_sources": [
+      "Rappel produit : céréales chocolat Le Fourgon pour risque de présence de verre"
+    ]
   }
 ]
