@@ -73,5 +73,24 @@
     "titres_sources": [
       "Rappel produit : céréales chocolat Le Fourgon pour risque de présence de verre"
     ]
+  },
+  {
+    "titre": "Rappel viandes hachées dinde Maître Coq et Leclerc, salmonelles",
+    "texte": "Des hachés de dinde des marques Maître Coq et Leclerc sont rappelés dans toute la France en raison de la présence de salmonelles. Il est recommandé de ne pas consommer ces produits.",
+    "rubrique": "rappels-produits",
+    "publie_le": "2026-12-14T09:18:40+00:00",
+    "titres_sources": [
+      "Ces viandes hachées Maître Coq et Leclerc vendues partout en France contiennent des salmonelles: ne les mangez pas",
+      "Ces viandes hachées Maître Coq et Leclerc vendues partout en France contiennent des salmonelles: ne les mangez pas"
+    ]
+  },
+  {
+    "titre": "Rappel spray d'ambiance « Jardin fleuri » pour étiquetage non conforme",
+    "texte": "Le vaporisateur d'ambiance spray « Jardin fleuri » de la marque Lampe du Parfumeur est rappelé en raison d'un étiquetage non conforme. Les mentions de pictogramme, d'allergènes et les phrases de risque doivent être modifiées.",
+    "rubrique": "rappels-produits",
+    "publie_le": "2026-12-14T09:18:40+00:00",
+    "titres_sources": [
+      "Rappel : vaporisateur d'ambiance spray jardin fleuri (lampe du parfumeur)"
+    ]
   }
 ]
