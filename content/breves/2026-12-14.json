@@ -131,5 +131,26 @@
     "titres_sources": [
       "Décès d’une jeune femme après avoir mangé des morilles séchées : l’Anses rappelle les recommandations pour éviter les intoxications"
     ]
+  },
+  {
+    "titre": "Puissance d’achat : 40 % des salariés en perte, retraités +0,9 % en 2025",
+    "texte": "Près de quatre salariés sur dix ont perdu du pouvoir d’achat depuis 2021, soit plus d’un tiers des salariés. Les retraités ont regagné 0,9 % en 2025 après une perte de 5 % sur la dernière décennie.",
+    "rubrique": "prix-pouvoir-achat",
+    "publie_le": "2026-12-14T10:50:09+00:00",
+    "titres_sources": [
+      "Retraite des cadres et des non-cadres : combien avez-vous perdu de pouvoir d’achat en 25 ans",
+      "Près de quatre salariés sur dix ont perdu du pouvoir d’achat depuis 2021",
+      "Plus d'un tiers des salariés ont perdu du pouvoir d'achat depuis 2021",
+      "EXCLUSIF. « Près de quatre salariés sur dix ont perdu du pouvoir d’achat depuis 2021 », révèle l’analyse de millions de bulletins de paie"
+    ]
+  },
+  {
+    "titre": "Défaut de conformité sur 150 batteries témo·1000 hors‑bord",
+    "texte": "Un rappel a été lancé pour 150 batteries lithium‑ion modèle témo·1000 destinées aux moteurs hors‑bord électriques, suite à la découverte d’un défaut de justification de conformité. Le problème pourrait entraîner un risque d’incendie.",
+    "rubrique": "rappels-produits",
+    "publie_le": "2026-12-14T10:50:09+00:00",
+    "titres_sources": [
+      "Rappel : batterie lithium-ion du moteur hors-bord électrique temo·1000"
+    ]
   }
 ]
