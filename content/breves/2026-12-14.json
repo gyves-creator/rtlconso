@@ -152,5 +152,23 @@
     "titres_sources": [
       "Rappel : batterie lithium-ion du moteur hors-bord électrique temo·1000"
     ]
+  },
+  {
+    "titre": "Rappel de gommes détentes contenant du THC non autorisé",
+    "texte": "Le gouvernement aurait rappelé des gommes de détente de la marque GMG Production, contenant un ingrédient considéré comme novel food non autorisé et du delta‑9‑THC dépassant la dose de référence aiguë. Ces produits sont jugés non conformes au règlement UE 2015/2283.",
+    "rubrique": "rappels-produits",
+    "publie_le": "2026-12-14T11:19:39+00:00",
+    "titres_sources": [
+      "Rappel : gommes detente (gmg production)"
+    ]
+  },
+  {
+    "titre": "Retraits nets de 3,5 mrd d’euros sur Livret A et LDDS en octobre",
+    "texte": "devizu aurait indiqué que les épargnants ont retiré un net de 3,5 milliards d’euros du Livret A et du LDDS en octobre 2026. Cette sortie reflète une dynamique de désengagement de l’épargne réglementée.",
+    "rubrique": "banque-assurance",
+    "publie_le": "2026-12-14T11:19:39+00:00",
+    "titres_sources": [
+      "Livret A / LDDS : encore des retraits importants de la part des épargnants en octobre 2026"
+    ]
   }
 ]
