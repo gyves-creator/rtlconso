@@ -1,0 +1,33 @@
+{
+  "slug": "marine-pen-visite-reunion-debattre-pouvoir-achat",
+  "titre": "Marine Le Pen en visite à La Réunion pour débattre du pouvoir d'achat",
+  "chapeau": "La candidate du Rassemblement national arrive à La Réunion le 14 décembre pour trois jours de rencontres. Parmi les sujets prévus, le pouvoir d'achat, le logement et l'agriculture seront au cœur des échanges.",
+  "corps": "## Arrivée et programme de la visite\nMarine Le Pen a posé le pied à l'aéroport Roland‑Garros de La Réunion le lundi 14 décembre, marquant le début d’une tournée de trois jours qui s’achèvera le mercredi suivant. La présence de la candidate à la présidence s’inscrit dans la continuité de son déplacement à Mayotte le week‑end précédent.\n\n## Thèmes prioritaires pour le territoire\nDurant son séjour, la dirigeante du RN prévoit d’aborder plusieurs enjeux spécifiques à l’archipel. Le pouvoir d'achat, le logement et l’agriculture seront notamment au programme, selon CNEWS. Ces dossiers revêtent une importance particulière dans un contexte où les habitants font face à un coût de la vie élevé et à des difficultés d’accès au logement.\n\n## Le RN dans les élections réunionnaises\nLe passage de Marine Le Pen intervient dans une région où le parti a montré une forte implantation électorale. D’après CNEWS, le RN avait recueilli 59,56 % des suffrages au second tour de l’élection présidentielle de 2022 à La Réunion. En 2024, le parti a également remporté son premier siège de député sur le territoire, avec l’élection de Joseph Rivière.\n\n## Attentes locales et suite de la tournée\nLes autorités locales, les syndicats et les représentants du secteur agricole sont attendus pour des rencontres avec la candidate. La visite s’inscrit dans une série d’actions menées par le RN dans les outre‑mer, visant à renforcer sa présence et à répondre aux préoccupations des habitants.",
+  "mots_cles": [
+    "Marine Le Pen",
+    "La Réunion",
+    "pouvoir d'achat",
+    "logement",
+    "agriculture"
+  ],
+  "rubrique": "prix-pouvoir-achat",
+  "publie_le": "2026-12-14T06:18:39+00:00",
+  "photo": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/92/La_R%C3%A9union_Eglise_Ste_Anne_chapelle_Ste_Therese_%281%29.JPG/1280px-La_R%C3%A9union_Eglise_Ste_Anne_chapelle_Ste_Therese_%281%29.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "credit": "Pierre André Leclercq",
+    "licence": "CC BY-SA 4.0",
+    "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:La_R%C3%A9union_Eglise_Ste_Anne_chapelle_Ste_Therese_(1).JPG",
+    "legende": "Scan of a photo of the chapel devoted to Saint Thérèse de Lisieux in the church of Sainte-Anne ( Saint-Benoît , Réunion Island ).",
+    "source": "Wikimedia Commons",
+    "cle": "commons:File:La Réunion Eglise Ste Anne chapelle Ste Therese (1).JPG"
+  },
+  "sources": [
+    {
+      "media": "CNEWS",
+      "titre": "Pouvoir d'achat, logement, agriculture... Après Mayotte, Marine Le Pen attendue à la Réunion ce lundi",
+      "url": "https://www.cnews.fr/france/2026-12-14/pouvoir-dachat-logement-agriculture-apres-mayotte-marine-le-pen-attendue-la"
+    }
+  ],
+  "modele": "groq/openai/gpt-oss-120b"
+}

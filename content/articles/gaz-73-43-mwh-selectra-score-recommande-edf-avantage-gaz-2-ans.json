@@ -1,0 +1,32 @@
+{
+  "slug": "gaz-73-43-mwh-selectra-score-recommande-edf-avantage-gaz-2-ans",
+  "titre": "Gaz à 73,43 €/MWh : le Selectra Score recommande EDF Avantage Gaz 2 ans",
+  "chapeau": "Le prix du gaz sur le marché a reculé à 73,43 €/MWh, soit une baisse de 4,3 % et le niveau le plus bas du mois. Le nouveau « Selectra Score », mis à jour chaque jour, place l’offre Avantage Gaz 2 ans d’EDF parmi les meilleures options, avec un kWh HT bloqué mais un abonnement révisable chaque année.",
+  "corps": "## Prix du gaz à 73,43 €/MWh, -4,3 % sur 30 jours\nLe pointage du marché du gaz ce 14 décembre indique un tarif de 73,43 €/MWh, en baisse de 4,3 % par rapport à la veille. Cette évolution constitue le plus bas niveau enregistré depuis trente jours. Les prévisions pour janvier montrent une hausse du prix repère.\n\n## Selectra Score : un comparateur quotidien\nSelectra a lancé le « Selectra Score », inspiré du Nutri‑score des produits alimentaires, afin de simplifier la lecture des offres d’énergie. Le score se rafraîchit chaque jour à 11 h 30, en fonction des modifications tarifaires et contractuelles des fournisseurs. Il permet aux consommateurs de visualiser en un clin d’œil la compétitivité d’une offre par rapport aux autres du marché.\n\n## Offre Avantage Gaz 2 ans d’EDF : prix HT bloqué, abonnement révisable\nParmi les solutions mises en avant par le Selectra Score, l’offre Avantage Gaz 2 ans d’EDF est qualifiée de très bonne option. Elle garantit un prix du kilowatt‑heure hors taxes (HT) fixe pendant deux ans, alors que le marché du gaz connaît une forte hausse. Seul le prix HT est bloqué ; le montant de l’abonnement peut être revu une fois par an par EDF. Les taxes, quant à elles, restent exclues du blocage et sont à la charge du client.\n\nLes consommateurs souhaitant profiter de cette offre peuvent consulter le site de Selectra pour vérifier le score actuel, puis se rendre sur le site d’EDF ou contacter le service client afin de souscrire. Il est recommandé de garder à l’esprit la possibilité de révision annuelle de l’abonnement et d’inclure les taxes dans le calcul du coût total.",
+  "mots_cles": [
+    "gaz",
+    "prix énergie",
+    "Selectra Score",
+    "EDF",
+    "offre gaz"
+  ],
+  "rubrique": "energie",
+  "publie_le": "2026-12-14T06:18:46+00:00",
+  "photo": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d4/Barrage_de_Roselend_2.jpg/1280px-Barrage_de_Roselend_2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "credit": "versgui",
+    "licence": "CC BY-SA 3.0",
+    "licence_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Barrage_de_Roselend_2.jpg",
+    "legende": "Barrage de Roselend, Savoie, France",
+    "source": "Wikimedia Commons"
+  },
+  "sources": [
+    {
+      "media": "Selectra",
+      "titre": "Prix du gaz sur les marchés ce 14 décembre : le PEG tombe à son plus bas niveau du mois",
+      "url": "https://selectra.info/energie/actualites/prix-gaz/2026-12-14"
+    }
+  ],
+  "modele": "groq/openai/gpt-oss-120b"
+}
