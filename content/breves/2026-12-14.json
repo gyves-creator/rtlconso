@@ -267,5 +267,24 @@
     "titres_sources": [
       "L’Insee chiffre l’inflation à 2,8 % en novembre 2026, ces dépenses du quotidien flambent toujours"
     ]
+  },
+  {
+    "titre": "Chèque énergie 2026 non reçu, possibilité de réclamation",
+    "texte": "Des bénéficiaires du chèque énergie 2026 n’ont pas reçu leur aide malgré leur éligibilité. Il serait encore possible de le réclamer auprès de l’administration.",
+    "rubrique": "energie",
+    "publie_le": "2026-12-14T18:19:49+00:00",
+    "titres_sources": [
+      "Chèque énergie : vous êtes éligible, mais l’administration vous a oublié !",
+      "Chèque énergie : vous êtes éligible, mais l’administration vous a oublié !"
+    ]
+  },
+  {
+    "titre": "Assurance habitation : hausse possible des primes après 7,3 Mds € de dégâts",
+    "texte": "Les catastrophes naturelles ont engendré 7,3 milliards d’euros de dommages en 2026. Les assureurs pourraient augmenter les primes d’habitation en 2027, selon les simulations.",
+    "rubrique": "banque-assurance",
+    "publie_le": "2026-12-14T18:19:49+00:00",
+    "titres_sources": [
+      "Catastrophes naturelles : 7,3 milliards d’euros de dégâts estimés en 2026, que risque de coûter votre assurance habitation en 2027 ?"
+    ]
   }
 ]
