@@ -203,5 +203,33 @@
     "titres_sources": [
       "Des morilles au menu de Noël ? Attention à cette erreur qui peut causer de « graves intoxications », alerte l’Anses"
     ]
+  },
+  {
+    "titre": "Inflation à 2,8 % en nov. 2026, l’énergie pèse plus sur les ménages",
+    "texte": "L'Insee aurait indiqué que l'inflation a atteint 2,8 % sur un an en novembre 2026. Cette hausse toucherait davantage les budgets des ménages, notamment à cause de la progression des prix de l’énergie.",
+    "rubrique": "prix-pouvoir-achat",
+    "publie_le": "2026-12-15T16:49:43+00:00",
+    "titres_sources": [
+      "Inflation : pourquoi la hausse des prix de l’énergie frappe davantage le budget des Français",
+      "Inflation : pourquoi la hausse des prix de l’énergie frappe davantage le budget des Français"
+    ]
+  },
+  {
+    "titre": "Free propose 300 € de remise sur le Samsung Galaxy Z Flip8 avant Noël",
+    "texte": "Free proposerait une remise totale de 300 € sur le Samsung Galaxy Z Flip8, dont 100 € remboursés après l'achat. L’offre, présentée comme idéale pour les fêtes, aurait suscité un fort engouement des clients.",
+    "rubrique": "telecoms",
+    "publie_le": "2026-12-15T16:49:43+00:00",
+    "titres_sources": [
+      "Depuis qu’il y a 300€ de remise sur le Samsung Galaxy Z Flip8, Free croule sous les commandes"
+    ]
+  },
+  {
+    "titre": "TVA sur la télévision payante passerait de 10 % à 20 % en 2027",
+    "texte": "Le gouvernement aurait prévu de porter la TVA appliquée aux services de télévision payante de 10 % à 20 % dans le budget 2027. Cette mesure doublerait la taxe, pouvant augmenter la facture de chaque abonné de près de 9 %.",
+    "rubrique": "telecoms",
+    "publie_le": "2026-12-15T16:49:43+00:00",
+    "titres_sources": [
+      "Canal+, beIN Sports, box : la TVA sur la télé payante va doubler, jusqu’à 9 % de plus sur la facture"
+    ]
   }
 ]
