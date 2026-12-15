@@ -1,0 +1,33 @@
+{
+  "slug": "carburants-moins-2-litre-focus-prix-occitanie",
+  "titre": "Carburants à moins de 2 € le litre : focus sur les prix en Occitanie",
+  "chapeau": "Le lundi 14 décembre, le diesel affichait une moyenne nationale de 1,998 €/l, selon Roole Media. En Occitanie, la carte interactive montre d’importantes disparités entre les stations les moins et les plus chères.",
+  "corps": "## Prix moyen national du diesel et de l’essence\nLe site Roole Media indique que, le 14 décembre, le diesel était vendu en moyenne à 1,998 €/l sur l’ensemble du territoire français. Le SP95‑E10 se situait à 1,911 €/l, tandis que le SP98 restait au‑dessus de la barre des 2 €/l. Les carburants alternatifs affichaient, pour rappel, un GPL à 1,084 €/l et un ethanol à 0,88 €/l.\n\n## Offre en Occitanie : où le litre passe sous la barre des 2 €\nDans la région, 70 % des stations répertoriées proposaient du diesel à moins de 2 €/l. La station la moins chère était située à Grabels (Hérault), dans un supermarché U, avec un prix de 1,781 €/l. À l’inverse, la station Dyneff de Mouthoumet (Aude) affichait le tarif le plus élevé, à 2,514 €/l.\n\n## Essence SP95 et SP98 : écarts entre les points de vente\nPour le SP95, les prix variaient de 1,86 €/l à 2,26 €/l. La station Total Energies de Souillac (Lot) proposait le litre à 1,86 €/l, alors que la station Avis de Florac‑Trois‑Rivières (Lozère) le vendait à 2,26 €/l. Le SP98 présentait une fourchette de 1,90 €/l à 2,45 €/l ; le meilleur tarif était celui de la station U de Trèbes (Aude) à 1,90 €/l, et le plus cher se trouvait à l’aire de Béziers Montblanc Sud (Hérault) à 2,45 €/l.\n\n## Comment trouver le carburant le moins cher ?\nLes consommateurs peuvent consulter la carte interactive mise à disposition par le quotidien, qui recense les prix affichés dans les stations de la région. Cette consultation permet d’identifier rapidement le point de vente le plus économique avant de faire le plein, notamment pendant la période des fêtes.",
+  "mots_cles": [
+    "carburants",
+    "prix diesel",
+    "Occitanie",
+    "essence",
+    "pouvoir d'achat"
+  ],
+  "rubrique": "prix-pouvoir-achat",
+  "publie_le": "2026-12-15T06:19:04+00:00",
+  "photo": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/19/Supermarket_checkout_Tegut_Tauberbischofsheim_2.jpg/1280px-Supermarket_checkout_Tegut_Tauberbischofsheim_2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "credit": "Triplec85",
+    "licence": "CC BY-SA 4.0",
+    "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Supermarket_checkout_Tegut_Tauberbischofsheim_2.jpg",
+    "legende": "Supermarket checkout Tegut Tauberbischofsheim",
+    "source": "Wikimedia Commons",
+    "cle": "commons:File:Supermarket checkout Tegut Tauberbischofsheim 2.jpg"
+  },
+  "sources": [
+    {
+      "media": "Midi Libre",
+      "titre": "CARTE Prix des carburants : où trouver du gazole et de l’essence à moins de 2 euros le litre avant les fêtes ?",
+      "url": "https://www.midilibre.fr/2026/12/14/carte-prix-des-carburants-ou-trouver-du-gazole-et-de-lessence-a-moins-de-2-euros-le-litre-avant-les-fetes-13703189.php"
+    }
+  ],
+  "modele": "groq/openai/gpt-oss-120b"
+}

@@ -1,0 +1,32 @@
+{
+  "slug": "stellantis-signe-accord-indemnisation-choisir-ensemble-stop-drive",
+  "titre": "Stellantis signe un accord d’indemnisation avec Que Choisir Ensemble pour les Stop Drive",
+  "chapeau": "Que Choisir Ensemble et Stellantis ont conclu un accord visant à indemniser les conducteurs affectés par les mesures d’immobilisation liées au rappel des airbags Takata. L’accord fait suite à l’action de groupe lancée en juillet 2025 devant le Tribunal judiciaire de Paris.",
+  "corps": "## Accord d’indemnisation signé entre Que Choisir Ensemble et Stellantis\nDans le cadre de l’action de groupe engagée en juillet 2025, Que Choisir Ensemble – anciennement UFC‑Que Choisir – et le groupe Stellantis ont annoncé la conclusion d’un accord destiné à compenser les consommateurs concernés par les « Stop Drive ». Ces mesures d’immobilisation ont été appliquées en France pendant la campagne de rappel des airbags Takata, jugées nécessaires pour sécuriser les véhicules dont les systèmes d’airbag présentaient un risque de déploiement incontrôlé.\n\n## Comment les consommateurs peuvent réclamer leur indemnité\nLes usagers concernés sont invités à se rapprocher de Que Choisir Ensemble pour connaître les modalités exactes de la procédure de réclamation. Il est recommandé de préparer les documents suivants : le certificat d’immatriculation du véhicule, la preuve de la mise en œuvre du Stop Drive (courrier du constructeur ou notification officielle) et tout justificatif de dépenses liées à l’immobilisation (location de véhicule, frais de déplacement, etc.). Que Choisir Ensemble indique que les démarches seront détaillées sur son site internet et que les réclamations seront traitées dans le respect des délais prévus par le tribunal.\n\nLes consommateurs peuvent également signaler tout problème persistant à la Direction générale de la concurrence, de la consommation et de la répression des fraudes (DGCCRF) ou à la plateforme SignalConso, afin de garantir le suivi de leurs dossiers. En cas de désaccord avec la réponse reçue, il est possible de saisir le médiateur de la consommation désigné par Stellantis.\n\nCette résolution intervient après plusieurs mois de contentieux, marquant une étape importante pour les automobilistes français affectés par le rappel des airbags Takata. Les parties ont souligné l’importance de la coopération entre associations de consommateurs et industriels pour assurer une réparation rapide et équitable des préjudices subis.",
+  "mots_cles": [
+    "Stop Drive",
+    "airbags Takata",
+    "action de groupe",
+    "indemnisation",
+    "Que Choisir Ensemble"
+  ],
+  "rubrique": "droits-consommateurs",
+  "publie_le": "2026-12-15T06:19:09+00:00",
+  "photo": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/73/Zuidtoren_Hoofddorp.jpg/1280px-Zuidtoren_Hoofddorp.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "credit": "Choinowski",
+    "licence": "CC BY-SA 4.0",
+    "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Zuidtoren_Hoofddorp.jpg",
+    "legende": "De Zuidtoren aan de Taurusavenue in Hoofddorp. Het ontwerp is van het Amerikaanse architectenbureau Kohn Pederson Fox Associates",
+    "source": "Wikimedia Commons"
+  },
+  "sources": [
+    {
+      "media": "UFC-Que Choisir",
+      "titre": "Airbags Takata - Que Choisir Ensemble et Stellantis concluent un accord pour indemniser les consommateurs concernés par les Stop Drive en France",
+      "url": "https://www.quechoisir.org/action-que-choisir-ensemble-airbags-takata-que-choisir-ensemble-et-stellantis-concluent-un-accord-pour-indemniser-les-consommateurs-concernes-par-les-stop-drive-en-france-n180160/"
+    }
+  ],
+  "modele": "groq/openai/gpt-oss-120b"
+}
