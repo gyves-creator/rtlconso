@@ -1,0 +1,32 @@
+{
+  "slug": "arnaque-caution-guediawaye-quatre-victimes-denoncent-courtier",
+  "titre": "Arnaque à la caution à Guédiawaye : quatre victimes dénoncent un courtier",
+  "chapeau": "Quatre habitants de Guédiawaye ont porté plainte contre D. Sissokho, qui se faisait passer pour courtier immobilier, après avoir encaissé leurs cautions locatives. La police de Wakhinane Nimzatt a appréhendé le suspect, âgé de 39 ans, et l’a placé en garde à vue pour abus de confiance et escroquerie au logement.",
+  "corps": "## Quatre plaignants, plus d’un million de FCFA prélevés\nLe poste de police de Wakhinane Nimzatt a reçu les déclarations de I. Diaw, I. Gaye, M. Ndiaye et I. M. Samb. Tous ont indiqué que D. Sissokho, alias Baye Fall ou Bina, se présentait comme courtier ou propriétaire et leur promettait un logement décent. Après les avoir conduits dans des appartements en location, il leur aurait demandé de verser rapidement la caution, prétextant une occupation imminente. M. Ndiaye a ainsi remis 1 210 000 FCFA, I. Gaye 200 000 FCFA, I. M. Samb 50 000 FCFA et I. Diaw 50 000 FCFA. Certains ont été remboursés par le mis en cause, d’autres n’ont pas récupéré leur argent.\n\n## Le suspect interpellé et placé en garde à vue\nLes enquêteurs de la Brigade de Recherches (BR) ont identifié D. Sissokho, de nationalité sénégalaise, 39 ans, domicilié à Hamo 5, Wakhinane Nimzatt. Interrogé, il a reconnu les faits et a déclaré vouloir restituer les sommes dues. Il a été placé en garde à vue pour abus de confiance et escroquerie au logement.\n\n## Que faire en cas de suspicion d’arnaque à la caution ?\nToute personne sollicitée pour verser une caution doit vérifier l’identité du propriétaire ou du courtier, exiger un contrat écrit et ne jamais transférer d’argent avant la signature du bail. En cas de doute, il convient de déposer une plainte auprès du poste de police le plus proche ou de signaler les faits sur la plateforme SignalConso. Les victimes peuvent également solliciter le médiateur de la consommation pour obtenir un accompagnement dans le recouvrement des sommes perdues.",
+  "mots_cles": [
+    "arnaque",
+    "caution",
+    "logement",
+    "Guédiawaye",
+    "escroquerie"
+  ],
+  "rubrique": "arnaques-litiges",
+  "publie_le": "2026-12-15T19:18:32+00:00",
+  "photo": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/19/Dakar_-_Guediawaye_2.jpg/1280px-Dakar_-_Guediawaye_2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "credit": "Vincenzo Fotoguru Iaconianni",
+    "licence": "CC BY-SA 2.5",
+    "licence_url": "https://creativecommons.org/licenses/by-sa/2.5",
+    "page": "https://commons.wikimedia.org/wiki/File:Dakar_-_Guediawaye_2.jpg",
+    "legende": "see filename. This file contributes to Share Your Knowledge .",
+    "source": "Wikimedia Commons"
+  },
+  "sources": [
+    {
+      "media": "Seneweb",
+      "titre": "Arnaque à la caution à Guédiawaye : le mode opératoire d'un courtier visé par plusieurs plaintes",
+      "url": "https://www.seneweb.com/fr/news/Societe/arnaque-a-la-caution-a-guediawaye-le-mode-operatoire-dun-courtier-vise-par-plusieurs-plaintes_n_999006538.html"
+    }
+  ],
+  "modele": "groq/openai/gpt-oss-120b"
+}
