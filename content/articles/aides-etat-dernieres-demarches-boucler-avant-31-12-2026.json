@@ -1,0 +1,33 @@
+{
+  "slug": "aides-etat-dernieres-demarches-boucler-avant-31-12-2026",
+  "titre": "Aides de l’État : dernières démarches à boucler avant le 31 /12 2026",
+  "chapeau": "Plusieurs dispositifs d’aide énergétique et sociale ferment leurs dossiers le 31 décembre 2026. Il faut alors réclamer le chèque énergie, déposer la demande « grands rouleurs », remplacer la carte d’invalidité et renouveler les aides CNRACL.",
+  "corps": "## Cheque énergie à réclamer avant le 31 /12 2026\nLe chèque énergie est attribué automatiquement en fonction des revenus. Si vous y avez droit mais ne l’avez pas reçu, vous pouvez le réclamer jusqu’au jeudi 31 décembre 2026 sur le site **chequeenergie.gouv.fr** ou par courrier. Le dispositif permet de régler une facture d’énergie ou de financer certains travaux de rénovation. Toute demande postérieure à cette date sera rejetée, la nouvelle campagne 2027 débutant le 14 janvier.\n\n## Aide « grands rouleurs » : dépôt jusqu’au 31 /12\nL’aide « grands rouleurs », d’un montant de 100 €, s’adresse aux salariés parcourant de longues distances. Renouvelée pour décembre 2026, les modalités sont précisées dans le décret du 15 octobre 2026. La demande doit être déposée avant le 31 décembre 2026, le moyen le plus simple étant de vérifier les conditions sur **service-public.gouv.fr** puis de constituer le dossier.\n\n## Remplacement de la carte d’invalidité obligatoire avant le 31 /12\nLes titulaires d’une ancienne carte d’invalidité, de priorité ou de stationnement doivent la remplacer par une Carte Mobilité Inclusion (CMI) avant le 31 décembre 2026. Les délais d’instruction pouvant être longs, il est recommandé de se connecter rapidement au portail bénéficiaire **Carte Mobilité Inclusion** avec ses identifiants pour connaître les étapes et les pièces à fournir.\n\n## Renouvellement des aides CNRACL avant le 31 /12\nLes affiliés à la Caisse nationale de retraites des agents des collectivités locales (CNRACL) peuvent renouveler leurs aides annuelles en ligne ou sur formulaire papier. Le formulaire devait être demandé avant le 30 novembre 2026 ; s’il est déjà en main, il faut le renvoyer complété avant le 31 décembre 2026.Pour la rénovation, MaPrimeRénov’ reste accessible via **france-renov.gouv.fr**, mais les montants ont été revus à la baisse. Rassemblez avis d’imposition, justificatifs de domicile et de revenus, puis lancez les démarches en ligne dès cette semaine pour garder une marge avant les fêtes.",
+  "mots_cles": [
+    "aide énergie",
+    "cheque énergie",
+    "grands rouleurs",
+    "CMI",
+    "CNRACL"
+  ],
+  "rubrique": "energie",
+  "publie_le": "2026-12-15T19:48:32+00:00",
+  "photo": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/ce/India_-_Kolkata_electricity_meters_-_3832.jpg/1280px-India_-_Kolkata_electricity_meters_-_3832.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "credit": "Jorge Royan",
+    "licence": "CC BY-SA 3.0",
+    "licence_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:India_-_Kolkata_electricity_meters_-_3832.jpg",
+    "legende": "Electric circuits in a bulding Calcutta Kolkata India. A child stands by.",
+    "source": "Wikimedia Commons",
+    "cle": "commons:File:India - Kolkata electricity meters - 3832.jpg"
+  },
+  "sources": [
+    {
+      "media": "L'Union",
+      "titre": "Aides de l’État : ces démarches à boucler avant le 31 décembre pour pouvoir en bénéficier",
+      "url": "https://www.lunion.fr/id846662/article/2026-12-15/aides-de-letat-ces-demarches-boucler-avant-le-31-decembre-pour-pouvoir-en"
+    }
+  ],
+  "modele": "groq/openai/gpt-oss-120b"
+}
