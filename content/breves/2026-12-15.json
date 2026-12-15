@@ -136,5 +136,27 @@
     "titres_sources": [
       "Économie. 4m2 en moins : la crise du logement réduit le pouvoir d'achat immobilier des Français"
     ]
+  },
+  {
+    "titre": "Intermarché annonce 4 % d’inflation des prix en 2027",
+    "texte": "Intermarché prévoit une hausse de 4 % de ses prix en 2027. Le dirigeant dénonce des tensions avec les 50 plus grands industriels du secteur.",
+    "rubrique": "prix-pouvoir-achat",
+    "publie_le": "2026-12-15T12:19:52+00:00",
+    "titres_sources": [
+      "Intermarché annonce une inflation de 4% sur les prix en 2027",
+      "\"Avec les 50 plus gros industriels, on est en train de s'écharper\" : le patron d'Intermarché s'inquiète de l'inflation en 2027",
+      "\"Avec les 50 plus gros industriels, on est en train de s'écharper\" : le patron d'Intermarché promet de l'inflation en 2027",
+      "2027: de l'inflation à la crainte de récession"
+    ]
+  },
+  {
+    "titre": "Suppression TVA sur la TV payante, hausse possible des box internet",
+    "texte": "La suppression du taux réduit de TVA sur la télévision payante pourrait toucher les abonnements internet incluant un service TV. L’impact sur les factures varierait selon les offres proposées.",
+    "rubrique": "telecoms",
+    "publie_le": "2026-12-15T12:19:52+00:00",
+    "titres_sources": [
+      "TVA sur la télévision : les box internet pourraient aussi coûter plus cher",
+      "TVA sur la télévision : les box internet pourraient aussi coûter plus cher"
+    ]
   }
 ]
