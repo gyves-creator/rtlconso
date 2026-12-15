@@ -185,5 +185,23 @@
     "titres_sources": [
       "Frais bancaires : pourquoi les clients fidèles à leur banque paient plus cher"
     ]
+  },
+  {
+    "titre": "Remboursement total en cas d’usurpation bancaire par faux conseiller",
+    "texte": "L’Union européenne prévoit que les victimes d’une usurpation bancaire par un faux conseiller soient remboursées intégralement. Le règlement précise deux conditions, ainsi que les délais de réponse et le calendrier d’application.",
+    "rubrique": "arnaques-litiges",
+    "publie_le": "2026-12-15T14:49:42+00:00",
+    "titres_sources": [
+      "Faux conseiller qui usurpe votre banque : l'Europe veut imposer le remboursement total, à 2 conditions"
+    ]
+  },
+  {
+    "titre": "Mise en garde de l’Anses contre intoxication aux morilles",
+    "texte": "L’Anses signale qu’une étape négligée lors de la préparation des morilles peut provoquer de graves intoxications. Elle recommande de suivre les consignes de cuisson afin de consommer ce champignon en toute sécurité.",
+    "rubrique": "alimentation",
+    "publie_le": "2026-12-15T14:49:42+00:00",
+    "titres_sources": [
+      "Des morilles au menu de Noël ? Attention à cette erreur qui peut causer de « graves intoxications », alerte l’Anses"
+    ]
   }
 ]
