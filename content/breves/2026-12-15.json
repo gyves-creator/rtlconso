@@ -26,5 +26,43 @@
       "Pouvoir d'achat : ce choix de vie rapporterait 8 000 euros par an, selon une étude exclusive",
       "Pouvoir d'achat : ce choix de vie rapporterait 8 000 euros par an, selon une étude exclusive"
     ]
+  },
+  {
+    "titre": "Les Français pourraient fuir les stations de ski cet hiver",
+    "texte": "Après un été marqué par la frugalité, la hausse de l’inflation incite les Français à envisager de ne pas se rendre aux stations de ski cet hiver. Le pouvoir d’achat resterait le principal frein.",
+    "rubrique": "prix-pouvoir-achat",
+    "publie_le": "2026-12-15T08:48:39+00:00",
+    "titres_sources": [
+      "Pouvoir d'achat: les Français vont-ils déserter les stations de ski cet hiver?",
+      "Pouvoir d'achat : les Français vont-ils déserter les stations de ski cet hiver ?"
+    ]
+  },
+  {
+    "titre": "Le pouvoir d’achat, enjeu majeur pour Giorgia Meloni avant les élections",
+    "texte": "L’Italie enregistre un niveau d’emploi record tandis que les salaires reculent, faisant du pouvoir d’achat un sujet central pour le gouvernement de Giorgia Meloni à l’approche des scrutins. La présidente du Conseil peine à transformer la stabilité économique en gains concrets pour les ménages.",
+    "rubrique": "prix-pouvoir-achat",
+    "publie_le": "2026-12-15T08:48:39+00:00",
+    "titres_sources": [
+      "Le pouvoir d’achat, enjeu économique et politique pour Giorgia Meloni avant les élections",
+      "Le pouvoir d’achat, enjeu économique et politique pour Giorgia Meloni avant les élections"
+    ]
+  },
+  {
+    "titre": "Extinction définitive du réseau mobile 2G en métropole française",
+    "texte": "Mardi, le réseau 2G est désactivé sur l’ensemble du territoire français, mettant fin à son usage. Une seule exception subsiste à Mayotte, où un opérateur maintient la technologie.",
+    "rubrique": "telecoms",
+    "publie_le": "2026-12-15T08:48:39+00:00",
+    "titres_sources": [
+      "Le réseau mobile 2G s'éteint définitivement mardi sur le territoire français"
+    ]
+  },
+  {
+    "titre": "Cyclone à La Réunion : hausse de 8 % du prix des produits frais",
+    "texte": "Le passage du cyclone a entraîné des pertes agricoles à La Réunion, faisant grimper les prix des produits alimentaires frais de jusqu’à 8 %, soit un surcoût pouvant atteindre 101 € pour les ménages. L’étude de l’IEDOM quantifie cet impact.",
+    "rubrique": "prix-pouvoir-achat",
+    "publie_le": "2026-12-15T08:48:39+00:00",
+    "titres_sources": [
+      "Cyclones à La Réunion : jusqu'à 101 euros de surcoût sur les produits alimentaires pour les ménages"
+    ]
   }
 ]
