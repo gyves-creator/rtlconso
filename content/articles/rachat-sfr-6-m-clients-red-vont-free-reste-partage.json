@@ -1,0 +1,33 @@
+{
+  "slug": "rachat-sfr-6-m-clients-red-vont-free-reste-partage",
+  "titre": "Rachat de SFR : 6 M de clients RED vont à Free, le reste partagé",
+  "chapeau": "Le communiqué du 6 juin 2026 prévoit que l’ensemble des 6 millions d’abonnés RED by SFR sera repris par Free. Les clients restant sous la marque SFR seront répartis entre Bouygues Telecom, Free et Orange, selon les volumes annoncés.",
+  "corps": "## Tous les abonnés RED by SFR transférés à Free\nLe plan de cession indique que Free reprendra l’intégralité de la base RED by SFR, soit 6,0 millions de clients recensés en 2025.Free a déclaré que les forfaits des clients RED seraient maintenus sans hausse pendant la migration.\n\n## Répartition des clients SFR entre les trois opérateurs\nPour les abonnés sous la marque SFR, le communiqué ne précise pas les noms des clients, mais indique les volumes attribués à chaque repreneur. Bouygues Telecom devrait recevoir 5,9 millions de clients grand public, Free 1,6 million de particuliers et 0,4 million de petits professionnels, tandis qu’Orange obtiendra la partie restante. Au total, les trois opérateurs se partageraient 19,3 millions de clients toutes marques confondues, dont 8 millions pour Free (incluant les 6 M de RED), 6,4 millions pour Bouygues et 4,9 millions pour Orange.\n\n## Engagements tarifaires et incertitudes avant la clôture\nFree a affirmé que les abonnés RED conserveraient leur offre tarifaire pendant la phase de migration, sans augmentation. Le directeur général de Free, Nicolas Thomas, a toutefois indiqué que plusieurs scénarios restent possibles et que les pourcentages de répartition pourraient évoluer jusqu’au closing de la vente. Les fréquences réseau de SFR seront également réparties entre les trois nouveaux opérateurs, sans précision supplémentaire.\n\nLes clients concernés sont invités à surveiller les communications de leur futur opérateur et à vérifier que leurs conditions contractuelles restent inchangées lors du transfert.",
+  "mots_cles": [
+    "SFR",
+    "Free",
+    "Bouygues Telecom",
+    "Orange",
+    "RED by SFR"
+  ],
+  "rubrique": "telecoms",
+  "publie_le": "2026-12-15T18:48:42+00:00",
+  "photo": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/40/On_the_edge_-_free_world_version.jpg/1280px-On_the_edge_-_free_world_version.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "credit": "„ Niabot , because commons should stay free“",
+    "licence": "CC BY-SA 3.0",
+    "licence_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:On_the_edge_-_free_world_version.jpg",
+    "legende": "Drawing of a fictional landscape with a figure in manga/anime style. The title of this image is: On the Edge . Programs used: GIMP , Inkscape , Blender .",
+    "source": "Wikimedia Commons",
+    "cle": "commons:File:On the edge - free world version.jpg"
+  },
+  "sources": [
+    {
+      "media": "JeChange",
+      "titre": "Rachat de SFR : les 6 millions de clients RED iraient tous chez Free, ceux de SFR seraient partagés à 3",
+      "url": "https://www.jechange.fr/telecom/mobile/news/rachat-sfr-6-millions-clients-red-tous-chez-free-clients-sfr-partages-a-3"
+    }
+  ],
+  "modele": "groq/openai/gpt-oss-120b"
+}
