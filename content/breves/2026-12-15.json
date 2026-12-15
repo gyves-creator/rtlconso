@@ -240,5 +240,26 @@
     "titres_sources": [
       "Prix immobilier : plus de 3 % de baisse à Nantes, Orléans et Grenoble"
     ]
+  },
+  {
+    "titre": "Inflation des prix à la production aux États‑Unis à 5,7 % en novembre",
+    "texte": "L’indice des prix à la production a reculé à 5,7 % sur un an, contre 6,3 % le mois précédent, sous l’effet d’une baisse des coûts énergétiques. Cette décélération reflète le ralentissement de l’inflation américaine.",
+    "rubrique": "prix-pouvoir-achat",
+    "publie_le": "2026-12-15T17:50:15+00:00",
+    "titres_sources": [
+      "États-Unis: l’inflation des prix à la production ralentit à 5,7%",
+      "ÉCONOMIE-PECO – L’inflation polonaise ralentit, les perspectives dépendent du plafonnement des prix par le gouvernement",
+      "Oracle rassure sur le financement de ses investissements, une nouvelle mesure de l'inflation à suivre aux Etats-Unis",
+      "États-Unis: l’inflation des prix à la production ralentit à 5,7%"
+    ]
+  },
+  {
+    "titre": "Alimentation bovine : hausse de 3,4 % mais éleveur du Gers reste autonome",
+    "texte": "Le prix de l’alimentation des bovins a progressé de 3,4 % en un an, tandis que l’éleveur bio de L’Isle‑Bouzon, Gers, continue de se fournir en sel uniquement, évitant ainsi la hausse. Il mise sur l’autonomie de son exploitation.",
+    "rubrique": "prix-pouvoir-achat",
+    "publie_le": "2026-12-15T17:50:15+00:00",
+    "titres_sources": [
+      "\"Le seul truc que j’achète pour mes vaches, c’est du sel\" : face à la hausse du prix des aliments, cet éleveur gersois a fait le choix de l’autonomie"
+    ]
   }
 ]
