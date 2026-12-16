@@ -218,5 +218,23 @@
     "titres_sources": [
       "Virements, retraits, paiements à l’étranger… Que peut-on faire sans frais avec Revolut Standard ?"
     ]
+  },
+  {
+    "titre": "BCE prête à relever les taux, impact sur crédits immobiliers",
+    "texte": "La BCE envisage d'augmenter ses taux jeudi 17 décembre, ce qui ferait grimper d'environ 28 € par mois le remboursement d'un crédit immobilier de 200 000 €. Cette hausse toucherait les nouveaux prêts à taux variable et aurait des répercussions sur le Livret A.",
+    "rubrique": "banque-assurance",
+    "publie_le": "2026-12-16T15:18:51+00:00",
+    "titres_sources": [
+      "Crédit immobilier : la BCE menace jeudi les nouveaux prêts et les taux variables"
+    ]
+  },
+  {
+    "titre": "Flandre crée un fonds pour protéger les consommateurs de gaz",
+    "texte": "Le gouvernement flamand a validé la proposition de la ministre de l’Énergie Melissa Depraetere visant à instaurer un fonds de protection destiné aux derniers usagers de gaz naturel. Ce dispositif a pour objectif de compenser la hausse des coûts de raccordement au réseau.",
+    "rubrique": "prix-pouvoir-achat",
+    "publie_le": "2026-12-16T15:18:51+00:00",
+    "titres_sources": [
+      "Le gouvernement flamand souhaite protéger les derniers consommateurs de gaz naturel contre la hausse des coûts de raccordement au réseau"
+    ]
   }
 ]
