@@ -155,5 +155,23 @@
     "titres_sources": [
       "Forfait Free 5G+ : deux tarifs, 350 Go ou data illimitée et de nouveaux services inclus"
     ]
+  },
+  {
+    "titre": "Chocolats de Noël 40 % plus chers malgré baisse du cacao",
+    "texte": "En supermarché, le prix d’une célèbre boîte de chocolats de Noël a augmenté de 40 % alors que le coût du cacao a reculé, le fabricant étant passé du métal au carton, selon le patron d’Intermarché.",
+    "rubrique": "prix-pouvoir-achat",
+    "publie_le": "2026-12-16T12:18:39+00:00",
+    "titres_sources": [
+      "\"Vendus 40% plus cher alors que le prix du chocolat a baissé cette année\" : voici pourquoi le prix de ces chocolats de Noël a flambé en supermarché"
+    ]
+  },
+  {
+    "titre": "Livret A moins avantageux pour l’épargne des enfants face à l’inflation",
+    "texte": "Les livrets d’épargne destinés aux enfants sont jugés insuffisants contre l’inflation, l’assurance‑vie et le PEA Jeune étant présentés comme des alternatives plus attractives pour faire fructifier le capital.",
+    "rubrique": "banque-assurance",
+    "publie_le": "2026-12-16T12:18:39+00:00",
+    "titres_sources": [
+      "« Remplir un Livret A n'est pas la meilleure option » : comment bien placer l'argent de ses enfants face à l'inflation"
+    ]
   }
 ]
