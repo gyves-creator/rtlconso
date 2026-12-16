@@ -136,5 +136,24 @@
     "titres_sources": [
       "Smartphone neuf + forfait sans engagement : est-ce vraiment plus économique qu’un forfait avec engagement ?"
     ]
+  },
+  {
+    "titre": "Inflation britannique stable à 3,6 % en novembre",
+    "texte": "Le taux d’inflation au Royaume-Uni s’est maintenu à 3,6 % en novembre, alors que les prix des produits alimentaires et des vêtements ont augmenté. Aucun changement de politique monétaire n’a été annoncé.",
+    "rubrique": "prix-pouvoir-achat",
+    "publie_le": "2026-12-16T11:48:43+00:00",
+    "titres_sources": [
+      "L'inflation britannique stagne à 3,6 pour cent, malgré la hausse des prix des denrées alimentaires et des vêtements",
+      "L’inflation britannique stagne à 3,6 pour cent, malgré la hausse des prix des denrées alimentaires et des vêtements"
+    ]
+  },
+  {
+    "titre": "Free lance forfait 5G+ avec deux options tarifaires",
+    "texte": "Free proposerait un nouveau forfait mobile 5G+ décliné en deux offres : 350 Go à 19,99 €/mois ou data illimitée à 9,99 €/mois pour les abonnés Freebox Pop, incluant un VPN natif.",
+    "rubrique": "telecoms",
+    "publie_le": "2026-12-16T11:48:43+00:00",
+    "titres_sources": [
+      "Forfait Free 5G+ : deux tarifs, 350 Go ou data illimitée et de nouveaux services inclus"
+    ]
   }
 ]
