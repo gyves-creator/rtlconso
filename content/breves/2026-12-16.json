@@ -16,5 +16,42 @@
     "titres_sources": [
       "Taxe sur les produits sucrés : le Nutri-Score ouvre la porte à une exonération mais les industriels dénoncent un « chantage »"
     ]
+  },
+  {
+    "titre": "BNP Paribas condamnée à rembourser 59 000 € à un client escroqué",
+    "texte": "Un client de la BNP Paribas, trompé par un faux conseiller téléphonique, a obtenu la condamnation de sa banque à lui rembourser 59 000 €. Cette décision illustre les difficultés rencontrées par les victimes de fraude pour obtenir un remboursement.",
+    "rubrique": "arnaques-litiges",
+    "publie_le": "2026-12-16T07:18:42+00:00",
+    "titres_sources": [
+      "Victime d'une arnaque par téléphone il fait condamner sa banque qui lui rembourse 59 000 euros",
+      "Victime d'une arnaque par téléphone il fait condamner sa banque qui lui rembourse 59 000 euros"
+    ]
+  },
+  {
+    "titre": "Le prix du gaz augmente chaque mois, une hausse attendue en janvier",
+    "texte": "Le gaz naturel a connu une hausse de tarif en novembre et décembre, et une nouvelle augmentation est prévue en janvier. Ces successions de hausses laissent les ménages français redoutant une forte hausse de leurs factures l’an prochain.",
+    "rubrique": "energie",
+    "publie_le": "2026-12-16T07:18:42+00:00",
+    "titres_sources": [
+      "Mais jusqu’où va monter le prix du gaz l’an prochain pour les ménages français ?"
+    ]
+  },
+  {
+    "titre": "UFC-Que Choisir analyse 20 foies gras et alternatives végétales",
+    "texte": "L’UFC‑Que Choisir a évalué vingt produits, dont quinze foies gras classiques et cinq alternatives végétales, en examinant goût, prix et Nutri‑Score. Les résultats, publiés avant Noël, offrent aux consommateurs une comparaison détaillée des performances nutritionnelles et économiques des différentes options.",
+    "rubrique": "alimentation",
+    "publie_le": "2026-12-16T07:18:42+00:00",
+    "titres_sources": [
+      "Foie gras testés et alternatives végétales : goût, prix et Nutri-Score à la loupe"
+    ]
+  },
+  {
+    "titre": "Ifop : renoncement alimentaire lié aux votes Le Pen et Mélenchon",
+    "texte": "Une étude Ifop révèle que les électeurs déclarant renoncer à des achats alimentaires affichent davantage d’intentions de vote pour Marine Le Pen et Jean‑Luc Mélenchon. Ces tendances apparaissent dans la campagne présidentielle 2027, où le coût alimentaire influence les choix.",
+    "rubrique": "prix-pouvoir-achat",
+    "publie_le": "2026-12-16T07:18:42+00:00",
+    "titres_sources": [
+      "Présidentielle 2027 : entre renoncements alimentaires et soutien aux prix coûtants"
+    ]
   }
 ]
