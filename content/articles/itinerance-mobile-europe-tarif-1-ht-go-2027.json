@@ -1,0 +1,33 @@
+{
+  "slug": "itinerance-mobile-europe-tarif-1-ht-go-2027",
+  "titre": "Itinérance mobile en Europe : tarif à 1 € HT/Go dès 2027",
+  "chapeau": "À compter du 1 janvier 2027, le plafond tarifaire de l’itinérance en Europe sera ramené à 1 € hors taxes par gigaoctet. Cette baisse, la dernière prévue par le règlement européen de 2022, doit entraîner un gain de volume de données pour les abonnés concernés.",
+  "corps": "## Plafond tarifaire de 1 € HT par gigaoctet dès le 1 janvier 2027\nL’Union européenne a fixé, à partir du 1 janvier 2027, le tarif maximal de gros à 1 € hors taxes (HT) par gigaoctet d’itinérance. Ce niveau représente une réduction de moitié par rapport aux 1,10 € HT appliqués depuis juillet 2022. Le règlement de 2022 maintiendra ce plafond jusqu’au 30 juin 2032, sous réserve d’une éventuelle révision.\n\n## Le volume minimal d’itinérance augmente d’environ 10 %\nL’Autorité de régulation des communications électroniques et des postes (Arcep) indique que le volume minimal de data que les opérateurs doivent mettre à disposition en Europe se calcule ainsi : le prix hors taxes de l’abonnement mobile, multiplié par deux, puis divisé par le tarif de gros maximal du gigaoctet. Avec le passage de 1,10 € à 1 € HT, le résultat de ce calcul augmente d’environ 10 % pour un même prix d’abonnement. Ainsi, un forfait à 19,99 € TTC (soit environ 16,66 € HT) verra son seuil minimal croître de plus de 3 Go.\n\n## Surcharge limitée à 1,20 € TTC par gigaoctet\nLorsque l’enveloppe d’itinérance raisonnable est dépassée, les opérateurs peuvent appliquer une surcharge. À compter du 1 janvier 2027, cette surcharge ne pourra plus excéder 1,20 € toutes taxes comprises (TTC) par gigaoctet supplémentaire.\n\n## Ce que les abonnés peuvent vérifier\nTous les forfaits ne sont pas concernés : les opérateurs restent libres de limiter la quantité de données utilisables à l’étranger, mais ils doivent respecter la formule ci‑dessus. Les consommateurs sont invités à consulter les conditions de leur contrat, à comparer le volume minimal annoncé avec leurs besoins et, le cas échéant, à solliciter leur opérateur pour confirmer l’application du nouveau plafond. En cas de doute, il est possible de saisir le médiateur des communications électroniques ou de signaler un éventuel dépassement abusif via la plateforme SignalConso.",
+  "mots_cles": [
+    "itinérance",
+    "tarif",
+    "Europe",
+    "Arcep",
+    "forfait mobile"
+  ],
+  "rubrique": "telecoms",
+  "publie_le": "2026-12-16T18:18:38+00:00",
+  "photo": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c1/Optical_fiber_connectors-optical_patch_cable-01ASD.jpg/1280px-Optical_fiber_connectors-optical_patch_cable-01ASD.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "credit": "Asurnipal",
+    "licence": "CC BY-SA 4.0",
+    "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Optical_fiber_connectors-optical_patch_cable-01ASD.jpg",
+    "legende": "Fiber optic cable splice at the Feldkircher Hut (Naturfreunde) in Vorarlberg, Austria for drinking water supply. Optical fiber connectors.",
+    "source": "Wikimedia Commons",
+    "cle": "commons:File:Optical fiber connectors-optical patch cable-01ASD.jpg"
+  },
+  "sources": [
+    {
+      "media": "DegroupTest",
+      "titre": "À partir du 1er janvier 2027, votre forfait mobile pourrait vous offrir davantage de gigas en Europe sans vous coûter plus cher",
+      "url": "https://www.degrouptest.com/actualite/a-partir-du-1er-janvier-2027-votre-forfait-mobile-pourrait-vous-offrir-davantage-de-gigas-en-europe-sans-vous-couter-plus-cher"
+    }
+  ],
+  "modele": "groq/openai/gpt-oss-120b"
+}
