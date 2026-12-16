@@ -1,0 +1,33 @@
+{
+  "slug": "nouvelles-regles-ue-banques-devront-rembourser-victimes-arnaques",
+  "titre": "Nouvelles règles UE : les banques devront rembourser les victimes d’arnaques",
+  "chapeau": "Le Parlement européen a adopté le 15 décembre deux textes – le règlement sur les services de paiement (RSP) et la troisième directive sur les services de paiement (DSP3) – qui imposent aux banques et aux plateformes en ligne de garantir le remboursement intégral des sommes perdues lors d’une fraude. Cette mesure s’accompagne d’obligations de prévention, d’affichage transparent des frais et d’un délai de 21 mois aux États membres pour les transposer en droit national.",
+  "corps": "## Remboursement obligatoire en cas d’usurpation d’identité bancaire\nLes nouvelles dispositions prévoient que, lorsqu’un fraudeur se fait passer pour une banque afin de soutirer de l’argent, l’établissement concerné doit rembourser la totalité des montants perdus, à condition que la victime dépose une plainte et signale rapidement les faits. Cette exigence vise à compenser le déséquilibre entre les victimes, souvent démunies, et les banques qui, jusqu’à présent, pouvaient refuser toute indemnisation.\n\n## Renforcement des mesures de prévention et d’information\nLes banques seront tenues de mettre en place des plafonds de dépenses et de bloquer les transactions jugées suspectes. Elles devront également garantir l’accès à de véritables conseillers humains, au lieu de se reposer exclusivement sur des chatbots. Par ailleurs, les frais liés aux services de paiement – conversion de devises, retrait aux distributeurs, etc. – devront être affichés de façon claire avant validation. Les commerçants pourront proposer des retraits d’espèces compris entre 100 et 150 euros sans condition d’achat, et les fabricants de smartphones devront ouvrir leurs appareils aux applications de paiement concurrentes.\n\n## Responsabilité des plateformes en ligne\nLes géants du web qui hébergent des publicités ou du contenu frauduleux seront également concernés. S’ils ne retirent pas rapidement un contenu signalé comme trompeur, ils pourront être contraints d’indemniser la banque qui a remboursé le client lésé.\n\n## Calendrier de mise en œuvre\nAprès publication au Journal de l’Union européenne, les États membres disposent d’un délai de 21 mois pour transposer ces textes dans leur législation nationale, ce qui implique une entrée progressive en vigueur jusqu’en 2028. En attendant, les consommateurs sont invités à rester vigilants : ne jamais communiquer leurs codes ou identifiants bancaires par téléphone ou message, même si l’interlocuteur semble connaître leurs informations personnelles. En cas de doute, il faut raccrocher immédiatement et contacter la banque via le numéro officiel figurant au dos de la carte.\n\n**À faire** : déposer rapidement une plainte auprès des forces de l’ordre, signaler l’incident sur la plateforme officielle de signalement des fraudes et informer votre banque pour déclencher le processus de remboursement prévu par le nouveau cadre européen.",
+  "mots_cles": [
+    "arnaque bancaire",
+    "remboursement",
+    "directive paiement",
+    "fraude téléphonique",
+    "EU"
+  ],
+  "rubrique": "arnaques-litiges",
+  "publie_le": "2026-12-16T10:18:43+00:00",
+  "photo": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6c/Pape_Fran%C3%A7ois_Parlement_europ%C3%A9en_Strasbourg_25_nov_2014_15.jpg/1280px-Pape_Fran%C3%A7ois_Parlement_europ%C3%A9en_Strasbourg_25_nov_2014_15.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "credit": "Photo Claude TRUONG-NGOC",
+    "licence": "CC BY-SA 3.0",
+    "licence_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Pape_Fran%C3%A7ois_Parlement_europ%C3%A9en_Strasbourg_25_nov_2014_15.jpg",
+    "legende": "Visite du pape François au Parlement européen de Strasbourg .",
+    "source": "Wikimedia Commons",
+    "cle": "commons:File:Pape François Parlement européen Strasbourg 25 nov 2014 15.jpg"
+  },
+  "sources": [
+    {
+      "media": "Presse-citron",
+      "titre": "Arnaque au faux conseiller : pourquoi votre banque ne pourra plus refuser de vous rembourser",
+      "url": "https://www.presse-citron.net/arnaque-au-faux-conseiller-pourquoi-votre-banque-ne-pourra-plus-refuser-de-vous-rembourser/"
+    }
+  ],
+  "modele": "groq/openai/gpt-oss-120b"
+}
