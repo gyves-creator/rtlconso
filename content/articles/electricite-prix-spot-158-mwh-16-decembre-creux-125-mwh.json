@@ -1,0 +1,33 @@
+{
+  "slug": "electricite-prix-spot-158-mwh-16-decembre-creux-125-mwh",
+  "titre": "Électricité : prix spot à 158 €/MWh le 16 décembre, creux à 125 €/MWh",
+  "chapeau": "Le prix de gros de l'électricité en France a atteint 158 €/MWh le mercredi 16 décembre 2026, soit 7,1 % de moins que la veille. Le créneau le moins cher s’est enregistré à 3 h (125 €/MWh) et le plus élevé à 17 h (195 €/MWh).",
+  "corps": "## Prix moyen de 158 €/MWh, 7 % en baisse\nLe tarif spot day‑ahead, hors taxes et frais d’acheminement, s’est établi à 158 €/MWh, soit une baisse de 7,1 % par rapport à la journée précédente. Cette moyenne correspond à environ 15,8 c€/kWh. Les données proviennent du marché EPEX SPOT SE et sont actualisées à 13 h 04 le jour même.\n\n## Creux à 3 h (125 €/MWh) et pic à 17 h (195 €/MWh)\nÀ 3 h du matin, le prix a atteint son point le plus bas de la journée, 125 €/MWh. En revanche, à 17 h, le tarif a culminé à 195 €/MWh, marquant le pic horaire. Ces variations reflètent le mix de production horaire, détaillé par RTE via l’outil éCO2mix, qui montre la contribution du nucléaire, du solaire et des autres filières.\n\n## Classement européen\nSur un panel de onze pays européens, la France se place au quatrième rang du moins cher au plus cher le 16 décembre, selon les cours publiés par ENTSO‑E. Cette position s’inscrit dans une tendance où le pays reste compétitif malgré les fluctuations du marché de gros.\n\nLes prévisions indiquent un prix moyen de 176 €/MWh pour le lendemain, soit une hausse par rapport à la journée du 16 décembre. Les consommateurs peuvent suivre ces évolutions sur les sites spécialisés ou auprès de leur fournisseur.\n\nLes informations présentées proviennent de l’EPEX SPOT SE (conditions d’utilisation mentionnées dans leurs CGU) et de RTE (données Open Data éCO2mix).",
+  "mots_cles": [
+    "électricité",
+    "prix spot",
+    "EPEX",
+    "France",
+    "énergie"
+  ],
+  "rubrique": "energie",
+  "publie_le": "2026-12-16T13:48:42+00:00",
+  "photo": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/13/RTE_-_Groupe_maintenance_r%C3%A9seau_Pyr%C3%A9n%C3%A9es%2C_87_rue_Jean-Gayral_%28Toulouse%29.jpg/1280px-RTE_-_Groupe_maintenance_r%C3%A9seau_Pyr%C3%A9n%C3%A9es%2C_87_rue_Jean-Gayral_%28Toulouse%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "credit": "Abdoucondorcet",
+    "licence": "CC BY-SA 4.0",
+    "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:RTE_-_Groupe_maintenance_r%C3%A9seau_Pyr%C3%A9n%C3%A9es,_87_rue_Jean-Gayral_(Toulouse).jpg",
+    "legende": "RTE - Groupe maintenance réseau Pyrénées, 87 rue Jean-Gayral (Toulouse)",
+    "source": "Wikimedia Commons",
+    "cle": "commons:File:RTE - Groupe maintenance réseau Pyrénées, 87 rue Jean-Gayral (Toulouse).jpg"
+  },
+  "sources": [
+    {
+      "media": "Selectra",
+      "titre": "Prix de l'électricité ce mercredi 16 décembre : creux, pointe et prix de gros heure par heure",
+      "url": "https://selectra.info/energie/actualites/prix-electricite/2026-12-16"
+    }
+  ],
+  "modele": "groq/openai/gpt-oss-120b"
+}
