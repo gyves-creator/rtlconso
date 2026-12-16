@@ -118,5 +118,23 @@
     "titres_sources": [
       "\"Vous allez pouvoir dépenser un maximum de 50 euros et repartir avec 100 euros\" : des chèques-cadeaux bonifiés à Nancy pour soutenir les commerces"
     ]
+  },
+  {
+    "titre": "Aliments de base inaccessibles à 2 Français sur 3",
+    "texte": "Il semblerait que deux Français sur trois ne puissent plus s’offrir la viande, le poisson ou les fruits à cause de l’inflation. Une enquête Ifop pour Darwin Nutrition indique que 64 % ont renoncé à au moins un produit alimentaire ces douze derniers mois.",
+    "rubrique": "prix-pouvoir-achat",
+    "publie_le": "2026-12-16T11:18:38+00:00",
+    "titres_sources": [
+      "Viande, poisson, fruits... ces aliments que 2 Français sur 3 ne peuvent plus s'offrir à cause de l'inflation"
+    ]
+  },
+  {
+    "titre": "Smartphone neuf + forfait sans engagement moins cher sur 2 ans",
+    "texte": "Il se pourrait que l’achat d’un smartphone neuf avec un forfait sans engagement soit moins coûteux sur deux ans qu’une offre subventionnée. La flexibilité et la transparence des prix sont présentées comme les principaux avantages de cette option.",
+    "rubrique": "telecoms",
+    "publie_le": "2026-12-16T11:18:38+00:00",
+    "titres_sources": [
+      "Smartphone neuf + forfait sans engagement : est-ce vraiment plus économique qu’un forfait avec engagement ?"
+    ]
   }
 ]
