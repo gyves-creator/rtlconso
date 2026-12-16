@@ -1,0 +1,32 @@
+{
+  "slug": "taxe-sucre-2027-exemption-emballages-affichant-nutri-score",
+  "titre": "Taxe sucre 2027 : exemption pour les emballages affichant le Nutri‑Score",
+  "chapeau": "La taxe sur les produits sucrés a été maintenue dans le budget de la Sécurité sociale pour 2027, mais sous une forme largement remaniée. Les industriels qui apposent le Nutri‑Score sur leurs emballages, ainsi que les très petites et petites entreprises, seront dispensés de ce prélèvement.",
+  "corps": "## Exemption liée à l’affichage du Nutri‑Score\nLa nouvelle version de la taxe sur les produits sucrés, adoptée pour l’exercice 2027, prévoit une exonération pour les marques qui intègrent le Nutri‑Score sur leurs emballages. Cette mesure vise à encourager la transparence nutritionnelle et à récompenser les entreprises qui facilitent le choix du consommateur grâce à cet indice de qualité. Les produits concernés restent soumis à la taxe tant que le label n’est pas présent.\n\n## Qui bénéficie de l’exonération ?\nOutre les sociétés affichant le Nutri‑Score, la réforme prévoit une dispense pour les très petites entreprises (TPE) et les petites et moyennes entreprises (PME).Cette disposition s’applique à l’ensemble du territoire français et concerne toutes les catégories de produits sucrés visées par la taxe.\n\nPour les acheteurs, la présence du Nutri‑Score sur un produit pourra signifier que le prix ne comprend pas la taxe sur le sucre. Les consommateurs souhaitent parfois vérifier l’étiquette afin de comprendre le prix final. En cas de doute, il est possible de signaler un produit qui ne respecterait pas les nouvelles règles à la Direction générale de la concurrence, de la consommation et de la répression des fraudes (DGCCRF) via le service SignalConso.\n\n## Démarches pratiques\n- Vérifier la présence du logo Nutri‑Score sur l’emballage avant l’achat.\n- En cas d’absence du label sur un produit qui semble exempté, contacter le service client du fabricant ou la DGCCRF.\n- Conserver la notice ou la facture pour toute réclamation éventuelle.\n\nCette exonération, annoncée dans le cadre du budget 2027, constitue la principale évolution de la fiscalité du sucre pour l’année à venir.",
+  "mots_cles": [
+    "taxe sucre",
+    "Nutri-Score",
+    "exonération",
+    "DGCCRF"
+  ],
+  "rubrique": "alimentation",
+  "publie_le": "2026-12-16T06:20:06+00:00",
+  "photo": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9c/Health_Canada_Food_Warning_Labels.jpg/1280px-Health_Canada_Food_Warning_Labels.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "credit": "Gogerr",
+    "licence": "CC BY-SA 4.0",
+    "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Health_Canada_Food_Warning_Labels.jpg",
+    "legende": "Health Canada Food Warning Labels",
+    "source": "Wikimedia Commons",
+    "cle": "commons:File:Health Canada Food Warning Labels.jpg"
+  },
+  "sources": [
+    {
+      "media": "Epoch Times",
+      "titre": "Taxe sur les produits sucrés : le Nutri-Score ouvre la porte à une exonération mais les industriels dénoncent un « chantage »",
+      "url": "https://www.epochtimes.fr/taxe-sur-les-produits-sucres-le-nutri-score-ouvre-la-porte-a-une-exoneration-mais-les-industriels-denoncent-un-chantage-3414073.html"
+    }
+  ],
+  "modele": "groq/openai/gpt-oss-120b"
+}

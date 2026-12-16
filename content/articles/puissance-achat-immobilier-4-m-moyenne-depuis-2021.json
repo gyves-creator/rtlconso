@@ -1,0 +1,33 @@
+{
+  "slug": "puissance-achat-immobilier-4-m-moyenne-depuis-2021",
+  "titre": "Puissance d’achat immobilier : -4 m² en moyenne depuis 2021",
+  "chapeau": "Selon le Conseil supérieur du notariat, les ménages français peuvent désormais acquérir en moyenne 80 m² de logement ancien en 2026, contre 84 m² en 2021. Cette perte de 4 m², soit 2 % en un an, reflète la hausse des taux d’intérêt qui réduit la capacité d’emprunt.",
+  "corps": "## Surface accessible en baisse de 4 m² depuis 2021\nLe Conseil supérieur du notariat (CSN) indique que le pouvoir d’achat immobilier moyen est passé de 84 m² en 2021 à 80 m² en 2026, soit une perte de 4 m². Pour les maisons existantes, la diminution est plus forte, à 8 m² sur la même période. Le CSN calcule ce indicateur en comparant le prix moyen au mètre carré des logements anciens à la capacité d’emprunt des ménages, définie par une mensualité de crédit équivalente à un tiers du revenu.\n\n## Des mensualités qui grimpent depuis 2000\nEn 2026, financer l’achat d’un appartement ancien de 55 m² nécessite une mensualité d’environ 1 190 €, contre un peu plus de 800 € en 2000. Pour une maison de 100 m², la mensualité passe de 1 100 € en 2000 à 1 340 € aujourd’hui. Depuis l’an 2000, les Français ont perdu 10 m² de pouvoir d’achat, avec des creux notables lors de la crise financière de 2008 (58 m²).\n\nLe CSN prévoit pour l’ensemble de l’année 2026 une baisse d’environ 1 % des prix des logements anciens et un volume de transactions estimé à 940 000, en léger repli face à la remontée des taux d’intérêt qui freine les projets d’achat.\n\nLes acquéreurs souhaitant évaluer leur capacité d’emprunt peuvent se rapprocher de leur banque ou d’un courtier en crédit immobilier afin d’ajuster leur projet aux conditions du marché.",
+  "mots_cles": [
+    "pouvoir d’achat immobilier",
+    "surface habitable",
+    "taux d’intérêt",
+    "mensualité crédit",
+    "CSN"
+  ],
+  "rubrique": "prix-pouvoir-achat",
+  "publie_le": "2026-12-16T06:19:07+00:00",
+  "photo": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8b/Price_Building_illuminated_at_night_in_Quebec_City.jpg/1280px-Price_Building_illuminated_at_night_in_Quebec_City.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "credit": "Wilfredo Rodríguez (Wilfredor)",
+    "licence": "CC0",
+    "licence_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "page": "https://commons.wikimedia.org/wiki/File:Price_Building_illuminated_at_night_in_Quebec_City.jpg",
+    "legende": "The Price Building illuminated at night in Quebec City.",
+    "source": "Wikimedia Commons",
+    "cle": "commons:File:Price Building illuminated at night in Quebec City.jpg"
+  },
+  "sources": [
+    {
+      "media": "Midi Libre",
+      "titre": "Immobilier : les Français obligés d’acheter plus petit… Pourquoi vous avez perdu plusieurs m2 de pouvoir d’achat en cinq ans",
+      "url": "https://www.midilibre.fr/2026/12/15/immobilier-les-francais-obliges-dacheter-plus-petit-pourquoi-vous-avez-perdu-plusieurs-m2-de-pouvoir-dachat-en-cinq-ans-13704510.php"
+    }
+  ],
+  "modele": "groq/openai/gpt-oss-120b"
+}
