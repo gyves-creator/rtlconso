@@ -1,0 +1,33 @@
+{
+  "slug": "soldes-hiver-2027-nouvelles-regles-prix-barre-sanctions-renforcees",
+  "titre": "Soldes d’hiver 2027 : nouvelles règles du prix barré et sanctions renforcées",
+  "chapeau": "Les soldes d’hiver 2027 s’ouvriront le 6 janvier et se clôtureront le 2 février en France métropolitaine. Elles sont encadrées par la règle des 30 jours sur le prix de référence et des peines pouvant aller jusqu’à deux ans de prison.",
+  "corps": "Les commerces français devront, du 6 janvier au 2 février 2027, afficher le prix barré le plus bas pratiqué durant les trente jours précédant la promotion, conformément à l’article L112‑1‑1 du code de la consommation. Cette obligation, introduite en 2022, vise à éliminer les faux rabais en garantissant que la réduction affichée repose sur un prix réellement observé.\n\n## 30 jours pour le prix de référence\nPendant la période des soldes, le prix barré ne peut plus être un tarif fictif. Il doit correspondre au prix le plus bas constaté sur les trente jours antérieurs. Ainsi, un article affiché 60 € pendant les soldes ne pourra être présenté comme réduit de 40 % que si son prix de 100 € a effectivement été le plus bas de la période de référence.\n\n## Sanctions et droits maintenus\nEn cas de non‑respect, la loi prévoit jusqu’à deux ans d’emprisonnement et une amende de 300 000 € pour un commerçant en nom propre, ou jusqu’à 1,5 million d’euros pour une société. Parallèlement, les garanties habituelles restent applicables : la garantie légale de conformité de deux ans et le droit de rétractation de quatorze jours pour les achats en ligne, renforcé depuis juin 2026 par l’obligation d’un bouton de retrait visible.\n\n## Calendriers spécifiques dans les territoires d’outre‑mer\nCertaines zones ne suivent pas le calendrier national. En Lorraine (Meurthe‑et‑Moselle, Meuse, Moselle, Vosges), les soldes débutent le 4 janvier. En Guadeloupe, elles ouvrent le 2 janvier. À La Réunion, les soldes d’hiver sont programmés en septembre, en raison de cycles commerciaux locaux différents.\n\nLes consommateurs peuvent vérifier la conformité du prix de référence en comparant les prix affichés avec les factures ou les archives en ligne. En cas de doute, il est possible de signaler le pratique à la DGCCRF via la plateforme SignalConso.",
+  "mots_cles": [
+    "soldes d’hiver",
+    "prix barré",
+    "consommateur",
+    "sanctions",
+    "DGCCRF"
+  ],
+  "rubrique": "droits-consommateurs",
+  "publie_le": "2026-12-16T13:18:41+00:00",
+  "photo": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/28/Homme_statue_-_214.jpg/1280px-Homme_statue_-_214.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "credit": "Another one of my pictures: This photograph was taken by Medium69 (William Crochot) and released under the license state",
+    "licence": "CC BY-SA 4.0",
+    "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Homme_statue_-_214.jpg",
+    "legende": "Living statue in Annecy , France .",
+    "source": "Wikimedia Commons",
+    "cle": "commons:File:Homme statue - 214.jpg"
+  },
+  "sources": [
+    {
+      "media": "Economie Matin",
+      "titre": "Soldes d’hiver 2027 : comment la loi vous protège contre les faux rabais",
+      "url": "https://www.economiematin.fr/soldes-dhiver-2027-protection-consommateur"
+    }
+  ],
+  "modele": "groq/openai/gpt-oss-120b"
+}
