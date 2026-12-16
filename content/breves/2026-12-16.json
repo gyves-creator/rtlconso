@@ -236,5 +236,23 @@
     "titres_sources": [
       "Le gouvernement flamand souhaite protéger les derniers consommateurs de gaz naturel contre la hausse des coûts de raccordement au réseau"
     ]
+  },
+  {
+    "titre": "Rappel de tortillas pour risque de botulisme en France",
+    "texte": "Un rappel massif de deux références de tortillas serait lancé dans toute la France en raison d’un risque de contamination à la bactérie du botulisme. Les produits concernés sont retirés des rayons immédiatement.",
+    "rubrique": "rappels-produits",
+    "publie_le": "2026-12-16T16:08:03+00:00",
+    "titres_sources": [
+      "Risque de contamination au botulisme : un rappel massif de tortillas dans toute la France"
+    ]
+  },
+  {
+    "titre": "Prix du gaz en Europe à leur plus bas, factures 2027 en hausse",
+    "texte": "Les prix de gros du gaz en Europe seraient descendus à leur plus bas niveau depuis trois mois sur le marché de référence néerlandais TTF. Malgré cette baisse, les ménages pourraient recevoir des factures record en 2027.",
+    "rubrique": "prix-pouvoir-achat",
+    "publie_le": "2026-12-16T16:08:03+00:00",
+    "titres_sources": [
+      "Les prix du gaz en Europe tombent à leur plus bas niveau depuis trois mois, mais les ménages risquent de recevoir des factures record en 2027"
+    ]
   }
 ]
