@@ -55,5 +55,44 @@
     "titres_sources": [
       "La hausse de TVA sur la télé payante revient par le 49.3 : 0,91 € de plus pour 10 € d'abonnement"
     ]
+  },
+  {
+    "titre": "TVA sur la télévision payante pourrait augmenter le prix des box internet",
+    "texte": "Le projet de loi de finances 2027 prévoit de modifier la TVA appliquée aux chaînes payantes. Cette évolution pourrait se répercuter sur le tarif des box internet et des offres comme Canal+.",
+    "rubrique": "telecoms",
+    "publie_le": "2026-12-17T10:48:41+00:00",
+    "titres_sources": [
+      "TVA sur la télévision payante : pourquoi le prix des box internet pourrait aussi grimper",
+      "TVA sur la télévision payante : pourquoi le prix des box internet pourrait aussi grimper"
+    ]
+  },
+  {
+    "titre": "300 000 Français pourraient toucher un chèque énergie supplémentaire",
+    "texte": "Le porte-parole du gouvernement indique que, si le projet de budget est adopté vendredi, 300 000 nouveaux ménages recevront le chèque énergie dès le 1er janvier. Cette mesure vise à élargir le dispositif d’aide énergétique.",
+    "rubrique": "energie",
+    "publie_le": "2026-12-17T10:48:41+00:00",
+    "titres_sources": [
+      "«Si le projet de budget est adopté vendredi» : Mathieu Lefèvre promet le chèque énergie à 300 000 Français de plus",
+      "«Si le projet de budget est adopté vendredi» : Mathieu Lefèvre promet le chèque énergie à 300 000 Français de plus"
+    ]
+  },
+  {
+    "titre": "Créateur d’une appli anti‑appels indésirables répond aux questions",
+    "texte": "Le développeur d’une application destinée à bloquer les appels de démarchage a expliqué son fonctionnement lors d’une interview. L’outil identifie les numéros suspects et permet aux utilisateurs de les filtrer automatiquement.",
+    "rubrique": "telecoms",
+    "publie_le": "2026-12-17T10:48:41+00:00",
+    "titres_sources": [
+      "Dénonciation du démarchage téléphonique : le développeur d'une application pour stopper les appels indésirables répond à nos questions",
+      "Démarchage téléphonique : le créateur d’une application anti-appels indésirables répond à nos questions"
+    ]
+  },
+  {
+    "titre": "Escroquerie aux bouteilles de vin à Bayonne touche 1 364 victimes",
+    "texte": "Les autorités ont démantelé un réseau de fraude et de blanchiment lié à la vente de bouteilles de vin à Bayonne. L’affaire aurait concerné 1 364 victimes et un préjudice estimé à 650 000 euros.",
+    "rubrique": "arnaques-litiges",
+    "publie_le": "2026-12-17T10:48:41+00:00",
+    "titres_sources": [
+      "Une énorme escroquerie aux bouteilles de vin mise au jour à Bayonne : les escrocs ont fait 1 364 victimes"
+    ]
   }
 ]
