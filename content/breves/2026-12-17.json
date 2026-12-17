@@ -37,5 +37,23 @@
     "titres_sources": [
       "Le charbon n’a jamais été aussi utilisé dans le monde en 2026, les prix du gaz et la guerre au Moyen-Orient en cause"
     ]
+  },
+  {
+    "titre": "Énergie, carburants, alimentation, transports : dépenses majeures",
+    "texte": "Une infographie indique que les dépenses d’énergie, de carburants, d’alimentation et de transports auraient pesé le plus lourd sur le budget des ménages cette année. L’inflation se situerait à 2,8 % sur les douze derniers mois, les hausses touchant d’abord les produits du quotidien.",
+    "rubrique": "prix-pouvoir-achat",
+    "publie_le": "2026-12-17T09:48:40+00:00",
+    "titres_sources": [
+      "Énergie, carburants, alimentation, transports… Quelles dépenses ont le plus pesé sur le budget des ménages cette année ?"
+    ]
+  },
+  {
+    "titre": "TVA à 20 % ferait grimper l’abonnement Canal+ sur Free",
+    "texte": "Le texte 49.3 envisage une TVA à 20 % sur la télé payante, ce qui ferait monter l’abonnement Canal+ La Chaîne de 15,99 € à 17,44 € chez Free, soit une hausse de 9,09 %. Cela correspondrait à 0,91 € supplémentaires pour chaque tranche de 10 € d’abonnement.",
+    "rubrique": "telecoms",
+    "publie_le": "2026-12-17T09:48:40+00:00",
+    "titres_sources": [
+      "La hausse de TVA sur la télé payante revient par le 49.3 : 0,91 € de plus pour 10 € d'abonnement"
+    ]
   }
 ]
