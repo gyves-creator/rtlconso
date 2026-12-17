@@ -267,5 +267,23 @@
     "titres_sources": [
       "BCE : le taux de dépôt grimpe à 2,75 %, ce qui change pour votre crédit et le Livret A"
     ]
+  },
+  {
+    "titre": "Appels vers Allemagne, Pologne, Portugal : 0,228 € la minute forfait",
+    "texte": "Depuis la France, les appels vers l’Allemagne, la Pologne et le Portugal sont facturés 0,228 € TTC la minute hors forfait jusqu’au 30 juin 2032. En dehors du forfait, le tarif reste inférieur à 23 centimes la minute pour les autres destinations européennes.",
+    "rubrique": "telecoms",
+    "publie_le": "2026-12-17T19:18:46+00:00",
+    "titres_sources": [
+      "Appeler un proche en Europe à Noël : moins de 23 centimes la minute hors forfait, voici les exceptions"
+    ]
+  },
+  {
+    "titre": "Ménages ruraux consacrent 4,33 % de leurs revenus au carburant, contre 2,13 % en ville",
+    "texte": "Selon l’Insee, les ménages ruraux consacrent 4,33 % de leurs revenus au carburant, soit le double de la part des citadins. En ville, la part du budget allouée au carburant s’élève à 2,13 %.",
+    "rubrique": "prix-pouvoir-achat",
+    "publie_le": "2026-12-17T19:18:46+00:00",
+    "titres_sources": [
+      "Inflation : les ménages ruraux consacrent deux fois plus de leur revenu au carburant que les citadins"
+    ]
   }
 ]
