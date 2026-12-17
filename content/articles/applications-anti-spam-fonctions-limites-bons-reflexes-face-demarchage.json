@@ -1,0 +1,33 @@
+{
+  "slug": "applications-anti-spam-fonctions-limites-bons-reflexes-face-demarchage",
+  "titre": "Applications anti‑spam : fonctions, limites et bons réflexes face au démarchage téléphonique",
+  "chapeau": "Le démarchage téléphonique mêle prospection légitime, appels indésirables et tentatives frauduleuses. Les applications anti‑spam promettent de filtrer ces appels, mais leur efficacité dépend de plusieurs facteurs.",
+  "corps": "## Fonctions et limites des applications anti‑spam\nLes outils anti‑spam peuvent signaler un numéro, filtrer automatiquement les appels ou offrir la possibilité de bloquer un numéro. Leur performance repose sur la qualité des bases de données utilisées et sur la fréquence de leur mise à jour. Un numéro affiché n’est pas une preuve infaillible de l’identité de l’appelant : les fraudeurs peuvent usurper un numéro et un appel commercial habituel peut être classé à tort comme indésirable. Ainsi, le filtre aide l’usager à décider, mais ne prend pas la décision finale.\n\n## Bonnes pratiques pour les usagers\nAvant d’installer une application, il faut vérifier les autorisations demandées (accès aux contacts, historique d’appels) et lire la politique de confidentialité. Les smartphones intègrent déjà des options de blocage ; il convient de les explorer avant de recourir à un tiers. En cas d’appel demandant des coordonnées bancaires, un code reçu par SMS ou une décision urgente, la recommandation est de raccrocher, puis de rappeler l’organisme à l’aide d’un numéro trouvé sur un document officiel ou son site habituel. Un exemple local en Maine‑et‑Loire a rappelé l’importance de couper rapidement les appels frauduleux plutôt que de prolonger l’échange. Ajuster le niveau de filtrage permet d’éviter que des appels attendus, comme celui d’un médecin, ne soient dirigés vers les indésirables, comme le montre le cas fictif d’une utilisatrice qui a limité le filtre aux numéros déjà signalés.\n\n## Ce que le consommateur peut faire\n* Contrôler les autorisations de l’application avant l’installation.\n* Utiliser les fonctions natives de blocage du téléphone.\n* En cas de doute, raccrocher et rappeler via un numéro officiel.\n* Se tenir informé des alertes locales, comme celle diffusée en Maine‑et‑Loire, pour réagir rapidement aux appels frauduleux.",
+  "mots_cles": [
+    "démarchage téléphonique",
+    "application anti‑spam",
+    "appels indésirables",
+    "fraude téléphonique",
+    "protection consommateur"
+  ],
+  "rubrique": "telecoms",
+  "publie_le": "2026-12-17T13:18:52+00:00",
+  "photo": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/89/Smartphone_display_screen.jpg/1280px-Smartphone_display_screen.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "credit": "Skitterphoto",
+    "licence": "CC0",
+    "licence_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "page": "https://commons.wikimedia.org/wiki/File:Smartphone_display_screen.jpg",
+    "legende": "Smartphone display screen with time and icons",
+    "source": "Wikimedia Commons",
+    "cle": "commons:File:Smartphone display screen.jpg"
+  },
+  "sources": [
+    {
+      "media": "Sixactualités",
+      "titre": "Démarchage téléphonique : le créateur d’une application anti-appels indésirables répond à nos questions",
+      "url": "https://sixactualites.fr/interviews/demarchage-telephonique-le-createur-dune-application-anti-appels-indesirables-repond-a-nos-questions/134906/"
+    }
+  ],
+  "modele": "groq/openai/gpt-oss-120b"
+}
