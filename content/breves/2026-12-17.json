@@ -28,5 +28,14 @@
     "titres_sources": [
       "Elle souhaite investir ses indemnités de licenciement dans l'immobilier, un faux conseiller bancaire lui dérobe plus de 120.000 €"
     ]
+  },
+  {
+    "titre": "Record mondial de consommation de charbon en 2026",
+    "texte": "La consommation mondiale de charbon a atteint un niveau record en 2026, le plus élevé jamais enregistré. Cette hausse s’explique par la hausse des prix du gaz et le conflit au Moyen-Orient, selon l’Agence internationale de l’énergie.",
+    "rubrique": "energie",
+    "publie_le": "2026-12-17T07:48:41+00:00",
+    "titres_sources": [
+      "Le charbon n’a jamais été aussi utilisé dans le monde en 2026, les prix du gaz et la guerre au Moyen-Orient en cause"
+    ]
   }
 ]
