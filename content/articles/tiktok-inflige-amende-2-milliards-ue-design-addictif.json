@@ -1,0 +1,32 @@
+{
+  "slug": "tiktok-inflige-amende-2-milliards-ue-design-addictif",
+  "titre": "TikTok infligé d'amende de 2 milliards $ en UE pour design addictif",
+  "chapeau": "L'Union européenne a infligé à TikTok une sanction de 2 milliards de dollars pour des fonctions jugées addictives. La décision cible l'autoplay et le défilement infini, notamment lorsqu'ils sont proposés par défaut aux mineurs.",
+  "corps": "## 2 milliards de dollars d'amende pour TikTok\nL'Autorité de la Commission européenne a prononcé une amende de 2 milliards de dollars contre TikTok, filiale du groupe chinois ByteDance. Cette sanction intervient alors que la société négocie déjà sa conformité au Digital Services Act et fait face à une législation américaine visant la cession ou l'interdiction de ses activités.\n\n## Autoplay et défilement infini visés comme pratiques addictives\nL'enquête européenne s'est concentrée sur les paramètres par défaut qui accueillent chaque nouvel utilisateur. Les régulateurs ont estimé que l'autoplay – lancement automatique de la vidéo suivante – et le défilement infini – suppression de tout point d'arrêt naturel – créent un « boucle d'usage compulsif ». Selon la Commission, associer ces fonctions à des recommandations personnalisées et les proposer par défaut aux mineurs contrevient aux règles de protection des consommateurs, qui exigent que les produits tiennent compte des attentes raisonnables et des vulnérabilités des usagers.\n\n## Réaction de TikTok et perspectives d'appel\nTikTok a annoncé son intention de faire appel, arguant que ses outils existants, tels que les limites de temps d'écran et les fonctions de jumelage familial, dépassent déjà les exigences de la législation européenne. La société estime également que l'interprétation des règles de protection des consommateurs par la Commission serait excessivement large et que la pénalité est disproportionnée. Les analystes juridiques prévoient que l'appel portera sur la définition même du préjudice « compulsif » et sur la légitimité d'imposer des paramètres d'interface spécifiques.\n\n## Que peuvent faire les utilisateurs ?\nLes usagers de TikTok peuvent activer les fonctions de contrôle parental déjà proposées, notamment les limites de temps d'écran et le jumelage familial, afin de réduire le risque d'usage excessif. En cas de doute sur le respect des obligations de l'application, ils peuvent signaler leurs préoccupations à l'autorité de protection des consommateurs de leur pays ou saisir le médiateur numérique compétent.",
+  "mots_cles": [
+    "TikTok",
+    "amende",
+    "Union européenne",
+    "design addictif",
+    "autoplay"
+  ],
+  "rubrique": "international",
+  "publie_le": "2026-12-17T18:48:36+00:00",
+  "photo": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/20/TikTok_app.jpg/1280px-TikTok_app.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "credit": "Solen Feyissa",
+    "licence": "CC BY-SA 2.0",
+    "licence_url": "https://creativecommons.org/licenses/by-sa/2.0",
+    "page": "https://commons.wikimedia.org/wiki/File:TikTok_app.jpg",
+    "legende": "TikTok app icon on a mobile phone",
+    "source": "Wikimedia Commons"
+  },
+  "sources": [
+    {
+      "media": "AndroGuider",
+      "titre": "TikTok Hit With $2B EU Fine Over Addictive Design: What the Landmark Ruling Means for Infinite Scroll and Autoplay",
+      "url": "https://www.androguider.com/2026/12/tiktok-hit-with-2b-eu-fine-over.html"
+    }
+  ],
+  "modele": "groq/openai/gpt-oss-120b"
+}
