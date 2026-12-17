@@ -7,5 +7,26 @@
     "titres_sources": [
       "Google demande à la Régie de rejeter la hausse des tarifs pour les centres de données"
     ]
+  },
+  {
+    "titre": "Prix des carburants affichés dans plusieurs départements le 17 déc. 2026",
+    "texte": "Des sites de Roole Média et Le Parisien ont publié les tarifs des carburants en France. Ils listent les stations les moins chères du Val‑d’Oise, de la Seine‑Saint‑Denis, de l’Essonne et des Hauts‑de‑Seine le jeudi 17 décembre 2026.",
+    "rubrique": "prix-pouvoir-achat",
+    "publie_le": "2026-12-17T06:48:38+00:00",
+    "titres_sources": [
+      "Prix des carburants : voici les tarifs en France ce jeudi 17 décembre 2026",
+      "Prix des carburants dans le Val-d'Oise : voici les stations les moins chères ce jeudi 17 décembre",
+      "Prix des carburants en Seine-Saint-Denis : voici les stations les moins chères ce jeudi 17 décembre",
+      "Prix des carburants en Essonne : voici les stations les moins chères ce jeudi 17 décembre"
+    ]
+  },
+  {
+    "titre": "Faux conseiller bancaire escroque plus de 120 000 € à une investisseuse",
+    "texte": "Après un licenciement, Chantal a confié ses indemnités à un faux conseiller bancaire qui a détourné plus de 120 000 € destinés à un investissement immobilier. Elle raconte les faits.",
+    "rubrique": "arnaques-litiges",
+    "publie_le": "2026-12-17T06:48:38+00:00",
+    "titres_sources": [
+      "Elle souhaite investir ses indemnités de licenciement dans l'immobilier, un faux conseiller bancaire lui dérobe plus de 120.000 €"
+    ]
   }
 ]
