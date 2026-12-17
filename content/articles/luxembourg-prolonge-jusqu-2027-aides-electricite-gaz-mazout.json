@@ -1,0 +1,38 @@
+{
+  "slug": "luxembourg-prolonge-jusqu-2027-aides-electricite-gaz-mazout",
+  "titre": "Luxembourg prolonge jusqu’en 2027 les aides à l’électricité, au gaz et au mazout",
+  "chapeau": "La Chambre des députés a voté le 16 décembre les projets de loi n°8867 et n°8868 qui maintiennent les subventions énergétiques jusqu’au 31 décembre 2027. Les mesures concernent l’électricité, le gaz, le gasoil de chauffage et le gaz de pétrole liquéfié.",
+  "corps": "## Subvention électrique à 4 centimes €/kWh\nDu 1 janvier au 31 décembre 2027, les foyers résidenciels dont la consommation annuelle d’électricité reste inférieure à 25 000 kWh continueront de bénéficier d’une aide de quatre centimes d’euro toutes taxes comprises (TTC) par kilowatt‑heure. Cette aide a été validée par la Chambre des députés le 16 décembre.\n\n## Compensations gaz, mazout et GPL maintenues\nLe même texte prévoit une compensation de 15 centimes d’euro TTC par mètre cube pour le gaz naturel. Le gasoil de chauffage, ainsi que le gasoil utilisé à des fins agricoles, viticoles, horticoles, piscicoles ou sylvicoles, bénéficie également d’une indemnité de 15 centimes d’euro par litre. Une nouvelle mesure introduite pour 2027 prévoit une compensation de 15 centimes d’euro par kilogramme de gaz de pétrole liquéfié (GPL) utilisé comme combustible.\n\n## Fin de l’aide à la pompe en février 2027\nContrairement aux aides précédentes, la réduction de cinq centimes d’euro TTC par litre d’essence et de diesel prendra fin le 28 février 2027. Le gouvernement doit encore publier le règlement grand‑ducal qui officialise cette échéance.\n\nLes deux projets de loi, issus du « Resilienzpak 2026 », découlent de l’avenant à l’accord tripartite du 29 octobre. Le ministre des Finances, Gilles Roth, a déclaré : \"En prolongeant ces mesures, nous protégeons le pouvoir d'achat des citoyens\". Le Parlement a adopté les textes à l’unanimité, soulignant leur rôle dans la maîtrise de l’inflation et le soutien aux ménages et aux secteurs économiques.\n\n**À faire** : les bénéficiaires doivent vérifier auprès de leur fournisseur que les seuils de consommation sont respectés et que les compensations sont bien appliquées sur leurs factures. En cas de doute, ils peuvent contacter le service client du fournisseur ou le médiateur de l’énergie.",
+  "mots_cles": [
+    "Luxembourg",
+    "aides énergie",
+    "électricité",
+    "gaz",
+    "mazout"
+  ],
+  "rubrique": "energie",
+  "publie_le": "2026-12-17T06:19:03+00:00",
+  "photo": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/20/Kos-Kos_city-Electricity_meter-02ASD.jpg/1280px-Kos-Kos_city-Electricity_meter-02ASD.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "credit": "Asurnipal",
+    "licence": "CC BY-SA 4.0",
+    "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Kos-Kos_city-Electricity_meter-02ASD.jpg",
+    "legende": "December 2019 in the city of Kos on the Greek island of Kos. Electrical energy meters on an electricity pylon.",
+    "source": "Wikimedia Commons",
+    "cle": "commons:File:Kos-Kos city-Electricity meter-02ASD.jpg"
+  },
+  "sources": [
+    {
+      "media": "Paperjam",
+      "titre": "Électricité, gaz et mazout: les aides prolongées jusqu’à fin 2027",
+      "url": "https://paperjam.lu/article/electricite-gaz-et-mazout-les-aides-prolongees-jusqua-fin-2027"
+    },
+    {
+      "media": "L'essentiel",
+      "titre": "Luxembourg: les aides sur l'électricité, le gaz et le gasoil prolongées jusqu'en 2027",
+      "url": "https://www.lessentiel.lu/fr/story/au-luxembourg-des-aides-prolongees-pour-attenuer-les-prix-de-l-energie-103686764"
+    }
+  ],
+  "modele": "groq/openai/gpt-oss-120b"
+}

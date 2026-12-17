@@ -1,0 +1,33 @@
+{
+  "slug": "inflation-2026-energie-produits-frais-affichent-fortes-hausses",
+  "titre": "Inflation 2026 : énergie et produits frais affichent les plus fortes hausses",
+  "chapeau": "L’inflation globale a ralenti à 2,8 % en novembre 2026, mais les prix de l’énergie et de certains produits frais ont bondi. Selon l’Insee, ces hausses pèsent lourdement sur le budget des ménages.",
+  "corps": "## Prix de l’énergie en hausse de plus de 30 %\nEn novembre 2026, les prix de l’énergie ont progressé de 18,6 % sur un an, toujours d’après l’Insee. Le fioul domestique a connu la hausse la plus spectaculaire, avec +52,6 % sur la même période. Le gaz a augmenté de 31,4 %, le gazole de 28,3 % et l’essence de 17,5 %. L’électricité a suivi une évolution plus modérée, +4,2 % sur un an. Ces augmentations affectent directement les dépenses liées au chauffage et aux déplacements.\n\n## Fruits et légumes frais : des hausses à deux chiffres\nDans le secteur alimentaire, les produits frais ont enregistré des hausses nettement supérieures à la moyenne de 1,3 % pour l’ensemble des denrées. Les légumes à fruits, comme les tomates et les courgettes, ont vu leurs prix grimper de 23,9 % sur un an. Les légumes à feuilles ou à tiges, dont les salades et les endives, ont progressé de 14,4 %. Les melons et les pastèques ont augmenté de 15,5 %, tandis que les fruits à noyau et à pépins ont progressé de 8,9 %. En comparaison, la viande n’a gagné que 1,5 % et les produits laitiers, dont le lait et les œufs, seulement 0,1 %.\n\n## Autres biens de consommation\nLes communications ont connu une hausse de 7,1 % en novembre 2026, les transports de 4 % et le tabac de 3,2 %, toujours selon l’Insee. Les articles de bijouterie et les montres ont enregistré une augmentation de 10,9 %. À l’inverse, les produits manufacturés (habillement, chaussures, équipements ménagers) ont affiché une légère baisse de 0,2 % sur un an.\n\n## Que faire face à ces augmentations ?\nLes ménages peuvent surveiller leurs factures d’énergie et comparer les offres des fournisseurs pour identifier d’éventuelles économies. En matière d’alimentation, privilégier les produits de saison et les circuits courts peut aider à limiter l’impact des hausses de prix. Pour les dépenses de communication, vérifier les forfaits et les options inutilisées permet souvent de réduire le coût mensuel.",
+  "mots_cles": [
+    "inflation",
+    "énergie",
+    "alimentation",
+    "pouvoir d'achat",
+    "Insee"
+  ],
+  "rubrique": "prix-pouvoir-achat",
+  "publie_le": "2026-12-17T06:18:59+00:00",
+  "photo": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c5/Inventaire_communal_1988._55%2C_Meuse_-_Institut_national_de_la_statistique_et_des_%C3%A9tudes_%C3%A9conomiques_%3B_Service_central_des_enqu%C3%AAtes_et_%C3%A9tudes_statistiques_-_bpt6k91177799_%2824_of_62%29.jpg/1280px-thumbnail.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "credit": "Institut national de la statistique et des études économiques (France). Fonction indéterminée France. Ministère de l'agr",
+    "licence": "Public domain",
+    "licence_url": "",
+    "page": "https://commons.wikimedia.org/wiki/File:Inventaire_communal_1988._55,_Meuse_-_Institut_national_de_la_statistique_et_des_%C3%A9tudes_%C3%A9conomiques_;_Service_central_des_enqu%C3%AAtes_et_%C3%A9tudes_statistiques_-_bpt6k91177799_(24_of_62).jpg",
+    "legende": "Sujet : Équipements communaux Meuse, Département de la -- Communes -- Statistiques Meuse, Département de la Communes -- Statistiques Échelle(s) : 1:525 000 Numérisé par le partenaire Appartient à l’en",
+    "source": "Wikimedia Commons",
+    "cle": "commons:File:Inventaire communal 1988. 55, Meuse - Institut national de la statistique et des études économiques ; Service central des enquêtes et études statistiques - bpt6k91177799 (24 of 62).jpg"
+  },
+  "sources": [
+    {
+      "media": "CNEWS",
+      "titre": "Inflation : énergie, alimentation, dépenses du quotidien… Quels produits ont le plus augmenté en 2026 ?",
+      "url": "https://www.cnews.fr/france/2026-12-16/inflation-energie-alimentation-depenses-du-quotidien-quels-produits-ont-le-plus"
+    }
+  ],
+  "modele": "groq/openai/gpt-oss-120b"
+}
