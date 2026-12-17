@@ -1,0 +1,33 @@
+{
+  "slug": "bce-releve-taux-0-25-point-quelles-consequences-credits-immobiliers",
+  "titre": "BCE relève ses taux de 0,25 point : quelles conséquences pour les crédits immobiliers en 2027",
+  "chapeau": "Le 17 décembre, la Banque centrale européenne a augmenté de 0,25 point ses trois taux directeurs, le taux de dépôt passant à 2,75 %. Cette décision alimente les prévisions d’une nouvelle hausse des taux de crédit immobilier au premier trimestre 2027.",
+  "corps": "## Nouveaux taux directeurs de la BCE\nLe jeudi 17 décembre, la Banque centrale européenne (BCE) a relevé de 0,25 point l’ensemble de ses taux directeurs, marquant la troisième hausse de l’année après les ajustements de juin et septembre. À compter du 23 décembre, le taux de dépôt passe de 2,50 % à 2,75 %, le taux de refinancement monte à 2,90 % et la facilité de prêt marginal s’établit à 3,15 %. La hausse s’explique par une persistance de la hausse des prix de l’énergie, jugée plus durable que prévu.\n\n## Réaction des banques françaises\nEn France, les établissements de crédit calibrent leurs barèmes en fonction du coût de financement, des taux obligataires à long terme, de la concurrence et du profil des emprunteurs. Selon le courtier Vousfinancer, la plupart des banques ont déjà intégré la hausse de la BCE dans leurs offres de décembre, avec des taux moyens de 4,10 % sur 25 ans. Les taux moyens affichés pour d’autres durées sont de 3,70 % sur 15 ans et 3,90 % sur 20 ans. Les dossiers les plus solides peuvent encore obtenir 3,50 %, 3,60 % et 3,70 % respectivement.\n\nVousfinancer anticipe de nouvelles augmentations au premier trimestre 2027, « il faut s’attendre à de nouvelles hausses de taux de crédit au 1er trimestre 2027 », prévient Sandrine Allonier, porte‑parole du courtier. L’Observatoire Crédit Logement/CSA indique que le taux moyen des prêts immobiliers était de 3,66 % en novembre, contre 3,48 % en octobre. De son côté, le site SeLoger envisage des taux de 4,25 % début 2027, voire 4,5 % au printemps. Une simulation montre que, pour un emprunteur remboursant 1 000 € par mois sur vingt ans, le passage de 4 % à 4,5 % réduirait la capacité d’emprunt d’environ 6 800 €.\n\n## Signaux d’alerte pour les emprunteurs\nDepuis la rentrée, Vousfinancer remarque une exigence accrue des banques concernant l’apport personnel et une marge de négociation plus restreinte pour les dossiers jugés risqués. Le nombre de refus liés au taux d’usure a augmenté, notamment chez les emprunteurs de plus de 45‑50 ans, lorsque le coût de l’assurance fait dépasser le plafond autorisé du taux annuel effectif global (TAEG). Les personnes concernées peuvent vérifier le taux d’usure applicable sur le site de la Banque de France et, le cas échéant, solliciter un réexamen de leur dossier auprès de leur établissement ou du médiateur bancaire.",
+  "mots_cles": [
+    "BCE",
+    "taux immobilier",
+    "crédit immobilier",
+    "hausse 2027",
+    "Vousfinancer"
+  ],
+  "rubrique": "banque-assurance",
+  "publie_le": "2026-12-17T13:48:40+00:00",
+  "photo": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4f/Credit-cards.jpg/1280px-Credit-cards.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "credit": "Lotus Head from Johannesburg, Gauteng, South Africa",
+    "licence": "CC BY-SA 2.5",
+    "licence_url": "https://creativecommons.org/licenses/by-sa/2.5",
+    "page": "https://commons.wikimedia.org/wiki/File:Credit-cards.jpg",
+    "legende": "Credit cards",
+    "source": "Wikimedia Commons",
+    "cle": "commons:File:Credit-cards.jpg"
+  },
+  "sources": [
+    {
+      "media": "MySweetImmo",
+      "titre": "Crédit immobilier : La BCE relève encore ses taux, à quoi faut-il s’attendre en 2027 ?",
+      "url": "https://www.mysweetimmo.com/2026/12/17/credit-immobilier-hausse-taux-bce-decembre-2026/"
+    }
+  ],
+  "modele": "groq/openai/gpt-oss-120b"
+}
