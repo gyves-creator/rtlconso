@@ -135,5 +135,44 @@
     "titres_sources": [
       "Rénovation énergétique : des centaines d'entreprises sanctionnées par la DGCCRF en 2025"
     ]
+  },
+  {
+    "titre": "JouéClub alerte sur pubs IA de jouets avant Noël",
+    "texte": "JouéClub signale la diffusion de vidéos publicitaires IA présentant des jouets inexistants sur TikTok et Instagram, à une semaine de Noël. Selectra indique que 60 % des consommateurs ont subi une tentative d’arnaque en deux ans.",
+    "rubrique": "arnaques-litiges",
+    "publie_le": "2026-12-17T14:48:43+00:00",
+    "titres_sources": [
+      "Arnaque de Noël : JouéClub dénonce des jouets inventés par IA sur TikTok et Instagram",
+      "Arnaques de Noël : gare aux fausses pubs de jouets générées par IA à une semaine de Noël"
+    ]
+  },
+  {
+    "titre": "Loblaw publie le rapport d’inflation alimentaire de décembre",
+    "texte": "Loblaw a diffusé son rapport mensuel sur l’inflation des prix des aliments pour décembre, après la publication des données par Statistique Canada. Le document analyse les variations de prix observées au cours du mois.",
+    "rubrique": "prix-pouvoir-achat",
+    "publie_le": "2026-12-17T14:48:43+00:00",
+    "titres_sources": [
+      "Rapport sur l’inflation des prix des aliments du mois de décembre de Loblaw",
+      "Rapport sur l’inflation des prix des aliments du mois de décembre de Loblaw"
+    ]
+  },
+  {
+    "titre": "BCE indique des risques d’inflation plus équilibrés",
+    "texte": "La Banque centrale européenne a déclaré que les risques pesant sur les perspectives d’inflation sont désormais plus équilibrés. Christine Lagarde a commenté cette évolution lors d’une conférence de presse suivant la dernière décision de politique monétaire.",
+    "rubrique": "prix-pouvoir-achat",
+    "publie_le": "2026-12-17T14:48:43+00:00",
+    "titres_sources": [
+      "BCE : des risques \"plus équilibrés\" sur les perspectives d'inflation",
+      "BCE : des risques \"plus équilibrés\" sur les perspectives d'inflation"
+    ]
+  },
+  {
+    "titre": "La carte cadeau devient un complément de budget pour les Français",
+    "texte": "Les cartes cadeaux dépassent le simple cadeau plaisir pour constituer un complément de budget. Elles aident les Français à arbitrer leurs dépenses tout en conservant liberté de choix et envies.",
+    "rubrique": "prix-pouvoir-achat",
+    "publie_le": "2026-12-17T14:48:43+00:00",
+    "titres_sources": [
+      "Pouvoir d'achat : la carte cadeau, un complément de budget qui change les habitudes de consommation"
+    ]
   }
 ]
