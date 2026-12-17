@@ -1,0 +1,33 @@
+{
+  "slug": "vente-ligne-truquee-faux-trustpilot-images-ia-60-perdus",
+  "titre": "Vente en ligne truquée : faux Trustpilot et images IA, 60 € perdus",
+  "chapeau": "Une promotion apparente sur un site de vente en ligne a coûté 60 € à un consommateur qui n’a jamais reçu son article. Testachats décrit le mode opératoire – logo Trustpilot factice, images générées par IA et fausses évaluations – et alerte sur la fréquence de ce type d’escroquerie à l’approche de Noël.",
+  "corps": "## Une commande de 60 € restée sans colis\nVincent, pseudonyme d’un internaute, a repéré une offre alléchante pendant le Black Friday pour une veste d’hiver. Après avoir cliqué sur le lien, il a réglé 60 € et a reçu, quelques jours plus tard, un message indiquant un « incident » sur la ligne d’export. Aucun colis n’est arrivé et le site est resté muet malgré une plainte par mail.\n\n## Testachats alerte sur les techniques utilisées\nL’enquête de Testachats, association de défense des consommateurs, montre que ce type de fraude représente 19 % des cas recensés. Les sites incriminés affichent souvent un logo Trustpilot factice avec une note de 4,5 /5 et utilisent des images créées par intelligence artificielle pour donner l’impression d’un catalogue authentique. Le porte‑parole Julie Frère recommande de ne pas cliquer systématiquement sur les liens publicitaires des réseaux sociaux, de vérifier que l’URL du site paraît officielle, de rechercher les coordonnées de contact et de s’assurer que l’entreprise possède un numéro de TVA valide.\n\n## Qui est le plus touché ?\nSelon Euroconsumers, 60 % des 10 000 consommateurs interrogés dans dix pays ont fait l’objet d’au moins une tentative d’escroquerie au cours des deux dernières années. Parmi eux, 48 % ont effectivement été victimes. Les jeunes actifs de moins de 30 ans sont les plus exposés, avec 62 % déclarant avoir été escroqués, contre 34 % des plus de 60 ans à faible ou moyen niveau d’instruction. Les tentatives de phishing, en revanche, ne représentent que 6 % des fraudes avérées.\n\n## Vérifier avant d’acheter\nPour éviter d’être piégé, il convient de comparer l’adresse du site avec celle affichée dans le navigateur, de rechercher les mentions légales et le numéro de TVA, et de consulter le vrai site de Trustpilot afin de confirmer l’existence de l’évaluation affichée. En cas de doute, il est conseillé de ne pas finaliser la transaction.",
+  "mots_cles": [
+    "arnaque",
+    "e‑commerce",
+    "Trustpilot",
+    "images IA",
+    "Testachats"
+  ],
+  "rubrique": "arnaques-litiges",
+  "publie_le": "2026-12-17T10:18:46+00:00",
+  "photo": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d4/CGI_Anti_Skimming_Cardholder%2C_Oude_Pekela_%282020%29_01.jpg/1280px-CGI_Anti_Skimming_Cardholder%2C_Oude_Pekela_%282020%29_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "credit": "Donald Trung Quoc Don (Chữ Hán: 徵國單) - Wikimedia Commons - © CC BY-SA 4.0 International . ( Want to use this image? ) Or",
+    "licence": "CC BY-SA 4.0",
+    "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:CGI_Anti_Skimming_Cardholder,_Oude_Pekela_(2020)_01.jpg",
+    "legende": "An anti-skimming card holder issued by the CGI employment company, in the Groninger village of Oude Pekela, Veenkoloniën.",
+    "source": "Wikimedia Commons",
+    "cle": "commons:File:CGI Anti Skimming Cardholder, Oude Pekela (2020) 01.jpg"
+  },
+  "sources": [
+    {
+      "media": "DH Les Sports+",
+      "titre": "Faux logo Trustpilot, images IA et promotions: attention à cette arnaque répandue sur Internet à l'approche de Noël",
+      "url": "https://www.dhnet.be/conso/argent/2026/12/17/faux-logo-trustpilot-images-ia-et-promotions-attention-a-cette-arnaque-repandue-sur-internet-a-lapproche-de-noel-PZSCGBHVEVGRVOTY6F4VGU6IYM/"
+    }
+  ],
+  "modele": "groq/openai/gpt-oss-120b"
+}
