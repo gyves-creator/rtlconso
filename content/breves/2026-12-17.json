@@ -210,5 +210,43 @@
     "titres_sources": [
       "Livret A : qui va recevoir 367,20 euros versés le 31 décembre 2026 sur son épargne ?"
     ]
+  },
+  {
+    "titre": "Colis jamais livrés, l'arnaque la plus fréquente des achats de Noël",
+    "texte": "Des consommateurs signalent que la fraude la plus courante lors des achats de Noël provient de boutiques en ligne factices dont les colis ne sont jamais livrés. Les produits proposés sont souvent contrefaits ou inexistants.",
+    "rubrique": "arnaques-litiges",
+    "publie_le": "2026-12-17T17:49:02+00:00",
+    "titres_sources": [
+      "Achats de Noël : \"L’arnaque la plus fréquente, c’est le colis qui n’arrive jamais\"",
+      "Achats de Noël : “L’arnaque la plus fréquente, c’est le colis qui n’arrive jamais”"
+    ]
+  },
+  {
+    "titre": "Pouvoir d'achat français en hausse prévue pour 2027",
+    "texte": "L'Insee prévoit que le pouvoir d'achat des Français pourrait repartir à la hausse en 2027, porté surtout par les intérêts générés par l'épargne. Cette amélioration suivrait la baisse observée en 2026.",
+    "rubrique": "prix-pouvoir-achat",
+    "publie_le": "2026-12-17T17:49:02+00:00",
+    "titres_sources": [
+      "En 2027, le pouvoir d'achat devrait rebondir... principalement grâce aux intérêts d'épargne",
+      "En 2027, le pouvoir d'achat devrait rebondir... principalement grâce aux intérêts d'épargne"
+    ]
+  },
+  {
+    "titre": "TVA sur la télévision payante passe de 10% à 20% en 2027",
+    "texte": "Le budget 2027 prévoit que la TVA appliquée aux abonnements de télévision payante doublera, passant de 10 à 20 %. Cette hausse pourrait se refléter sur les factures des abonnés de services tels que Canal+, Free ou Orange.",
+    "rubrique": "telecoms",
+    "publie_le": "2026-12-17T17:49:02+00:00",
+    "titres_sources": [
+      "La TVA sur la télévision payante va doubler : Canal+ et les abonnements box pourraient coûter plus cher"
+    ]
+  },
+  {
+    "titre": "Arnaque à la virgule : surfacturation à la fin des courses de taxi",
+    "texte": "Des chauffeurs de taxi saisissent un montant supérieur au tarif affiché sur le terminal de paiement à la fin de la course, technique appelée « arnaque à la virgule ». Les victimes voient ainsi leur facture gonflée de quelques euros.",
+    "rubrique": "arnaques-litiges",
+    "publie_le": "2026-12-17T17:49:02+00:00",
+    "titres_sources": [
+      "Arnaque à la virgule : comment ne pas tomber dans le piège lors d’une course en taxi ?"
+    ]
   }
 ]
