@@ -94,5 +94,43 @@
     "titres_sources": [
       "Télécoms : revenus en baisse de 1,6 % en 2025, investissements en recul de 15 %"
     ]
+  },
+  {
+    "titre": "Inflation 2027 : la Banque de France prévoit 2,9 % et hausse des dépenses",
+    "texte": "La Banque de France prévoit une inflation de 2,9 % en 2027, ce qui ferait grimper les dépenses liées aux courses, aux assurances et aux services. Ces postes de dépense devraient ainsi augmenter davantage.",
+    "rubrique": "prix-pouvoir-achat",
+    "publie_le": "2026-12-18T11:28:14+00:00",
+    "titres_sources": [
+      "Inflation en 2027 : après les carburants, quelles dépenses devraient vous coûter plus cher ?",
+      "Inflation en 2027 : après les carburants, quelles dépenses devraient vous coûter plus cher ?"
+    ]
+  },
+  {
+    "titre": "Prix de gros du gaz en Europe : chute de 20 % en décembre",
+    "texte": "Les prix de gros du gaz devraient avoir chuté de 20 % depuis le début du mois de décembre en Europe, sous l’effet de l’afflux de GNL américain et de prévisions météorologiques favorables. Cette baisse pourrait rapidement se répercuter sur les factures des ménages français.",
+    "rubrique": "energie",
+    "publie_le": "2026-12-18T11:28:14+00:00",
+    "titres_sources": [
+      "Enfin une bonne nouvelle sur le gaz : malgré des stocks très bas, les prix plongent de 20 % en décembre et les Français pourraient bientôt en profiter",
+      "Enfin une bonne nouvelle sur le gaz: malgré des stocks très bas, les prix plongent de 20% en décembre et les Français pourraient bientôt en profiter"
+    ]
+  },
+  {
+    "titre": "Foies gras : trois produits contenant un additif cancérogène probable",
+    "texte": "Des experts de Que Choisir Ensemble ont signalé trois foies gras contenant un additif qualifié de cancérogène probable. Les consommateurs sont invités à vérifier la liste des ingrédients avant l’achat.",
+    "rubrique": "alimentation",
+    "publie_le": "2026-12-18T11:28:14+00:00",
+    "titres_sources": [
+      "Les experts de Que Choisir Ensemble sont formels : ces 3 foies gras contiennent un additif « cancérogène probable »"
+    ]
+  },
+  {
+    "titre": "Fraudes à la consommation : 12 milliards d’euros perdus en 12 mois",
+    "texte": "La DGCCRF estime que les fraudes à la consommation ont coûté 12 milliards d’euros aux Français sur les douze derniers mois, dont 11 milliards en pertes financières et 1 milliard en temps perdu. Ces chiffres soulignent l’importance de la vigilance lors des achats.",
+    "rubrique": "arnaques-litiges",
+    "publie_le": "2026-12-18T11:28:14+00:00",
+    "titres_sources": [
+      "Consommation : les fraudes ont coûté 12 milliards d’euros aux Français sur 12 mois"
+    ]
   }
 ]
