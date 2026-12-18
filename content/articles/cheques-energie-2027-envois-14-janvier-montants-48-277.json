@@ -1,0 +1,33 @@
+{
+  "slug": "cheques-energie-2027-envois-14-janvier-montants-48-277",
+  "titre": "Cheques énergie 2027 : envois dès le 14 janvier, montants de 48 à 277 €",
+  "chapeau": "Le chèque énergie destiné aux foyers modestes sera envoyé à partir du 14 janvier 2027, et non en avril comme les années précédentes. Le dispositif, d’un montant compris entre 48 € et 277 €, vise à alléger les factures énergétiques de la fin du mois.",
+  "corps": "**Premiers chèques attendus dès le 14 janvier 2027**\n\nLes bénéficiaires du chèque énergie recevront leur aide à partir du 14 janvier 2027. Cette date marque le début de la distribution, qui se fait désormais en plein hiver, contrairement aux envois habituellement programmés en avril.\n\n**Calendrier d’envoi par départements**\n\nLes envois seront effectués par tranche de départements sur une période de quatre à cinq semaines. Le détail du calendrier n’est pas encore publié, ce qui signifie que chaque foyer devra attendre la notification correspondant à sa zone géographique.\n\n**Montant et critères d’éligibilité**\n\nLe chèque énergie varie entre 48 € et 277 €, selon la situation du foyer. Pour être éligible, le revenu fiscal de référence du foyer doit être inférieur à 11 000 €, calculé sur l’avis d’imposition de l’année N‑2 (soit 2024 pour les aides de 2027).\n\n**Comment vérifier son droit et obtenir le chèque**\n\nLe site officiel du gouvernement propose un simulateur gratuit permettant de savoir immédiatement si l’on est éligible. En cas de droit non perçu, il est possible de faire une demande en ligne. Le chèque est envoyé soit sous forme papier, soit sous forme numérique. Il peut être utilisé pour régler les factures d’électricité, de gaz, de fioul, ou les charges énergétiques d’établissements comme les EHPAD ou les résidences autonomie. Dans le logement social, le bénéficiaire peut remettre le chèque à son bailleur pour couvrir les charges locatives incluant l’énergie.\n\n**Démarche pratique**\n\nLes foyers concernés doivent surveiller leur boîte aux lettres à partir du 14 janvier, vérifier le format reçu et, le cas échéant, se rendre sur le simulateur en ligne pour confirmer leur droit ou déclencher une demande.",
+  "mots_cles": [
+    "chèque énergie",
+    "aide financière",
+    "facture énergétique",
+    "éligibilité",
+    "2027"
+  ],
+  "rubrique": "energie",
+  "publie_le": "2026-12-18T10:18:54+00:00",
+  "photo": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a3/Electricity_meter_in_India.jpg/1280px-Electricity_meter_in_India.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "credit": "GautamSudhanshu",
+    "licence": "CC BY-SA 4.0",
+    "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Electricity_meter_in_India.jpg",
+    "legende": "Electricity meter in an Indian household.",
+    "source": "Wikimedia Commons",
+    "cle": "commons:File:Electricity meter in India.jpg"
+  },
+  "sources": [
+    {
+      "media": "Centre Presse Aveyron",
+      "titre": "Chèque énergie : vous allez le recevoir dès janvier 2027 pour alléger vos factures, on connaît maintenant la date exacte des premiers envois",
+      "url": "https://www.centrepresseaveyron.fr/2026/12/18/cheque-energie-vous-allez-le-recevoir-des-janvier-2027-pour-alleger-vos-factures-on-connait-maintenant-la-date-exacte-des-premiers-envois-13706973.php"
+    }
+  ],
+  "modele": "groq/openai/gpt-oss-120b"
+}
