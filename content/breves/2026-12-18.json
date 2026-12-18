@@ -65,5 +65,34 @@
       "Croissance, emploi, pouvoir d’achat… Le tableau noir de l’économie française",
       "Croissance, emploi, pouvoir d’achat… Le tableau noir de l’économie française"
     ]
+  },
+  {
+    "titre": "Hausse possible de 241 € de la cotisation d’assurance familiale en 2027",
+    "texte": "Les simulations de LeLynx.fr estiment que la cotisation d’assurance d’une famille de quatre personnes pourrait augmenter de 241 € à compter du 1er janvier 2027. Cette hausse dépendra des évolutions tarifaires décidées par les assureurs.",
+    "rubrique": "banque-assurance",
+    "publie_le": "2026-12-18T09:48:43+00:00",
+    "titres_sources": [
+      "Assurances 2027 : quand votre cotisation va-t-elle augmenter ?",
+      "Assurances : votre facture augmentera-t-elle vraiment le 1er janvier 2027 ?"
+    ]
+  },
+  {
+    "titre": "Orange ajoute 594 sites 5G 3,5 GHz, proche du total des trois concurrents",
+    "texte": "Entre juin et septembre 2026, Orange a installé 594 sites 5G en bande 3,5 GHz. Ce nombre se rapproche des 654 sites déployés conjointement par Free, Bouygues Telecom et SFR sur la même période.",
+    "rubrique": "telecoms",
+    "publie_le": "2026-12-18T09:48:43+00:00",
+    "titres_sources": [
+      "5G : Orange fait presque autant que ses trois concurrents réunis en 3,5 GHz",
+      "5G : Orange fait presque autant que ses trois concurrents réunis en 3,5 GHz"
+    ]
+  },
+  {
+    "titre": "Revenus du marché français des télécoms en baisse de 1,6 % en 2025",
+    "texte": "Le régulateur ARCEP a publié que le chiffre d’affaires du marché de détail des communications électroniques a reculé de 1,6 % en 2025. Les investissements des opérateurs ont, quant à eux, diminué de 15 % la même année.",
+    "rubrique": "telecoms",
+    "publie_le": "2026-12-18T09:48:43+00:00",
+    "titres_sources": [
+      "Télécoms : revenus en baisse de 1,6 % en 2025, investissements en recul de 15 %"
+    ]
   }
 ]
