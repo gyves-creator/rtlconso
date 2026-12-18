@@ -1,0 +1,32 @@
+{
+  "slug": "dgccrf-prejudices-consommateurs-superieurs-12-milliards-euros",
+  "titre": "DGCCRF: préjudices des consommateurs supérieurs à 12 milliards d’euros",
+  "chapeau": "La DGCCRF a publié une étude inédite qui chiffrerait les préjudices subis par les consommateurs français à plus de 12 milliards d’euros en un an. Plus d’un Français sur trois aurait été touché, avec des pertes de temps, des impacts psychologiques et des frais financiers importants.",
+  "corps": "La Direction générale de la Concurrence, de la Consommation et de la Répression de la Fraude (DGCCRF) a présenté le 18 décembre les résultats d’une enquête inédite portant sur les préjudices rencontrés par les ménages lors de leurs achats de biens et de services. L’étude s’appuie sur un échantillon représentatif de 6 002 personnes interrogées sur les douze derniers mois.\n\n## Un coût total de plus de 12 milliards d’euros\nSelon la DGCCRF, les préjudices cumulés ont entraîné une perte supérieure à 12 milliards d’euros pour les Français en une année. Le montant comprend une composante financière estimée à un peu moins de 11 milliards d’euros, ainsi qu’une perte de temps évaluée à 1,2 milliard d’euros. Plus d’un Français sur trois aurait déclaré avoir été concerné par l’une de ces difficultés.\n\n## Perte de temps, impact psychologique et pertes financières détaillés\nParmi les victimes, 59 % évoquent une perte de temps liée aux démarches de réclamation, d’appel au service après‑vente ou de recherche de justificatifs. La DGCCRF calcule ce coût sur la base du SMIC horaire de 2025, à partir d’environ 100 millions d’heures perdues, soit en moyenne plus de 7 heures par consommateur lésé.\n\nL’enquête révèle également un impact psychologique important : 86 % des personnes interrogées déclarent des répercussions sur le moral, et plus de sept consommateurs sur dix perdent confiance après une mauvaise expérience d’achat. Ces effets se manifestent quel que soit le type de bien, de service ou le canal de vente.\n\nEnfin, la composante financière regroupe les dépenses réellement engagées – frais de réparation, remplacements, coûts additionnels non annoncés – qui portent le total à près de 11 milliards d’euros. Les montants varient fortement selon les secteurs, avec des cas extrêmes où les pertes peuvent atteindre plusieurs milliers d’euros, notamment dans l’automobile.\n\nCes données, publiées à l’approche des fêtes de fin d’année, soulignent l’importance pour les consommateurs de rester vigilants et de recourir aux voies de réclamation disponibles lorsqu’ils rencontrent un problème d’achat.",
+  "mots_cles": [
+    "DGCCRF",
+    "préjudices consommateurs",
+    "coût",
+    "perte de temps"
+  ],
+  "rubrique": "droits-consommateurs",
+  "publie_le": "2026-12-18T17:49:06+00:00",
+  "photo": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ea/North_Butte_County_Courthouse_at_sunset.jpg/1280px-North_Butte_County_Courthouse_at_sunset.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "credit": "Frank Schulenburg",
+    "licence": "CC BY-SA 4.0",
+    "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:North_Butte_County_Courthouse_at_sunset.jpg",
+    "legende": "The modern two-story North Butte County Courthouse in the Meriam Park area in Chico, California, on March 15, 2020 (Architect: TSK Architects)",
+    "source": "Wikimedia Commons",
+    "cle": "commons:File:North Butte County Courthouse at sunset.jpg"
+  },
+  "sources": [
+    {
+      "media": "Challenges",
+      "titre": "Plus de 12 milliards d'euros : le coût exorbitant des préjudices subis par les consommateurs français",
+      "url": "https://www.challenges.fr/economie/plus-de-12-milliards-deuros-le-cout-exorbitant-des-prejudices-subis-par-les-consommateurs-francais_647706"
+    }
+  ],
+  "modele": "groq/openai/gpt-oss-120b"
+}
