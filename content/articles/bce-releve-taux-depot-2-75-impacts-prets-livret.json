@@ -1,0 +1,37 @@
+{
+  "slug": "bce-releve-taux-depot-2-75-impacts-prets-livret",
+  "titre": "BCE relève le taux de dépôt à 2,75 % : impacts sur prêts et Livret A",
+  "chapeau": "La Banque centrale européenne a porté son taux de dépôt à 2,75 % le 23 décembre. Cette hausse ne modifie pas les mensualités des prêts immobiliers à taux fixe, mais affecte les prêts à taux variable, les nouveaux emprunts et le taux du Livret A dès février 2027.",
+  "corps": "## Prêts à taux fixe inchangés\nLe taux de dépôt de la BCE passe à 2,75 % le 23 décembre. Un crédit immobilier à taux fixe signé avant cette date conserve le taux indiqué dans l’offre pendant toute la durée du contrat. La mensualité reste identique, du premier au dernier mois, sauf si l’emprunteur décide de renégocier ou de racheter son crédit.\n\n## Prêts à taux variable et nouveaux emprunts plus chers\nLes prêts à taux révisable ou variable suivent les marchés et les indices de référence, comme le taux interbancaire de la zone euro. Ainsi, la hausse du taux directeur se répercute progressivement sur les mensualités de ces crédits. Les courtiers constatent en décembre des taux moyens de 3,70 % sur 15 ans, 3,90 % sur 20 ans et 4,10 % sur 25 ans. Un emprunt de 200 000 € sur 20 ans voit sa facture d’intérêts augmenter d’environ 6 200 € pour un quart de point supplémentaire. Les nouveaux dossiers sont donc plus onéreux.\n\n## Livret A recalculé en 2027\nLe taux du Livret A, fixé à 1,7 % aujourd’hui, sera revu le 1 février 2027. Le calcul combine l’inflation hors tabac et le taux interbancaire €STR, qui dépend lui‑même des décisions de la BCE. Le gouvernement communiquera le nouveau taux une quinzaine de jours avant son entrée en vigueur.\n\n**Ce que le consommateur peut faire** : les détenteurs de prêts à taux fixe n’ont aucune démarche à entreprendre. Les emprunteurs à taux variable doivent surveiller l’évolution de leurs mensualités et envisager un rachat si les conditions le justifient. Les futurs acquéreurs sont invités à comparer les offres avant de contracter un nouveau crédit. Les épargnants peuvent se préparer à la révision du Livret A en suivant les annonces du gouvernement à la mi‑janvier 2027.",
+  "mots_cles": [
+    "BCE",
+    "taux de dépôt",
+    "prêt immobilier",
+    "Livret A"
+  ],
+  "rubrique": "banque-assurance",
+  "publie_le": "2026-12-18T13:48:45+00:00",
+  "photo": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/75/Europ%C3%A4ische_Zentralbank_Frankfurt.jpg/1280px-Europ%C3%A4ische_Zentralbank_Frankfurt.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "credit": "Thomas Wolf , www.foto-tw.de",
+    "licence": "CC BY-SA 3.0 de",
+    "licence_url": "https://creativecommons.org/licenses/by-sa/3.0/de/deed.en",
+    "page": "https://commons.wikimedia.org/wiki/File:Europ%C3%A4ische_Zentralbank_Frankfurt.jpg",
+    "legende": "European Central Bank at Frankfurt , Germany",
+    "source": "Wikimedia Commons",
+    "cle": "commons:File:Europäische Zentralbank Frankfurt.jpg"
+  },
+  "sources": [
+    {
+      "media": "Selectra",
+      "titre": "Décision de la BCE : votre prêt à taux fixe ne bougera pas d'un euro, mais ces deux crédits peuvent suivre",
+      "url": "https://selectra.info/finance/actualites/marche/bce-pret-immobilier-taux-fixe-ce-qui-bouge"
+    },
+    {
+      "media": "Stéphane Larue",
+      "titre": "BCE : le taux de dépôt grimpe à 2,75 %, ce qui change pour votre crédit et le Livret A",
+      "url": "https://stephanelarue.com/bce-le-taux-de-depot-grimpe-a-2-75-ce-qui-change-pour-votre-credit-et-le-livret-a/"
+    }
+  ],
+  "modele": "groq/openai/gpt-oss-120b"
+}
