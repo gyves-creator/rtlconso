@@ -217,5 +217,41 @@
     "titres_sources": [
       "Pompes à chaleur, panneaux solaires : un professionnel contrôlé sur trois épinglé, la Répression des fraudes alerte les Français"
     ]
+  },
+  {
+    "titre": "Un faux voyant arrêté à Pikine-Guédiawaye pour escroquerie",
+    "texte": "S. Dia, autoproclamé voyant, a été placé en garde à vue à Pikine-Guédiawaye après avoir escroqué une adolescente de 14 ans. Il est poursuivi pour escroquerie et charlatanisme, les faits portant sur un prélèvement d’environ 500 000 FCFA.",
+    "rubrique": "arnaques-litiges",
+    "publie_le": "2026-12-18T18:18:48+00:00",
+    "titres_sources": [
+      "Prédiction, menaces et sacrifices : un faux voyant écroué après avoir arnaqué une adolescente de 14 ans"
+    ]
+  },
+  {
+    "titre": "Le taux du Livret A envisagé à 2,5 % dès février 2027",
+    "texte": "La Banque de France envisage de porter le taux du Livret A à environ 2,5 % au 1er février 2027. Le taux actuel est de 1,7 %.",
+    "rubrique": "banque-assurance",
+    "publie_le": "2026-12-18T18:18:48+00:00",
+    "titres_sources": [
+      "Livret A : le taux pourrait être revalorisé à environ 2,5 %, selon la Banque de France"
+    ]
+  },
+  {
+    "titre": "Michel-Édouard Leclerc présent à un colloque santé‑climat à Bercy",
+    "texte": "Michel-Édouard Leclerc a participé à un colloque sur la décarbonation au service de la santé, organisé à Bercy par The Shift Project et l’Assurance maladie. Sa présence a suscité des réactions parmi les pharmaciens.",
+    "rubrique": "alimentation",
+    "publie_le": "2026-12-18T18:18:48+00:00",
+    "titres_sources": [
+      "Santé et climat : que faisait Michel-Édouard Leclerc à la table des experts en santé ?"
+    ]
+  },
+  {
+    "titre": "L’Anses alerte sur les risques des produits faits maison",
+    "texte": "L’Anses a publié un bulletin de vigilance rappelant les dangers potentiels liés à la consommation de morilles, à l’usage de déodorants maison et à la fabrication de produits ménagers bricolés. Elle recommande de ne pas jouer au chimiste et de respecter les précautions d’usage.",
+    "rubrique": "alimentation",
+    "publie_le": "2026-12-18T18:18:48+00:00",
+    "titres_sources": [
+      "Morilles, déodorants, produits ménagers « faits maison »… L’Anses met en garde sur le danger potentiel de certains produits"
+    ]
   }
 ]
