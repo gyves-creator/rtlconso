@@ -160,5 +160,23 @@
     "titres_sources": [
       "Démarchage téléphonique abusif : l’appli d’un Marseillais qui bloque les publicités et garde la preuve de votre accord"
     ]
+  },
+  {
+    "titre": "Accords commerciaux UE : ouverture de marchés et concurrence accrue",
+    "texte": "Les accords commerciaux de l'Union européenne ouvrent de nouveaux marchés aux entreprises tout en augmentant la concurrence pour certains secteurs européens. Ces règles, négociées à Bruxelles, suscitent des débats sur la protection des producteurs et des consommateurs.",
+    "rubrique": "droits-consommateurs",
+    "publie_le": "2026-12-18T14:19:57+00:00",
+    "titres_sources": [
+      "Droits de douane et accords commerciaux : qui protège les producteurs et les consommateurs européens ?"
+    ]
+  },
+  {
+    "titre": "Alerte de Capital contre l'arnaque au faux conseiller bancaire",
+    "texte": "Caroline Castets, rédactrice en chef de Capital, a alerté sur la recrudescence des faux conseillers bancaires qui trompent les clients. Les victimes risquent de perdre leurs fonds sans garantie de remboursement.",
+    "rubrique": "arnaques-litiges",
+    "publie_le": "2026-12-18T14:19:57+00:00",
+    "titres_sources": [
+      "« La banque n'est pas obligée de rembourser » : l'avertissement de Caroline Castets sur l'arnaque au faux conseiller"
+    ]
   }
 ]
