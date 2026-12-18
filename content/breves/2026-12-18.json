@@ -253,5 +253,23 @@
     "titres_sources": [
       "Morilles, déodorants, produits ménagers « faits maison »… L’Anses met en garde sur le danger potentiel de certains produits"
     ]
+  },
+  {
+    "titre": "UFC-Que Choisir propose cinq astuces pour économiser ses courses",
+    "texte": "Un expert de l'UFC-Que Choisir suggérerait cinq réflexes pour réduire le coût des courses tout en conservant la qualité. Il inciterait les consommateurs à identifier les vraies promotions et à éviter les pièges courants.",
+    "rubrique": "alimentation",
+    "publie_le": "2026-12-18T18:48:45+00:00",
+    "titres_sources": [
+      "Pour payer moins cher vos courses, adoptez ces 5 réflexes selon un expert de l'UFC-Que Choisir"
+    ]
+  },
+  {
+    "titre": "Hausse des taux BCE pourrait réduire la capacité d'emprunt immobilier",
+    "texte": "La BCE a relevé jeudi 17 décembre ses taux directeurs d'un quart de point, selon Boursorama. Cette hausse pourrait entraîner une remontée des taux de crédit immobilier au début de l'année prochaine, réduisant ainsi la capacité d'emprunt des futurs acquéreurs.",
+    "rubrique": "banque-assurance",
+    "publie_le": "2026-12-18T18:48:45+00:00",
+    "titres_sources": [
+      "Immobilier : comment la hausse des taux de la BCE menace-t-elle la capacité d’emprunt des futurs acheteurs ?"
+    ]
   }
 ]
