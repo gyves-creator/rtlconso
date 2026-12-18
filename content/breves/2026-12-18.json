@@ -18,5 +18,32 @@
       "Chèque énergie : vous allez le recevoir dès janvier 2027 pour alléger vos factures, on connaît maintenant la date exacte des premiers envois",
       "Chèque énergie : vous allez le recevoir dès janvier 2027 pour alléger vos factures, on connaît maintenant la date exacte des premiers envois"
     ]
+  },
+  {
+    "titre": "Fin des tarifs de rachat solaire pour agriculteurs en 2027",
+    "texte": "L'État envisage de supprimer, dès 2027, les tarifs préférentiels de rachat de l'électricité solaire accordés aux agriculteurs. Ces tarifs, garantis à un prix fixe pendant 20 ans depuis les années 2000, devaient inciter les exploitants à installer des panneaux photovoltaïques.",
+    "rubrique": "energie",
+    "publie_le": "2026-12-18T08:48:40+00:00",
+    "titres_sources": [
+      ": Reportage \"Je me sens trahi\" : l'État veut supprimer les tarifs préférentiels de rachat solaire aux agriculteurs dès 2027"
+    ]
+  },
+  {
+    "titre": "Accélération des prix à la production industrielle en novembre",
+    "texte": "Les prix à la production industrielle ont progressé de 2,4 % en novembre, après une hausse de 1,4 % en octobre. Cette accélération pourrait nourrir l’inflation globale.",
+    "rubrique": "prix-pouvoir-achat",
+    "publie_le": "2026-12-18T08:48:40+00:00",
+    "titres_sources": [
+      "Accélération des prix à la production industrielle en France"
+    ]
+  },
+  {
+    "titre": "Moral des consommateurs allemands en baisse prévue pour janvier",
+    "texte": "Le moral des consommateurs allemands devrait se détériorer en janvier. Le poids des prix élevés de l’énergie et des denrées alimentaires pèse sur leurs attentes.",
+    "rubrique": "prix-pouvoir-achat",
+    "publie_le": "2026-12-18T08:48:40+00:00",
+    "titres_sources": [
+      "Allemagne - le moral des consommateurs devrait à nouveau se détériorer en janvier"
+    ]
   }
 ]
