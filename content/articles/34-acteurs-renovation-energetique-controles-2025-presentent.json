@@ -1,0 +1,38 @@
+{
+  "slug": "34-acteurs-renovation-energetique-controles-2025-presentent",
+  "titre": "34 % des acteurs de la rénovation énergétique contrôlés en 2025 présentent des manquements graves",
+  "chapeau": "La DGCCRF a constaté que plus d’un tiers des professionnels du secteur de la rénovation énergétique étaient en infraction grave en 2025. Les sanctions comprennent des injonctions, des amendes et, dans certains cas, des peines de prison.",
+  "corps": "## Plus d’un tiers des professionnels en infraction grave\nSur plus de 1 000 entreprises, artisans, démarcheurs et intermédiaires contrôlés en 2025, la Direction générale de la concurrence, de la consommation et de la répression des fraudes (DGCCRF) a relevé que 34 % présentaient des « manquements graves », sanctionnés par des mesures correctives et répressives. Les irrégularités portent notamment sur l’information des prix, les conditions précontractuelles et le démarchage téléphonique.\n\n## Sanctions administratives et pénales\nLes contrôles ont donné lieu à 172 injonctions de mise en conformité et à plus de 70 amendes administratives, majoritairement pour du démarchage téléphonique illicite. Sur le plan judiciaire, près de 130 procès‑verbaux pénaux ont été dressés pour pratiques commerciales trompeuses, et une trentaine de dossiers ont été transmis à la justice pour escroquerie, usurpation d’identité ou usage de faux. Dans une affaire de panneaux photovoltaïques, de pompes à chaleur et de chauffe‑eaux thermodynamiques, les autorités ont confisqué près de 600 000 € d’avoirs, condamnant le dirigeant à douze mois de prison (six fermes), à une amende de 180 000 € et à une interdiction de gestion pendant cinq ans. Une autre enquête a abouti à une indemnisation de plus de 700 000 € pour trente victimes.\n\n## Méthodes de fraude ciblant les plus vulnérables\nSelon la DGCCRF, les réseaux frauduleux exploitent les données recueillies lors de démarchages téléphoniques ou via des simulateurs d’aides en ligne. Ils ciblent particulièrement les personnes âgées, utilisant des visites répétées à domicile et des menaces de pénalités fictives pour pousser à la signature de contrats, même lorsque les travaux ne sont jamais réalisés.\n\n## Vigilance des consommateurs\nFace à ces pratiques, les ménages sont invités à vérifier scrupuleusement les devis, à exiger la remise d’un contrat écrit détaillant prix et conditions, et à se méfier des appels non sollicités proposant des aides à la rénovation. En cas de doute, il est recommandé de contacter la DGCCRF ou un médiateur de la consommation pour signaler les faits.",
+  "mots_cles": [
+    "DGCCRF",
+    "rénovation énergétique",
+    "pratiques trompeuses",
+    "amendes",
+    "fraude"
+  ],
+  "rubrique": "arnaques-litiges",
+  "publie_le": "2026-12-18T06:19:07+00:00",
+  "photo": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/c/c1/Phishing-Gmail.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "credit": "Amin Sabeti",
+    "licence": "CC BY-SA 4.0",
+    "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Phishing-Gmail.png",
+    "legende": "نمونه‌ای از حمله فیشینگ از طریق جی‌میل",
+    "source": "Wikimedia Commons",
+    "cle": "commons:File:Phishing-Gmail.png"
+  },
+  "sources": [
+    {
+      "media": "Batiweb",
+      "titre": "Rénovation énergétique : des manquements graves chez certains professionnels, selon la DGCCRF",
+      "url": "https://www.batiweb.com/actualites/justice/fraudes-renovation-energetique-controles-dgccrf-2025-49789"
+    },
+    {
+      "media": "Batiactu",
+      "titre": "Rénovation énergétique : des centaines d'entreprises sanctionnées par la DGCCRF en 2025",
+      "url": "https://www.batiactu.com/edito/renovation-energetique-centaines-entreprises-sanctionnees-84717.php"
+    }
+  ],
+  "modele": "groq/openai/gpt-oss-120b"
+}

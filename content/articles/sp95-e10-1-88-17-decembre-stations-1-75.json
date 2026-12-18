@@ -1,0 +1,31 @@
+{
+  "slug": "sp95-e10-1-88-17-decembre-stations-1-75",
+  "titre": "SP95‑E10 à 1,88 €/L le 17 décembre, stations à 1,75 €/L",
+  "chapeau": "Le litre de sans‑plomb 95‑E10 a atteint son prix moyen le plus bas depuis le 4 juillet 2026, à 1,88 €/L. Certaines stations‑service affichent même un tarif de 1,75 €/L, soit 13 centimes de moins que la moyenne nationale.",
+  "corps": "## Prix moyen du SP95‑E10 à 1,88 €/L le 17 décembre\nLe 17 décembre 2026, le litre de SP95‑E10 coûtait en moyenne 1,88 €/L, d’après le comparateur Carbu.com. Ce niveau est le plus bas depuis le 4 juillet 2026. Il représente une baisse de 3 centimes par rapport à la semaine précédente et de 10 centimes par rapport au même jour du mois précédent. Sur un mois, le prix a reculé d’environ 5 %, passant de 1,98 €/L le 17 novembre au 1,88 €/L actuel. L’écart entre les enseignes peut atteindre 34 centimes par litre, ce qui rend la comparaison des tarifs particulièrement rentable avant les fêtes.\n\n## Les stations les moins chères, à partir de 1,75 €/L\nCertaines stations‑service proposent le SP95‑E10 à 1,75 €/L, soit 13 centimes de moins que la moyenne nationale. Un exemple est la station de Montpon‑Ménestérol, en Dordogne, relevée par Carbu.com. Un plein de 50 L à ce tarif permet d’économiser 6,50 € par rapport à la moyenne nationale.\n\n## Répartition des prix par enseigne\nSelon les données du site Carbuprix.fr, Total Access affiche le tarif moyen le plus bas, à 1,83 €/L, soit 5 centimes de moins que la moyenne nationale. Intermarché, E.Leclerc et Netto se situent à 1,85 €/L ; Système U à 1,86 €/L ; Carrefour à 1,87 €/L ; Auchan à 1,88 €/L. À l’autre extrémité du classement, Shell propose un prix moyen de 2,17 €/L. Avia, Dyneff, Esso et BP affichent des tarifs d’au moins 1,99 €/L.\n\n## Astuce pour économiser\nLes automobilistes peuvent consulter le comparateur des prix de carburants, alimenté par les données officielles du site prix‑carburants.gouv.fr, afin d’identifier la station la moins chère près de chez eux avant de faire le plein.",
+  "mots_cles": [
+    "essence",
+    "prix SP95‑E10",
+    "pouvoir d'achat",
+    "comparateur carburant"
+  ],
+  "rubrique": "prix-pouvoir-achat",
+  "publie_le": "2026-12-18T06:19:00+00:00",
+  "photo": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/0/00/Station_automobile_REX_%C3%A0_Monte-Carlo%2C_en_1937.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "credit": "L'Automobile sur la Côte d'azur",
+    "licence": "Public domain",
+    "licence_url": "",
+    "page": "https://commons.wikimedia.org/wiki/File:Station_automobile_REX_%C3%A0_Monte-Carlo,_en_1937.jpg",
+    "legende": "Station automobile REX à Monte-Carlo, en 1937",
+    "source": "Wikimedia Commons"
+  },
+  "sources": [
+    {
+      "media": "Turbo",
+      "titre": "Du SP95-E10 à partir de 1,75€/L ce jeudi 17 décembre : les stations-service les moins chères de France",
+      "url": "https://www.turbo.fr/actualite-automobile/du-sp95-e10-partir-de-175eurl-ce-jeudi-17-decembre-les-stations-service-les-moins-cheres-de-france-204614"
+    }
+  ],
+  "modele": "groq/openai/gpt-oss-120b"
+}
