@@ -132,5 +132,33 @@
     "titres_sources": [
       "Consommation : les fraudes ont coûté 12 milliards d’euros aux Français sur 12 mois"
     ]
+  },
+  {
+    "titre": "Choisir son fournisseur d’électricité et de gaz avec hausse des prix",
+    "texte": "Dans un contexte de hausse des prix de l’énergie et de développement des énergies renouvelables, les consommateurs sont incités à comparer les offres d’électricité et de gaz. Bien choisir son fournisseur devient ainsi un sujet d’attention.",
+    "rubrique": "energie",
+    "publie_le": "2026-12-18T12:48:47+00:00",
+    "titres_sources": [
+      "Comment choisir son fournisseur d’électricité et de gaz ?",
+      "Comment choisir son fournisseur d’électricité et de gaz ?"
+    ]
+  },
+  {
+    "titre": "Carburants : le diesel repasse sous 2 €/l, l’essence à 1,90 €/l",
+    "texte": "Le litre de gazole est revenu en moyenne sous les deux euros, tandis que l’essence se maintient autour de 1,90 euro. Cette baisse poursuit la tendance de diminution des prix des carburants.",
+    "rubrique": "prix-pouvoir-achat",
+    "publie_le": "2026-12-18T12:48:47+00:00",
+    "titres_sources": [
+      "Pourquoi les carburants coûtent moins cher"
+    ]
+  },
+  {
+    "titre": "Une appli marseillaise bloque les pubs et conserve la preuve d’accord",
+    "texte": "Une application développée à Marseille permet de bloquer les appels publicitaires et d’enregistrer la preuve du consentement de l’utilisateur. Elle vise à lutter contre le démarchage téléphonique abusif.",
+    "rubrique": "telecoms",
+    "publie_le": "2026-12-18T12:48:47+00:00",
+    "titres_sources": [
+      "Démarchage téléphonique abusif : l’appli d’un Marseillais qui bloque les publicités et garde la preuve de votre accord"
+    ]
   }
 ]
