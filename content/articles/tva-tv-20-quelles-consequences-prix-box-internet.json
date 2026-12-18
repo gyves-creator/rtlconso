@@ -1,0 +1,37 @@
+{
+  "slug": "tva-tv-20-quelles-consequences-prix-box-internet",
+  "titre": "TVA TV à 20 % : quelles conséquences sur le prix des box Internet",
+  "chapeau": "Le gouvernement prévoit de doubler la TVA appliquée aux services de télévision payante, passant de 10 % à 20 % à compter du 1er janvier 2027. Cette mesure pourrait entraîner une hausse du coût mensuel de la partie TV des offres triple play de Free, Orange, SFR et Bouygues, même si aucun opérateur n’a encore annoncé de changement de tarif.",
+  "corps": "## TVA sur la télévision payante passe de 10 % à 20 % dès le 1er janvier 2027\nLe projet de loi de finances pour 2027, article 16, supprime le taux intermédiaire de 10 % qui s’appliquait aux services de télévision payante. Après plusieurs aller‑retours parlementaires, le texte a été réintroduit par le 49.3 le 11 décembre et devrait entrer en vigueur le 1er janvier 2027. La partie recettes du budget est ainsi considérée comme adoptée en nouvelle lecture, avec une estimation de 300 millions d’euros de recettes supplémentaires. Les deux motions de censure présentées contre le 49.3 ont échoué.\n\n## Hausse possible de +0,91 € par mois sur une option TV de 10 €\nDans les offres triple play, la partie télévision était taxée à 10 % tandis que l’accès à Internet et la téléphonie fixe restent soumis à 20 %. Si un opérateur maintient le même prix hors taxes et répercute la hausse, une option TV facturée 10 € mensuels passerait à 10,91 €, soit une augmentation de 9,1 % (0,91 €). De même, une option à 5 € deviendrait 5,45 €. Les opérateurs disposent toutefois de la possibilité d’absorber tout ou partie de cette hausse ; à ce jour, Free, Orange, SFR et Bouygues Telecom n’ont pas annoncé de majoration généralisée.\n\n## Quatre mois pour accepter ou résilier selon le code de la consommation\nLe code de la consommation, article L224-33, prévoit un délai de quatre mois pour accepter ou refuser une modification du contrat, avec la possibilité de résilier sans frais ni pénalité en cas de refus. Cette disposition n’est toutefois pas applicable aux changements imposés directement par le droit national, ce qui pourrait limiter le droit de résiliation face à la hausse de TVA. Les abonnés sont invités à vérifier la part TV de leur abonnement, à contacter leur opérateur pour connaître l’éventuelle répercussion et, le cas échéant, à exercer le délai de quatre mois ou à saisir le médiateur ou SignalConso en cas de litige.",
+  "mots_cles": [
+    "TVA",
+    "box internet",
+    "triple play",
+    "résiliation"
+  ],
+  "rubrique": "telecoms",
+  "publie_le": "2026-12-18T13:18:45+00:00",
+  "photo": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9c/Johana%2C_RAN_24.jpg/1280px-Johana%2C_RAN_24.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "credit": "Cca Raheem",
+    "licence": "CC0",
+    "licence_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "page": "https://commons.wikimedia.org/wiki/File:Johana,_RAN_24.jpg",
+    "legende": "Visite du village des singes à Daloa lors des Rencontres Annuelles 2024 de Wikimédia Côte d'Ivoire dans la rubrique; visite touristique",
+    "source": "Wikimedia Commons",
+    "cle": "commons:File:Johana, RAN 24.jpg"
+  },
+  "sources": [
+    {
+      "media": "BuzzArena",
+      "titre": "Free, Orange, SFR et Bouygues risquent d’augmenter les prix de leurs box Internet avec le doublement de la TVA",
+      "url": "https://www.buzzarena.com/free-orange-sfr-et-bouygues-risquent-daugmenter-les-prix-de-leurs-box-internet-avec-le-doublement-de-la-tva-4570230"
+    },
+    {
+      "media": "Stéphane Larue",
+      "titre": "Free, Orange, SFR, Bouygues : la TVA télé à 20 % menace le prix des box Internet",
+      "url": "https://stephanelarue.com/free-orange-sfr-bouygues-la-tva-tele-a-20-menace-le-prix-des-box-internet/"
+    }
+  ],
+  "modele": "groq/openai/gpt-oss-120b"
+}
