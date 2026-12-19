@@ -1,0 +1,33 @@
+{
+  "slug": "ue-renforce-lutte-contre-fraudes-numeriques-avant-fetes",
+  "titre": "L’UE renforce la lutte contre les fraudes numériques avant les fêtes",
+  "chapeau": "À l’approche des fêtes, l’Union européenne dévoile un nouveau règlement sur l’équité numérique et prévoit un remboursement intégral des victimes de scams bancaires. La mesure s’inscrit dans un contexte de hausse des arnaques en ligne touchant des dizaines de millions de consommateurs.",
+  "corps": "## 345 millions d’Européens achètent en ligne\nLe commerce électronique mobilise une majorité de la population européenne, avec 345 millions d’utilisateurs recensés à l’approche de la fin d’année. Cette activité massive attire les fraudeurs : selon l’Agence des droits fondamentaux de l’UE, les arnaques se répartissent entre faux vendeurs (35 %), usurpation d’identité d’un proche (25 %), faux contacts professionnels (24 %) et faux messages bancaires (22 %).\n\n## Nouveau \"Règlement sur l’équité numérique\"\nPrésenté en novembre, le texte vise à compléter les enquêtes déjà engagées au titre du Digital Services Act (DSA) contre des plateformes telles que Meta ou Booking.com. Il introduit une refonte des règles de remboursement bancaire et prévoit, à compter de la fin 2028, le remboursement intégral du client manipulé par un faux conseiller, avec inversion de la charge de la preuve au profit de la banque.\n\n## Une hausse des victimes en France\nUne enquête du Bureau européen des unions de consommateurs (BEUC) menée en 2025 révélait que 20 % des personnes interrogées avaient déjà été victimes de fraude en ligne, une tendance qui s’accentue. En France, le nombre de victimes a bondi de 31 % en un an, atteignant 21 % de la population.\n\n## Décisions de justice et réactions politiques\nLe 15 octobre, la Cour de justice de l’Union européenne a rendu un arrêt sur les escroqueries par hameçonnage dans le cadre bancaire. Suite à cette décision, les eurodéputés Benoît Cassart (Renew) et François Kalfon (S&D) ont salué le renforcement du rôle des banques, Cassart rappelant la responsabilité historique des établissements financiers, Kalfon soulignant l’impact des cyber‑attaques et des fuites de données. Agustín Reyna, directeur général du BEUC, a ajouté que « Les criminels sont très créatifs et on leur court après ».\n\nLe dispositif européen vise à protéger les utilisateurs face à des pratiques de plus en plus sophistiquées. Le futur règlement, en prévoyant le renversement de la charge de la preuve, place la responsabilité du remboursement sur les établissements bancaires, offrant ainsi une meilleure protection juridique aux victimes de fraudes en ligne.",
+  "mots_cles": [
+    "fraudes numériques",
+    "règlement UE",
+    "remboursement bancaire",
+    "BEUC",
+    "Digital Services Act"
+  ],
+  "rubrique": "droits-consommateurs",
+  "publie_le": "2026-12-19T14:18:53+00:00",
+  "photo": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/4/46/European_Union_Georgia_Locator_2013_%28cropped%29.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "credit": "Oguzkaan76",
+    "licence": "CC BY-SA 4.0",
+    "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:European_Union_Georgia_Locator_2013_(cropped).png",
+    "legende": "europe",
+    "source": "Wikimedia Commons",
+    "cle": "commons:File:European Union Georgia Locator 2013 (cropped).png"
+  },
+  "sources": [
+    {
+      "media": "La Chaîne parlementaire",
+      "titre": "Fraudes bancaires, arnaques en lignes: Bruxelles veut mieux protéger les consommateurs",
+      "url": "https://lcp.fr/actualites/fraudes-bancaires-arnaques-en-lignes-bruxelles-veut-mieux-proteger-les-consommateurs"
+    }
+  ],
+  "modele": "groq/openai/gpt-oss-120b"
+}
