@@ -43,5 +43,25 @@
     "titres_sources": [
       "Télécoms: à quoi ressemblerait un marché à trois opérateurs ?"
     ]
+  },
+  {
+    "titre": "L’Arcep porte le taux de référence d’Orange à 5,7 %",
+    "texte": "À compter de 2027, l’Arcep fixe le taux de référence d’Orange pour les tarifs des réseaux fixes à 5,7 % au lieu de 5 % en 2026. Cette modification n’entraîne pas d’augmentation des abonnements.",
+    "rubrique": "telecoms",
+    "publie_le": "2026-12-19T09:18:59+00:00",
+    "titres_sources": [
+      "Télécoms fixes : l’Arcep relève de 5 % à 5,7 % le taux de référence d’Orange",
+      "Télécoms fixes : l’Arcep relève de 5 % à 5,7 % le taux de référence d’Orange"
+    ]
+  },
+  {
+    "titre": "Tarif social belge d’énergie plus cher dès 2027",
+    "texte": "En 2027, les ménages bénéficiant du tarif social en Belgique devraient voir leurs factures d’électricité et de gaz augmenter. Cette hausse coïncide avec la hausse des dépenses de chauffage hivernales.",
+    "rubrique": "energie",
+    "publie_le": "2026-12-19T09:18:59+00:00",
+    "titres_sources": [
+      "Électricité et gaz en Belgique : les bénéficiaires du tarif social vont devoir payer encore plus cher en 2027",
+      "Électricité et gaz en Belgique : les bénéficiaires du tarif social vont devoir payer encore plus cher en 2027"
+    ]
   }
 ]
