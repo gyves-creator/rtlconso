@@ -119,5 +119,24 @@
     "titres_sources": [
       "Le rachat de SFR est signé et vos forfaits ne changent pas pour l'instant"
     ]
+  },
+  {
+    "titre": "Arcep propose une nouvelle méthode de calcul des coûts des réseaux de fibre",
+    "texte": "L’Arcep a publié le 18 décembre une méthode pour évaluer le coût d’entretien des réseaux publics de fibre. Cette approche, qui calcule les coûts réseau par réseau, pourra servir à renégocier les tarifs de gros sans fixer le prix des abonnements.",
+    "rubrique": "telecoms",
+    "publie_le": "2026-12-19T11:48:40+00:00",
+    "titres_sources": [
+      "Fibre publique : l’Arcep recommande de recalculer les coûts réseau par réseau",
+      "Fibre publique : l’Arcep recommande de recalculer les coûts réseau par réseau"
+    ]
+  },
+  {
+    "titre": "Prêt de 200 000 € : mensualités selon la durée à taux de novembre 2026",
+    "texte": "À un taux de novembre 2026, un emprunt de 200 000 € nécessite au minimum 4 068 € nets par mois sur 15 ans, 3 370 € sur 20 ans ou 2 929 € sur 25 ans. Une capacité de 3 100 € nets mensuels ne suffit donc que pour la durée la plus longue.",
+    "rubrique": "banque-assurance",
+    "publie_le": "2026-12-19T11:48:40+00:00",
+    "titres_sources": [
+      "Avec 3 100 € nets par mois, un prêt de 200 000 € aux taux de novembre ne passe que sur cette durée"
+    ]
   }
 ]
