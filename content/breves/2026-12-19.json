@@ -72,5 +72,34 @@
     "titres_sources": [
       "Salariés, abonnés, tarifs… Tout ce qu’il faut savoir après le rachat historique de SFR"
     ]
+  },
+  {
+    "titre": "Arcep attribue 120 MHz à Yanasat pour Internet en Guyane",
+    "texte": "L’Arcep a attribué 120 MHz de fréquences à Yanasat (Marlink Guyane) afin de renforcer l’accès fixe à Internet dans quatre communes isolées de Guyane. Le déploiement est prévu à partir de 2027.",
+    "rubrique": "telecoms",
+    "publie_le": "2026-12-19T10:48:41+00:00",
+    "titres_sources": [
+      "Guyane : l’Arcep attribue 120 MHz de fréquences à Yanasat",
+      "Guyane : l’Arcep attribue de nouvelles fréquences à Yanasat pour renforcer l’accès à Internet dans quatre communes isolées"
+    ]
+  },
+  {
+    "titre": "Budget moyen des foyers français pour Noël atteint 581 €",
+    "texte": "Le budget moyen des foyers français pour Noël a augmenté de 90 € pour atteindre 581 € cette année. Cette hausse intervient malgré le contexte de pouvoir d’achat en berne.",
+    "rubrique": "prix-pouvoir-achat",
+    "publie_le": "2026-12-19T10:48:41+00:00",
+    "titres_sources": [
+      "«Le but, c’est de faire plaisir avant tout» : malgré un pouvoir d’achat en berne, les Français veulent sauver Noël",
+      "«Le but, c’est de faire plaisir avant tout» : malgré un pouvoir d’achat en berne, les Français veulent sauver Noël"
+    ]
+  },
+  {
+    "titre": "L’Anses met en garde contre les régimes express de janvier",
+    "texte": "L’Anses avertit que le réflexe de commencer un régime express en janvier, après les fêtes, peut présenter des effets néfastes sur le corps. Ces diètes rapides sont également susceptibles d’impacter le mental.",
+    "rubrique": "alimentation",
+    "publie_le": "2026-12-19T10:48:41+00:00",
+    "titres_sources": [
+      "Minceur : pourquoi commencer un régime express au mois de janvier n'est pas forcément une bonne idée, selon l'Anses"
+    ]
   }
 ]
