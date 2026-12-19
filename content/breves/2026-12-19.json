@@ -202,5 +202,34 @@
     "titres_sources": [
       "Bfor+ à 3,50 % pendant un an. Sur 10 000 €, faut-il déplacer l’argent du Livret A ?"
     ]
+  },
+  {
+    "titre": "Le Grand Dossier sur le pouvoir d'achat diffusé le 19 déc. 2026",
+    "texte": "Le Grand Dossier « Pouvoir d'achat : le grand déclassement français » a été diffusé samedi 19 décembre 2026 sur TF1. Un replay d’une heure d’analyse est disponible en streaming sur TF1+ en Belgique.",
+    "rubrique": "prix-pouvoir-achat",
+    "publie_le": "2026-12-19T19:18:46+00:00",
+    "titres_sources": [
+      "Le Grand Dossier \"Pouvoir d'achat : le grand déclassement français\" du samedi 19 décembre 2026",
+      "Le Grand Dossier \"Pouvoir d'achat : le grand déclassement français\" du samedi 19 décembre 2026"
+    ]
+  },
+  {
+    "titre": "Inflation prévue à 2,9 % en 2027 par la Banque de France",
+    "texte": "La Banque de France prévoit une inflation de 2,9 % en 2027. Selon le site leconseilpatrimoine.fr, trois scénarios de budget mensuel (1 500 € à 3 000 €) montrent le revenu supplémentaire nécessaire pour conserver le même niveau de vie.",
+    "rubrique": "prix-pouvoir-achat",
+    "publie_le": "2026-12-19T19:18:46+00:00",
+    "titres_sources": [
+      "Inflation à 2,9 % en 2027. Combien faudra-t-il en plus chaque mois pour garder le même niveau de vie ?",
+      "Inflation à 2,9 % en 2027. Combien faudra-t-il en plus chaque mois pour garder le même niveau de vie ?"
+    ]
+  },
+  {
+    "titre": "25 ans après la loi MURCEF, frais de tenue de compte à 22,39 €",
+    "texte": "La loi MURCEF du 11 décembre 2001 a instauré la convention de compte écrite, le médiateur bancaire et interdit les ventes liées. Aujourd’hui, la tenue d’un compte coûte 22,39 € par an.",
+    "rubrique": "banque-assurance",
+    "publie_le": "2026-12-19T19:18:46+00:00",
+    "titres_sources": [
+      "Il y a 25 ans, la loi MURCEF créait le médiateur bancaire et interdisait les ventes liées : bilan de quatre promesses"
+    ]
   }
 ]
