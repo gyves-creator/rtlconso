@@ -1,0 +1,32 @@
+{
+  "slug": "agences-immobilieres-publier-bien-mandat-ecrit-passible-amende",
+  "titre": "Agences immobilières : publier un bien sans mandat écrit passible d'amende",
+  "chapeau": "Certaines agences affichent des biens sur Internet avant d'avoir reçu le mandat de vente signé du propriétaire. La pratique, jugée trompeuse, expose les agents à la perte de leur commission et à une sanction financière selon la DGCCRF.",
+  "corps": "## Publication d'annonce avant le mandat écrit\nLe scénario décrit par la DGCCRF se répète fréquemment : le vendeur accepte oralement une estimation, fixe un rendez‑vous pour signer le mandat, tandis que l'agent met la maison en ligne avec photos et prix. Cette avance de quelques jours sur la concurrence ne compense pas le risque encouru. Sans mandat signé, toute diffusion – mise en ligne, organisation de visites ou présentation d’offres – constitue un acte d’entremise interdit par la loi Hoguet du 2 janvier 1970 et son décret d'application du 20 juillet 1972.\n\n## Obligations légales du mandat de vente\nLe texte impose que le mandat soit rédigé, signé et conservé dans le registre de l’agence avant toute action. Il doit comporter au minimum cinq mentions, dont la nature du mandat (simple ou exclusif) et les conditions de rémunération, clairement visibles. La signature électronique est acceptée uniquement si le contrat existe déjà. En cas de mandat exclusif, la clause d’exclusivité doit apparaître en caractères très apparents ; sinon, la DGCCRF la classe parmi les pratiques commerciales trompeuses visées à l’article L121‑1 du Code de la consommation.\n\n## Risques et sanctions pour l’agence\nDiffuser une annonce sans mandat préalable prive l’agent de toute base contractuelle et peut entraîner la perte de la commission due. La DGCCRF précise que cette infraction figure parmi les pratiques répréhensibles et expose l’agence à une amende.\n\n## Que faire en tant que vendeur ?\nAvant de confier la commercialisation de son bien, le propriétaire doit s’assurer de la présence d’un mandat écrit signé et enregistré. Il peut demander à voir le registre de l’agence et vérifier les mentions obligatoires. En cas de doute, il est recommandé de signaler la situation sur la plateforme SignalConso ou auprès de la direction départementale de la protection des populations (DDPP).",
+  "mots_cles": [
+    "mandat immobilier",
+    "agence immobilière",
+    "DGCCRF",
+    "pratique trompeuse",
+    "vente maison"
+  ],
+  "rubrique": "arnaques-litiges",
+  "publie_le": "2026-12-19T17:19:00+00:00",
+  "photo": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/35/RealM%C3%A6glerne_Udstilling.jpg/1280px-RealM%C3%A6glerne_Udstilling.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "credit": "Jacob Ljørring",
+    "licence": "CC BY-SA 4.0",
+    "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:RealM%C3%A6glerne_Udstilling.jpg",
+    "legende": "Udstillingsvindue i RealMæglerne butik",
+    "source": "Wikimedia Commons"
+  },
+  "sources": [
+    {
+      "media": "Actual Immo",
+      "titre": "Une agence peut-elle mettre votre maison en ligne avant que vous ayez signé le mandat de vente ?",
+      "url": "https://www.actual-immo.fr/annonce-sans-mandat/"
+    }
+  ],
+  "modele": "groq/openai/gpt-oss-120b"
+}
