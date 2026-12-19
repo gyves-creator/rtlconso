@@ -1,0 +1,33 @@
+{
+  "slug": "arcep-preconise-hausse-tarifs-gros-fibre-couvrir-entretien",
+  "titre": "Arcep préconise une hausse des tarifs gros de la fibre pour couvrir l’entretien",
+  "chapeau": "L’Autorité de régulation des communications électroniques (Arcep) propose aux opérateurs de renégocier les prix d’accès aux réseaux publics de fibre là où les recettes ne couvrent pas les coûts d’entretien. Une méthode de calcul réseau par réseau, présentée le 18 décembre, définit les bases de ces éventuelles revalorisations.",
+  "corps": "## Méthode de calcul réseau par réseau\nL’Arcep a publié, le 18 décembre, des lignes directrices destinées aux contrats d’accès entre opérateurs. Elles prévoient que chaque réseau public de fibre soit évalué séparément, en tenant compte du rythme de construction de nouveaux logements et locaux professionnels, ainsi que des nouvelles estimations de fréquence des réparations et du temps de déplacement des techniciens. Le montant ainsi déterminé servira de référence pour d’éventuelles renégociations si les recettes actuelles ne permettent pas de financer l’entretien, qui comprend les contrôles préventifs dans les armoires de rue et la réparation de câbles endommagés.\n\n## Pourquoi une revalorisation est envisagée\nDans plusieurs territoires où les opérateurs privés ont peu investi, les collectivités ont créé des réseaux d’initiative publique (RIP). Les fournisseurs d’accès utilisent ces infrastructures pour leurs offres fibre et paient un tarif de gros fixé dans un contrat d’accès. Plusieurs collectivités et exploitants ont signalé à l’Arcep que les tarifs en vigueur ne couvrent plus les coûts d’entretien. Une hausse de ces tarifs était déjà à l’étude fin 2025. Les nouvelles lignes directrices abandonnent l’idée d’un coefficient unique et restent sans force contraignante.\n\n## Impact éventuel sur les abonnés\nLa publication des lignes directrices ne modifie pas immédiatement le prix des offres box. Si un contrat d’accès est renégocié, la hausse concernera d’abord le montant versé par le fournisseur à l’exploitant du réseau. La répercussion éventuelle sur les tarifs grand public dépendra des décisions commerciales de chaque opérateur. Les consommateurs devront donc surveiller l’évolution de leur facture fibre et, le cas échéant, comparer les offres ou contacter leur fournisseur pour obtenir des explications.\n\n## Que faire en tant qu’abonné\nEn cas d’augmentation du prix de l’abonnement, il est possible de saisir le médiateur des communications électroniques de l’opérateur ou de signaler le problème sur la plateforme SignalConso. Cette démarche permet d’obtenir des précisions sur les raisons de la hausse et d’éventuellement négocier un geste commercial.",
+  "mots_cles": [
+    "fibre",
+    "Arcep",
+    "tarifs gros",
+    "entretien réseau",
+    "RIP"
+  ],
+  "rubrique": "telecoms",
+  "publie_le": "2026-12-19T13:18:42+00:00",
+  "photo": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/14/Smartphone_ownership_in_2013.jpg/1280px-Smartphone_ownership_in_2013.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "credit": "Maps.interlude",
+    "licence": "CC BY 4.0",
+    "licence_url": "https://creativecommons.org/licenses/by/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Smartphone_ownership_in_2013.jpg",
+    "legende": "Countries where more than 50 percent of population owned a smartphone",
+    "source": "Wikimedia Commons",
+    "cle": "commons:File:Smartphone ownership in 2013.jpg"
+  },
+  "sources": [
+    {
+      "media": "alloforfait.fr",
+      "titre": "Fibre : l’Arcep recommande de relever certains tarifs de gros pour financer l’entretien des réseaux publics",
+      "url": "https://alloforfait.fr/actualites/156418-fibre-arcep-tarifs-de-gros-entretien-reseaux-publics.html"
+    }
+  ],
+  "modele": "groq/openai/gpt-oss-120b"
+}
