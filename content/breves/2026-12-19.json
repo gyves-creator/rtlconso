@@ -7,5 +7,32 @@
     "titres_sources": [
       "Fraudes bancaires, arnaques en lignes: Bruxelles veut mieux protéger les consommateurs"
     ]
+  },
+  {
+    "titre": "Morilles de Noël : précautions de l'Anses contre intoxications",
+    "texte": "L'Anses détaille les risques d'intoxication liés aux morilles à consommer à Noël et recommande des gestes d'hygiène avant la cuisson. Les consommateurs sont invités à suivre ces réflexes pour éviter tout problème sanitaire.",
+    "rubrique": "alimentation",
+    "publie_le": "2026-12-19T08:18:41+00:00",
+    "titres_sources": [
+      "Morilles à Noël : les précautions de l'Anses pour éviter les intoxications alimentaires"
+    ]
+  },
+  {
+    "titre": "Arcep propose de mieux rémunérer les kiosques à journaux",
+    "texte": "L'Arcep soumet un projet visant à augmenter les revenus des kiosques en favorisant la vente de presse, l'exposition des magazines et l'ouverture sept jours sur sept. La consultation publique reste ouverte jusqu'au 5 février 2027.",
+    "rubrique": "telecoms",
+    "publie_le": "2026-12-19T08:18:41+00:00",
+    "titres_sources": [
+      "Kiosques à journaux : ce que l’Arcep propose de mieux rémunérer"
+    ]
+  },
+  {
+    "titre": "Production agricole 2026 en baisse, prix en hausse selon l'Insee",
+    "texte": "L'Insee prévoit une réduction de 5,7 % du volume de production agricole en France pour 2026, tandis que les prix augmenteraient de 5,6 %. Ce décalage pourrait affecter les consommateurs l'année prochaine.",
+    "rubrique": "prix-pouvoir-achat",
+    "publie_le": "2026-12-19T08:18:41+00:00",
+    "titres_sources": [
+      "Récoltes en recul, prix en hausse, ce que prépare l’année 2026"
+    ]
   }
 ]
