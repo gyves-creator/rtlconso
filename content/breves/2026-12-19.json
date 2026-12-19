@@ -183,5 +183,24 @@
     "titres_sources": [
       "Carburants : jusqu’à 7 euros de plus pour un plein de 50 litres, voici ce qui attend les automobilistes en janvier 2027"
     ]
+  },
+  {
+    "titre": "Budget 2027 : mesures fiscales et retraites qui alourdiront dépenses",
+    "texte": "Le gouvernement a adopté le budget 2027, qui prévoit de nouvelles mesures sur les impôts, les retraites et les aides sociales. Ces dispositions devraient alourdir le pouvoir d’achat des ménages dès l’an prochain.",
+    "rubrique": "prix-pouvoir-achat",
+    "publie_le": "2026-12-19T17:48:42+00:00",
+    "titres_sources": [
+      "Budget 2027: impôts, aides, retraites... ces mesures qui vont lourdement peser sur votre portefeuille dès l'an prochain",
+      "Budgets 2027 adoptés : retraites, impôts, aides sociales… ces mesures qui vont peser sur votre pouvoir d'achat"
+    ]
+  },
+  {
+    "titre": "Bfor+ 3,50 % sur un an : fiscalité réduit le gain sur 10 000 €",
+    "texte": "Le produit d’épargne Bfor+ propose un rendement de 3,50 % pendant un an. Sur un placement de 10 000 €, la fiscalité diminue le bénéfice net, selon trois hypothèses de taux du Livret A et le coût d’un transfert.",
+    "rubrique": "banque-assurance",
+    "publie_le": "2026-12-19T17:48:42+00:00",
+    "titres_sources": [
+      "Bfor+ à 3,50 % pendant un an. Sur 10 000 €, faut-il déplacer l’argent du Livret A ?"
+    ]
   }
 ]
