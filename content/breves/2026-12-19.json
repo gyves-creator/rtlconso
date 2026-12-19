@@ -101,5 +101,23 @@
     "titres_sources": [
       "Minceur : pourquoi commencer un régime express au mois de janvier n'est pas forcément une bonne idée, selon l'Anses"
     ]
+  },
+  {
+    "titre": "Rappel de consommation : noix de cajou à ne pas consommer",
+    "texte": "AlloDocteurs a lancé un rappel de consommation concernant des noix de cajou, qui ne doivent plus être consommées. Les produits concernés sont retirés du marché.",
+    "rubrique": "rappels-produits",
+    "publie_le": "2026-12-19T11:18:37+00:00",
+    "titres_sources": [
+      "Rappel conso : ne consommez pas ces noix de cajou"
+    ]
+  },
+  {
+    "titre": "Rachat de SFR signé, forfaits et box restent inchangés",
+    "texte": "Bouygues Telecom, Free et Orange ont signé le rachat de SFR, maintenant les forfaits et les box restent identiques. L'emploi de 8 000 salariés du groupe est garanti pendant 24 mois.",
+    "rubrique": "telecoms",
+    "publie_le": "2026-12-19T11:18:37+00:00",
+    "titres_sources": [
+      "Le rachat de SFR est signé et vos forfaits ne changent pas pour l'instant"
+    ]
   }
 ]
