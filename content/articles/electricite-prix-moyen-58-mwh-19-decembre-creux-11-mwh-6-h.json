@@ -1,0 +1,32 @@
+{
+  "slug": "electricite-prix-moyen-58-mwh-19-decembre-creux-11-mwh-6-h",
+  "titre": "Électricité : prix moyen 58 €/MWh le 19 décembre, creux à 11 €/MWh à 6 h",
+  "chapeau": "Le 19 décembre 2026, le prix de gros de l’électricité a atteint en moyenne 58 €/MWh, le niveau le plus bas du mois. La cotation a varié de 11 €/MWh à 6 h du matin à 110 €/MWh à 16 h, d’après les données d’EPEX SPOT.",
+  "corps": "## Prix moyen du jour, le plus bas du mois\nLe marché day‑ahead français a affiché un prix moyen de 58 €/MWh le samedi 19 décembre, soit la valeur la plus basse enregistrée depuis le début du mois. Ce chiffre correspond au prix de gros, hors taxes, avant l’ajout des coûts d’acheminement et des taxes sur la facture finale.\n\n## Variations horaires marquées\nAu petit matin, le tarif a chuté à 11 €/MWh à 6 h, alors que l’après‑midi a connu un pic de 110 €/MWh à 16 h. Ces fluctuations reflètent la combinaison du mix de production (nucléaire, solaire, éolien, etc.) et des échanges nets avec les pays voisins, tels que publiés par RTE via la plateforme éCO2mix.\n\n## Que peuvent faire les consommateurs ?\nCes écarts de prix incitent les usagers à adapter leurs usages aux créneaux les moins chers. Programmer le chauffage, le chauffe‑eau ou la recharge d’un véhicule électrique pendant les heures où le prix spot est le plus bas peut réduire la facture d’énergie, dès lors que le contrat d’abonnement le permet. En cas de doute, le service client du fournisseur d’électricité peut préciser la part du prix spot dans le tarif final.\n\nLes données, actualisées le 18 décembre à 13 h 03, proviennent d’EPEX SPOT SE, l’opérateur de la bourse européenne de l’électricité, et sont soumises à ses conditions d’utilisation. Elles sont complétées par les mesures de production horaire de RTE, disponibles en open data.",
+  "mots_cles": [
+    "prix de l'électricité",
+    "spot day‑ahead",
+    "variations horaires",
+    "consommation énergétique"
+  ],
+  "rubrique": "energie",
+  "publie_le": "2026-12-19T06:18:49+00:00",
+  "photo": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b8/Timeline_Stromm%C3%A4rkte_EPEX_SPOT.png/1280px-Timeline_Stromm%C3%A4rkte_EPEX_SPOT.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "credit": "Jonathan.fasel",
+    "licence": "CC BY-SA 4.0",
+    "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Timeline_Stromm%C3%A4rkte_EPEX_SPOT.png",
+    "legende": "Timeline der von EPEX SPOT betriebenen Strommärkte",
+    "source": "Wikimedia Commons",
+    "cle": "commons:File:Timeline Strommärkte EPEX SPOT.png"
+  },
+  "sources": [
+    {
+      "media": "Selectra",
+      "titre": "Prix de l'électricité ce 19 décembre : la journée la plus basse de décembre, les heures à viser",
+      "url": "https://selectra.info/energie/actualites/prix-electricite/2026-12-19"
+    }
+  ],
+  "modele": "groq/openai/gpt-oss-120b"
+}

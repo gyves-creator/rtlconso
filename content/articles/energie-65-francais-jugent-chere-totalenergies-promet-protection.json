@@ -1,0 +1,33 @@
+{
+  "slug": "energie-65-francais-jugent-chere-totalenergies-promet-protection",
+  "titre": "Énergie : 65 % des Français la jugent chère, TotalEnergies promet protection du pouvoir d’achat",
+  "chapeau": "Une enquête Ipsos pour TotalEnergies montre que la facture énergétique reste la principale préoccupation des Français. Face à ce constat, le groupe détaille ses mesures de plafonnement des carburants et ses investissements dans les énergies bas carbone.",
+  "corps": "## 65 % des Français associent l’énergie au mot « cher »\nSelon l'Observatoire Ipsos bva réalisé pour TotalEnergies auprès de 12 000 particuliers, 65 % des répondants qualifient l’énergie de « chère ». Le prix figure parmi les trois principales préoccupations pour 35 % des Français, avec un pic de 42 % en zone rurale. Parmi les professionnels, 61 % des dirigeants de PME, artisans et commerçants placent leurs dépenses énergétiques en tête de leurs priorités.\n\n## TotalEnergies mise sur le plafonnement des carburants et le soutien aux professionnels\nLe groupe indique protéger le pouvoir d’achat via le plafonnement des prix des carburants et des dispositifs dédiés aux entreprises. Isabelle Patrier, directrice France de TotalEnergies, a déclaré : « Notre rôle est d'assurer la sécurité de l'approvisionnement pour répondre aux besoins d'énergie d'aujourd'hui ». Elle ajoute que l’entreprise investit dans l’électricité bas carbone et les biocarburants.\n\n## Transition énergétique : attentes et ambitions\n68 % des Français considèrent l’indépendance énergétique prioritaire. 79 % estiment que produire de l’énergie en France renforce cette indépendance, tandis que 73 % pensent que les énergies renouvelables peuvent limiter la hausse des factures d’électricité. Pour répondre, TotalEnergies exploite plus de 400 sites de production d’électricité renouvelable, avec une capacité installée supérieure à 2 GW, le plaçant parmi les trois premiers producteurs du pays.\n\n## Vers une transition progressive d’ici 2040\nÀ l’horizon 2040, 58 % des Français privilégient une transition progressive, contre 24 % qui souhaitent une accélération. Près de huit Français sur dix souhaitent agir davantage, mais seuls 15 % se disent capables financièrement. Le prix d’achat reste le principal frein à la mobilité électrique (54 %), suivi de l’autonomie (42 %). TotalEnergies répond en transformant son réseau de 3 300 stations-service et en développant des bornes de recharge haute puissance, notamment sur autoroute, ainsi qu’en convertissant deux raffineries en bioraffineries produisant biodiesel et carburants d’aviation durables.",
+  "mots_cles": [
+    "énergie",
+    "pouvoir d’achat",
+    "transition",
+    "TotalEnergies",
+    "prix"
+  ],
+  "rubrique": "prix-pouvoir-achat",
+  "publie_le": "2026-12-19T06:18:59+00:00",
+  "photo": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/71/Mathieu_Burgaudeau_during_time_trial_training_of_Itzulia_Basque_Country_race_-_stage_1.jpg/1280px-Mathieu_Burgaudeau_during_time_trial_training_of_Itzulia_Basque_Country_race_-_stage_1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "credit": "Hugo LUC",
+    "licence": "CC BY-SA 4.0",
+    "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Mathieu_Burgaudeau_during_time_trial_training_of_Itzulia_Basque_Country_race_-_stage_1.jpg",
+    "legende": "Mathieu Burgaudeau during time trial of Itzulia Basque Country race 2024",
+    "source": "Wikimedia Commons",
+    "cle": "commons:File:Mathieu Burgaudeau during time trial training of Itzulia Basque Country race - stage 1.jpg"
+  },
+  "sources": [
+    {
+      "media": "RMC",
+      "titre": "Énergie : entre pouvoir d'achat et transition, ce que les Français attendent vraiment",
+      "url": "https://rmc.bfmtv.com/conso/conseils-d-achat/bons-plans/energie-entre-pouvoir-d-achat-et-transition-ce-que-les-francais-attendent-vraiment_AB-202612180582.html"
+    }
+  ],
+  "modele": "groq/openai/gpt-oss-120b"
+}
