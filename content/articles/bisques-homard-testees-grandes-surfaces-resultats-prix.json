@@ -1,0 +1,33 @@
+{
+  "slug": "bisques-homard-testees-grandes-surfaces-resultats-prix",
+  "titre": "Bisques de homard testées dans les grandes surfaces : résultats et prix",
+  "chapeau": "Une série de tests consommateurs a comparé les bisques de homard proposées par six enseignes de supermarchés. Le rapport qualité‑prix varie fortement d’une marque distributeur à l’autre.",
+  "corps": "## Comparatif des critères d’évaluation\nLes évaluations portent sur quatre axes : packaging, produit, valeur nutritionnelle et lisibilité de l’étiquette, chacun noté sur 2,5 points, plus 5 points pour le goût et le rapport qualité‑prix, pour un total de vingt points. Le Nutri‑Score attribué est B pour la bisque de Delhaize et C pour les autres enseignes.\n\nLe packaging se distingue par la simplicité de l’étiquette d’Intermarché, jugée artisanale, tandis que Delhaize et Colruyt offrent une présentation plus travaillée. Lidl présente un fini moins soigné. En termes de lisibilité, Aldi et Lidl obtiennent les meilleures notes, alors que l’étiquette d’Intermarché apparaît très petite et difficile à lire.\n\nSur le plan gustatif, la bisque de Colruyt se démarque par un équilibre entre épices et salinité, ainsi que la présence de petits morceaux de poisson. La version d’Intermarché est jugée légèrement trop salée, celle de Lidl manque de saveur, et celle d’Aldi semble diluée par excès d’eau. Le produit de Delhaize, malgré une odeur agréable, manque de texture et de morceaux, ce qui affecte la perception du goût.\n\n## Prix au litre selon les enseignes\nLes prix affichés pour un récipient de 900 ml sont les suivants : Delhaize 4,69 €, Intermarché 4,49 €, Colruyt 3,79 €, Aldi et Lidl 3,99 € chacun. Le rapport qualité‑prix, noté sur cinq points, favorise clairement Colruyt, qui combine un prix bas et une appréciation gustative supérieure.\n\n## Synthèse des performances\nEn combinant les notes de chaque critère, Colruyt obtient la meilleure note globale, suivi de près par Delhaize et Intermarché. Lidl et Aldi se situent en dessous, notamment en raison de la faible intensité gustative et de la présentation moins aboutie. Les consommateurs cherchant un bon compromis entre prix, goût et qualité nutritionnelle trouveront donc leur meilleur choix chez Colruyt.",
+  "mots_cles": [
+    "bisque homard",
+    "test consommateur",
+    "supermarchés",
+    "rapport qualité‑prix",
+    "nutri‑score"
+  ],
+  "rubrique": "rappels-produits",
+  "publie_le": "2026-12-20T13:18:52+00:00",
+  "photo": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/7/72/Lidl_supermarket_Halifax_Road%2C_Shelf_-_geograph.org.uk_-_1775157.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "credit": "Steve F",
+    "licence": "CC BY-SA 2.0",
+    "licence_url": "https://creativecommons.org/licenses/by-sa/2.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Lidl_supermarket_Halifax_Road,_Shelf_-_geograph.org.uk_-_1775157.jpg",
+    "legende": "Lidl supermarket Halifax Road, Shelf",
+    "source": "Wikimedia Commons",
+    "cle": "commons:File:Lidl supermarket Halifax Road, Shelf - geograph.org.uk - 1775157.jpg"
+  },
+  "sources": [
+    {
+      "media": "DH Les Sports+",
+      "titre": "On a franchement été séduit par un produit, reste à découvrir lequel.",
+      "url": "https://www.dhnet.be/conso/consommation/2026/12/20/le-grand-test-des-marques-en-mode-fetes-pour-les-bisques-de-homard-une-bonne-surprise-digne-de-certains-restos-mais-comparatif-TSFOLKVANBEBRPN54UIVDXXD2E/"
+    }
+  ],
+  "modele": "groq/openai/gpt-oss-120b"
+}

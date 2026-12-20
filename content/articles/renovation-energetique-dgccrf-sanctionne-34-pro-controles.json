@@ -1,0 +1,33 @@
+{
+  "slug": "renovation-energetique-dgccrf-sanctionne-34-pro-controles",
+  "titre": "Rénovation énergétique : la DGCCRF sanctionne 34 % des pro controlés",
+  "chapeau": "Plus d'un tiers des professionnels de la rénovation énergétique contrôlés en 2025 présentaient des manquements graves, selon la DGCCRF. Démarchage illicite, faux labels et promesses d'aides trompeuses sont les principales cibles des sanctions.",
+  "corps": "## Des contrôles ciblés sur les zones à risque\n\nL'administration a examiné plus de 1 000 acteurs du secteur en 2025, incluant entreprises de bâtiment, démarcheurs et intermédiaires en crédit. Sur cet échantillon, 34 % présentaient des manquements graves. Ce chiffre ne reflète pas la totalité du marché, les contrôles ayant été prioritairement dirigés vers les situations signalées comme à risque. Pour répondre à ces irrégularités, la DGCCRF a prononcé 172 injonctions de mise en conformité et plus de 70 amendes administratives, principalement liées au démarchage téléphonique illicite. Par ailleurs, près de 130 procès-verbaux pénaux ont été dressés pour pratiques commerciales trompeuses.\n\n## Les pièges classiques du démarchage\n\nLes schémas frauduleux débutent souvent par un appel téléphonique ou via des simulateurs d'aides en ligne. Ces derniers peuvent servir à collecter des coordonnées, ensuite revendues à des sociétés de démarchage. Or, le démarchage téléphonique est interdit dans ce secteur : tout appel spontané se présentant comme un partenaire de l'État doit éveiller la méfiance. Les enquêteurs ont également constaté l'utilisation sans autorisation de logos tels que RGE, Qualibat ou QualiPV, ainsi que des promesses exagérées d'économies. D'autres pratiques récurrentes incluent la présentation d'un montant d'aide comme garanti, la menace de pénalités fictives ou des offres limitées dans le temps. Des contrats incomplets, l'absence de formulaire de rétractation et l'encaissement d'acomptes trop précoces complètent ce tableau des risques.\n\n## Les réflexes à adopter avant de signer\n\nLe risque principal pour le particulier est de payer des travaux inefficaces ou de souscrire un crédit alors que l'aide publique est finalement refusée. Pour se protéger, il est conseillé de ne verser aucun montant sous la pression d'un commercial. Avant d'engager des travaux, demandez l'avis d'un conseiller France Rénov' et signalez toute pratique suspecte sur la plateforme SignalConso. Si un crédit est lié au chantier, contactez rapidement le prêteur et conservez la preuve de vos démarches. Pour un contrat déjà signé, les règles de rétractation varient selon le lieu et les circonstances de la vente ; vérifiez votre situation précise auprès d'un professionnel ou d'une association de consommateurs.",
+  "mots_cles": [
+    "rénovation énergétique",
+    "DGCCRF",
+    "démarchage",
+    "fraude",
+    "SignalConso"
+  ],
+  "rubrique": "arnaques-litiges",
+  "publie_le": "2026-12-20T13:18:55+00:00",
+  "photo": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3f/Haussmann_BNF_Gallica.jpg/1280px-Haussmann_BNF_Gallica.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "credit": "Unknown Unknown . Upload, stitch and restoration by Jebulon",
+    "licence": "Public domain",
+    "licence_url": "",
+    "page": "https://commons.wikimedia.org/wiki/File:Haussmann_BNF_Gallica.jpg",
+    "legende": "Baron Georges-Eugène Haussmann (1809-1891), Prefect of Paris, urbanist of the Napoleon III's Paris.",
+    "source": "Wikimedia Commons",
+    "cle": "commons:File:Haussmann BNF Gallica.jpg"
+  },
+  "sources": [
+    {
+      "media": "En cause",
+      "titre": "Rénovation énergétique : les réflexes face aux fraudes les plus courantes",
+      "url": "https://encause.fr/renovation-energetique-fraudes-controles-reflexes/"
+    }
+  ],
+  "modele": "groq-qwen/qwen/qwen3.8-27b"
+}
