@@ -29,5 +29,24 @@
     "titres_sources": [
       "Nouveautés ticket-resto, double hausse de taux pour le Livret A ? Les 5 infos argent de la semaine"
     ]
+  },
+  {
+    "titre": "Google prévoit un blocage d’appels par préfixe dans Android 18",
+    "texte": "Google prévoit d’intégrer dans Android 18 une fonction qui bloque les appels selon leur préfixe, offrant ainsi une protection contre le démarchage téléphonique. Cette nouveauté devrait être disponible dès les prochains mois.",
+    "rubrique": "telecoms",
+    "publie_le": "2026-12-20T09:18:42+00:00",
+    "titres_sources": [
+      "Démarchage téléphonique : Google prépare dans Android 18 un blocage des appels par préfixe, voici quand votre téléphone Android pourrait l'avoir",
+      "Démarchage téléphonique : Google prépare dans Android 18 un blocage des appels par préfixe, voici quand votre téléphone Android pourrait l'avoir"
+    ]
+  },
+  {
+    "titre": "Énergie : mesures pour réduire la facture de chauffage",
+    "texte": "Face à la hausse des tarifs d’électricité et de gaz, les ménages sont incités à appliquer des gestes simples pour limiter la consommation de chauffage avant l’hiver. Baisser le thermostat, renforcer l’isolation et surveiller les dépenses sont parmi les recommandations.",
+    "rubrique": "energie",
+    "publie_le": "2026-12-20T09:18:42+00:00",
+    "titres_sources": [
+      "Chauffer votre habitation malgré les prix élevés de l'énergie: voici les mesures à prendre pour réduire votre facture"
+    ]
   }
 ]
