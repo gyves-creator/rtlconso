@@ -148,5 +148,33 @@
     "titres_sources": [
       "Panneaux solaires : pourquoi plus de 150.000 propriétaires vont perdre de l'argent en 2027"
     ]
+  },
+  {
+    "titre": "Inflation italienne en repli à 5,4 % en novembre",
+    "texte": "L'inflation en Italie devrait ralentir à 5,4 % en novembre, portée par la baisse des services et de l'alimentation transformée. Cette détente survient malgré la persistance d'une forte hausse des prix de l'énergie.",
+    "rubrique": "prix-pouvoir-achat",
+    "publie_le": "2026-12-20T16:22:16+00:00",
+    "titres_sources": [
+      "Italie : l’inflation ralentit en novembre, malgré la nouvelle flambée des prix de l’énergie",
+      "Italie : l’inflation ralentit en novembre, malgré la nouvelle flambée des prix de l’énergie"
+    ]
+  },
+  {
+    "titre": "Hausse du prix de l'eau en Wallonie et Bruxelles",
+    "texte": "Les ménages de Wallonie et de Bruxelles devraient voir leur facture d'eau augmenter dès janvier 2027. Cette hausse serait principalement liée à la révision du coût-vérité à l'assainissement.",
+    "rubrique": "prix-pouvoir-achat",
+    "publie_le": "2026-12-20T16:22:16+00:00",
+    "titres_sources": [
+      "Le prix de l’eau augmente dès janvier en Wallonie et à Bruxelles: voici combien cela va vous couter en plus"
+    ]
+  },
+  {
+    "titre": "Baisse de la TVA carburants : un effet limité ?",
+    "texte": "Une réduction de la TVA sur les carburants pourrait offrir une économie de dix euros par plein aux automobilistes. Toutefois, cette mesure risquerait d'accroître le déficit public ainsi que les émissions de CO2.",
+    "rubrique": "prix-pouvoir-achat",
+    "publie_le": "2026-12-20T16:22:16+00:00",
+    "titres_sources": [
+      "Une baisse de taxe à la pompe peut-elle vraiment protéger les automobilistes face à la flambée des prix ?"
+    ]
   }
 ]
