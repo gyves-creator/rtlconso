@@ -203,5 +203,24 @@
     "titres_sources": [
       "Hypothèque ou caution : le détail des taxes et frais que l'État et le notaire prélèvent sur la garantie d'un prêt de 200 000 €"
     ]
+  },
+  {
+    "titre": "Noël : le commerce de proximité parisien inquiet",
+    "texte": "À Paris et en Île-de-France, les commerçants de proximité s'alarment des conséquences de l'inflation et des manifestations sur leurs ventes de fin d'année. Ce contexte économique difficile découragerait les consommateurs dans leurs achats de Noël.",
+    "rubrique": "prix-pouvoir-achat",
+    "publie_le": "2026-12-20T18:18:49+00:00",
+    "titres_sources": [
+      "Crise du pouvoir d'achat, inflations, manifestations : quelles conséquences pour le commerce de proximité à Paris et en Ile-de-France à l'approche de Noël ?",
+      "Crise du pouvoir d'achat, inflations, manifestations : quelles conséquences pour le commerce de proximité à Paris et en Ile-de-France à l'approche de Noël ?"
+    ]
+  },
+  {
+    "titre": "Leboncoin : une vendeuse de voiture victime d'une arnaque",
+    "texte": "Une femme a été escroquée lors de la vente de son véhicule à un particulier via la plateforme Leboncoin. L'acheteur lui aurait présenté des chèques de banque volés pour finaliser la transaction.",
+    "rubrique": "arnaques-litiges",
+    "publie_le": "2026-12-20T18:18:49+00:00",
+    "titres_sources": [
+      "Vente de voitures sur Leboncoin : attention à cette arnaque aux chèques de banque volés"
+    ]
   }
 ]
