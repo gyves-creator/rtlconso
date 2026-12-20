@@ -1,0 +1,33 @@
+{
+  "slug": "fin-anticipee-155-000-contrats-solaires-etat-economise-1-milliard",
+  "titre": "Fin anticipée de 155 000 contrats solaires, l’État économise 1 milliard",
+  "chapeau": "Le budget 2027, adopté le 18 décembre, prévoit la résiliation anticipée de plus de 155 000 contrats de rachat d’électricité photovoltaïque signés entre 2006 et 2010. Cette mesure devrait permettre à l’État d’économiser un peu plus d’un milliard d’euros.",
+  "corps": "## Plus de 155 000 contrats de rachat concernés\nLe texte budgétaire 2027 prévoit la fin anticipée d’environ 220 000 contrats de rachat d’électricité solaire, dont plus de 155 000 appartiennent à des particuliers. Ces accords, conclus entre 2006 et 2010, garantissaient aux ménages un tarif de rachat fixé pendant vingt ans, leur assurant en moyenne 1 200 € de revenu annuel.\n\n## Économies attendues pour l’État\nLe même budget, qui vise à réaliser 47 milliards d’euros d’économies nouvelles pour atteindre un déficit public de 5 % du PIB, indique que la résiliation de ces contrats devrait générer « un peu plus d’un milliard d’euros » d’économies. Le ministre de l’Économie, Roland Lescure, a justifié la mesure en précisant que les contrats étaient « excessivement rémunérateurs ».\n\n## Réactions du secteur solaire\nFloriane de Brabandère, présidente de la Fédération nationale de l’énergie solaire, a dénoncé la décision comme un « coup de rabot » pour les particuliers qui ont investi plusieurs milliers d’euros dans leurs installations. Elle rappelle que le dispositif avait permis le développement massif du photovoltaïque en France.\n\n## Ce que les propriétaires concernés doivent vérifier\nLes foyers concernés sont invités à relire leurs contrats de rachat et à prendre contact avec leur fournisseur d’électricité pour connaître les modalités de résiliation. En cas de litige, ils peuvent se tourner vers le médiateur de l’énergie ou signaler la situation sur la plateforme SignalConso.",
+  "mots_cles": [
+    "panneaux solaires",
+    "contrats de rachat",
+    "budget 2027",
+    "économies d’État",
+    "EDF"
+  ],
+  "rubrique": "energie",
+  "publie_le": "2026-12-20T17:18:40+00:00",
+  "photo": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1b/B%C3%A2timent_%22Colbert%22_du_minist%C3%A8re_de_l%27%C3%89conomie%2C_des_Finances_et_de_la_Relance_01.jpg/1280px-B%C3%A2timent_%22Colbert%22_du_minist%C3%A8re_de_l%27%C3%89conomie%2C_des_Finances_et_de_la_Relance_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "credit": "SailEOuiAla",
+    "licence": "CC BY-SA 4.0",
+    "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:B%C3%A2timent_%22Colbert%22_du_minist%C3%A8re_de_l%27%C3%89conomie,_des_Finances_et_de_la_Relance_01.jpg",
+    "legende": "Bâtiment \"Colbert\" du ministère de l'Économie, des Finances et de la Relance",
+    "source": "Wikimedia Commons",
+    "cle": "commons:File:Bâtiment \"Colbert\" du ministère de l'Économie, des Finances et de la Relance 01.jpg"
+  },
+  "sources": [
+    {
+      "media": "CNEWS",
+      "titre": "Panneaux solaires : pourquoi plus de 150.000 propriétaires vont perdre de l'argent en 2027",
+      "url": "https://www.cnews.fr/france/2026-12-20/panneaux-solaires-pourquoi-plus-de-150000-proprietaires-vont-perdre-de-largent-en"
+    }
+  ],
+  "modele": "groq/openai/gpt-oss-120b"
+}
