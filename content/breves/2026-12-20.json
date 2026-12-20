@@ -121,5 +121,23 @@
     "titres_sources": [
       "Rachat de SFR : l’accord est signé, voici ce qui attend les abonnés SFR et RED"
     ]
+  },
+  {
+    "titre": "Coût du data mobile hors UE dans 4 stations suisses des Portes du Soleil",
+    "texte": "Il semblerait que les stations suisses des Portes du Soleil facturent jusqu'à 190 € le gigaoctet pour l'Internet mobile hors Union européenne. Quatre des douze stations de ce domaine sont situées en Suisse.",
+    "rubrique": "telecoms",
+    "publie_le": "2026-12-20T13:48:46+00:00",
+    "titres_sources": [
+      "Ces pistes de ski en partie suisses qui font exploser le forfait mobile à cause d'une consommation internet hors de l'UE"
+    ]
+  },
+  {
+    "titre": "Escroquerie de loterie de Noël 2026 via WhatsApp et comptes piratés",
+    "texte": "Il semblerait que des fraudeurs utilisent WhatsApp pour proposer des billets de la loterie de Noël 2026 via un ami qui les partage, en combinant des comptes piratés. Cette technique, qualifiée de « participation fantôme », vise à soutirer de l'argent aux victimes.",
+    "rubrique": "arnaques-litiges",
+    "publie_le": "2026-12-20T13:48:46+00:00",
+    "titres_sources": [
+      "Escroqueries liées à la loterie de Noël 2026 : la fraude arrive désormais via WhatsApp, par l’intermédiaire d’un ami qui « partage » le billet"
+    ]
   }
 ]
