@@ -1,0 +1,32 @@
+{
+  "slug": "carburants-jusqu-7-plein-50-janvier-2027",
+  "titre": "Carburants : jusqu’à 7 € de plus pour un plein de 50 L en janvier 2027",
+  "chapeau": "Les prix du diesel et du SP95‑E10 pourraient augmenter de 12 à 14 centimes le litre en janvier 2027, ce qui représente jusqu’à 7 € supplémentaires pour un réservoir de 50 L. Cette hausse s’explique par la fin du dispositif d’injection de stocks stratégiques, alors que la fiscalité reste inchangée.",
+  "corps": "## Jusqu’à 7 € supplémentaires pour un plein de 50 L\r\nEn janvier 2027, le prix du gazole devrait grimper de 12 à 14 centimes par litre, selon les estimations publiées. Pour un plein de 50 litres, cela équivaut à une dépense additionnelle pouvant atteindre 7 €. Le même phénomène devrait toucher le SP95‑E10, dont la hausse est attendue dans les mêmes proportions.\r\n\r\n## Fiscalité inchangée au 1er janvier 2027\r\nAucun nouveau prélèvement n’est prévu à la date du 1er janvier 2027. L’accise sur le gazole reste fixée à 60,75 € par hectolitre, celle sur le SP95‑E10 à 67,02 € par hectolitre, et la TVA demeure à 20 %. Le dispositif européen d’allocation du carbone (ETS2), qui intègre les émissions du transport routier, n’entrera en vigueur qu’au 1er janvier 2028, excluant ainsi toute hausse fiscale liée à la taxe carbone pour 2027.\r\n\r\n## Retour à la tarification du marché après la fin du « coup de pouce »\r\nL’été 2026 a vu le gouvernement puiser 10 millions de barils de réserves stratégiques, principalement du diesel, pour soutenir les prix à la pompe. Cette injection exceptionnelle a permis une baisse temporaire des tarifs. Dès que ces volumes seront épuisés, les distributeurs devront se réapprovisionner aux prix du marché international, d’où la prévision de hausse décrite ci‑dessus.\r\n\r\n## Prime carburant : un dispositif à suivre\r\nPour atténuer l’impact sur les ménages, le gouvernement envisage de prolonger en 2027 la prime carburant versée par les employeurs pour les déplacements domicile‑travail. Le plafond d’exonération fiscale et sociale resterait fixé à 1 000 € par salarié et par an. Les salariés concernés sont invités à se rapprocher de leur service des ressources humaines afin de vérifier l’éligibilité et les modalités de mise en œuvre.",
+  "mots_cles": [
+    "carburant",
+    "prix",
+    "taxe",
+    "prime carburant",
+    "stocks stratégiques"
+  ],
+  "rubrique": "prix-pouvoir-achat",
+  "publie_le": "2026-12-20T06:21:06+00:00",
+  "photo": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/61/H%C3%B4tel_de_Roquelaure_-_petit_salon_bleu_2.JPG/1280px-H%C3%B4tel_de_Roquelaure_-_petit_salon_bleu_2.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "credit": "Chatsam",
+    "licence": "CC BY-SA 4.0",
+    "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:H%C3%B4tel_de_Roquelaure_-_petit_salon_bleu_2.JPG",
+    "legende": "Hôtel de Roquelaure",
+    "source": "Wikimedia Commons"
+  },
+  "sources": [
+    {
+      "media": "Melty",
+      "titre": "Carburants : jusqu’à 7 euros de plus pour un plein de 50 litres, voici ce qui attend les automobilistes en janvier 2027",
+      "url": "https://www.melty.fr/societe/carburants-jusqua-7-euros-de-plus-pour-un-plein-de-50-litres-voici-ce-qui-attend-les-automobilistes-en-janvier-2027-2370498.html"
+    }
+  ],
+  "modele": "groq/openai/gpt-oss-120b"
+}
