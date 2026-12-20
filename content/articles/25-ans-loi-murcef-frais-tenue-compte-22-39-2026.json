@@ -1,0 +1,33 @@
+{
+  "slug": "25-ans-loi-murcef-frais-tenue-compte-22-39-2026",
+  "titre": "25 ans de loi MURCEF : frais de tenue de compte à 22,39 € en 2026",
+  "chapeau": "La loi MURCEF, adoptée le 11 décembre 2001, a instauré le contrat de compte écrit, le médiateur bancaire gratuit et l’interdiction des ventes liées. Vingt‑cinq ans plus tard, le coût moyen annuel de la tenue de compte s’élève à 22,39 €, soit une hausse de 3,71 % en un an, tandis que les quatre obligations restent en vigueur.",
+  "corps": "## Coût moyen de la tenue de compte en 2026\nEn 2026, la moyenne des frais de tenue de compte s’établit à **22,39 € par an**, selon les données publiées. Cette augmentation représente **3,71 %** par rapport à l’année précédente, malgré le plafonnement des frais de rejet de chèques à 50 € ou moins prévu par la loi MURCEF.\n\n## Évolution des frais bancaires selon l’Observatoire des tarifs\nLe rapport de l’Observatoire des tarifs bancaires, publié le 30 juin 2026, porte sur 102 établissements, soit 99 % du marché. Il indique une hausse de **2,7 %** des prix des services bancaires entre février 2025 et février 2026, alors que l’inflation s’établit à **0,9 %**. Sur dix ans, les services bancaires ont progressé de **17,4 %**, contre **22,1 %** pour l’ensemble des prix.\n\nParmi les établissements étudiés, **57** n’ont pas modifié leurs frais de tenue de compte, tandis que **45** les ont augmentés, les hausses variant de **0,40 € à 9,60 €** par an.\n\n## Obligations issues de la loi MURCEF\nLa loi MURCEF (modernisation de l’économie, du financement et de la consommation) a intégré la relation bancaire dans le droit de la consommation. Elle impose :\n- Un **contrat de compte écrit** obligatoire pour tout compte ouvert à compter du 12 décembre 2002, et pour les comptes déjà existants dès le 1 janvier 2003.\n- Un **préavis de trois mois** avant toute modification tarifaire, suivi d’un délai de deux mois pour contester ; l’absence de contestation vaut acceptation.\n- La **mise à disposition d’un médiateur bancaire gratuit**, permettant d’obtenir un arbitrage sans frais.\n- L’**interdiction des ventes liées** entre produits bancaires.\n\nCes quatre engagements restent en vigueur en 2026, même si les frais continuent de grimper.\n\n## Comment réagir face à une hausse tarifaire\nLe client peut :\n1. Vérifier la convention de compte reçue lors de l’ouverture du compte.\n2. Contester la modification dans le délai de deux mois suivant la notification écrite de la banque.\n3. Faire appel au médiateur bancaire gratuit si la contestation n’aboutit pas.\n\nCes démarches sont les outils les plus directs pour contester une hausse ou changer d’établissement bancaire.",
+  "mots_cles": [
+    "MURCEF",
+    "frais bancaires",
+    "médiateur bancaire",
+    "convention de compte",
+    "hausse tarifaire"
+  ],
+  "rubrique": "banque-assurance",
+  "publie_le": "2026-12-20T06:48:52+00:00",
+  "photo": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/da/Bank_of_Montreal_first_branch.jpg/1280px-Bank_of_Montreal_first_branch.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "credit": "Hanno_S.",
+    "licence": "Public domain",
+    "licence_url": "",
+    "page": "https://commons.wikimedia.org/wiki/File:Bank_of_Montreal_first_branch.jpg",
+    "legende": "First Building of the Bank of Montreal - sorry about the typo in the filename :-S",
+    "source": "Wikimedia Commons",
+    "cle": "commons:File:Bank of Montreal first branch.jpg"
+  },
+  "sources": [
+    {
+      "media": "JeChange",
+      "titre": "Il y a 25 ans, la loi MURCEF créait le médiateur bancaire et interdisait les ventes liées : bilan de quatre promesses",
+      "url": "https://www.jechange.fr/banques/news/loi-murcef-25-ans-mediateur-bancaire-ventes-liees-bilan"
+    }
+  ],
+  "modele": "groq/openai/gpt-oss-120b"
+}
