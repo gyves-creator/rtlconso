@@ -57,5 +57,23 @@
     "titres_sources": [
       "Placées en actions, 100 € d'étrennes par an jusqu'à la majorité valent 3 fois plus que sur un Livret A"
     ]
+  },
+  {
+    "titre": "Free lance le forfait Free Max, illimité 5G en France et à l'étranger",
+    "texte": "Free propose le nouveau forfait Free Max, qui offre une connexion 5G/5G+ illimitée en France et à l’étranger. Un tarif préférentiel est réservé aux abonnés Freebox.",
+    "rubrique": "telecoms",
+    "publie_le": "2026-12-20T10:48:39+00:00",
+    "titres_sources": [
+      "Forfait Free Max : l’illimité sans compromis en France comme à l’étranger, avec tarif spécial Freebox"
+    ]
+  },
+  {
+    "titre": "Now Playing intègre Android 18 pour bloquer les appels sur Pixel",
+    "texte": "Now Playing va proposer une nouveauté sur les smartphones Google Pixel, intégrant Android 18. Cette mise à jour devrait faciliter le blocage des appels indésirables.",
+    "rubrique": "telecoms",
+    "publie_le": "2026-12-20T10:48:39+00:00",
+    "titres_sources": [
+      "Now Playing prépare une nouveauté sur les Pixel, Android 18 pourrait mieux bloquer les appels indésirables, c’est le récap’ de la semaine"
+    ]
   }
 ]
