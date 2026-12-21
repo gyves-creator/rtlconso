@@ -160,5 +160,23 @@
     "titres_sources": [
       "Taux du Livret A de février : avant le 15 janvier, tout chiffre annoncé n'est qu'une hypothèse"
     ]
+  },
+  {
+    "titre": "Gaz bon marché, électricité chère en Belgique",
+    "texte": "En Belgique, le gaz naturel serait parmi les moins chers d’Europe. En revanche, le prix de l’électricité y serait bien plus élevé que celui observé en Allemagne, en France et aux Pays‑Bas.",
+    "rubrique": "energie",
+    "publie_le": "2026-12-21T12:18:42+00:00",
+    "titres_sources": [
+      "Les Belges payent peu pour le gaz mais beaucoup pour l'électricité"
+    ]
+  },
+  {
+    "titre": "Réparation ou remplacement du téléphone en forfait obligatoire",
+    "texte": "En cas de panne d’un téléphone acquis avec un forfait, l’opérateur, en tant que vendeur, serait tenu de le réparer. L’abonné pourrait alors, pendant deux ans, exiger la réparation ou le remplacement, voire la résiliation du forfait.",
+    "rubrique": "telecoms",
+    "publie_le": "2026-12-21T12:18:42+00:00",
+    "titres_sources": [
+      "Téléphone acheté avec un forfait en panne : l'opérateur est le vendeur, c'est à lui de le réparer"
+    ]
   }
 ]
