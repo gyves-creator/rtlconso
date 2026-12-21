@@ -1,0 +1,33 @@
+{
+  "slug": "gasolinera-appli-gratuite-comparer-prix-carburant-europe",
+  "titre": "Gasolinera+ : une appli gratuite pour comparer les prix du carburant en Europe",
+  "chapeau": "Un étudiant basque lance une application transfrontalière qui recense les tarifs des stations-service en France, Espagne, Portugal et Italie. L’outil, sans publicité et sans collecte de données, propose aussi des fonctions de suivi de consommation.",
+  "corps": "## Un comparateur qui couvre plusieurs pays\nYeray Garrido, 23 ans, originaire de Bilbao et étudiant en école d’ingénieurs, a présenté Gasolinera +. L’application mobile recense les prix des stations-service en France, en Espagne, au Portugal et en Italie, permettant aux usagers de repérer les stations les moins chères avant de se rendre à la pompe.\n\n## Prix affichés à titre d’exemple\nLors d’un trajet de Bilbao à Hendaye, le créateur a utilisé son appli à la station Zelai Luzea, près de Bilbao, où le sans‑plomb 95 était proposé à 1,329 € / l, selon le développeur. Ce tarif illustre la capacité de l’outil à identifier des prix « imbattables » pour les automobilistes, notamment ceux qui franchissent régulièrement la frontière.\n\n## Fonctionnalités au‑delà du simple comparateur\nGasolinera + ne se limite pas à la comparaison des tarifs. L’application indique la consommation réelle du véhicule, estime les dépenses mensuelles et indique le volume restant dans le réservoir. Elle se veut un « service public », selon son concepteur, et ne conserve aucune donnée personnelle à des fins commerciales.\n\n## Un écosystème d’applications liées aux transports\nEn juillet, le même développeur a lancé Bide +, qui centralise les horaires et itinéraires des bus et trains du Pays basque, puis, en septembre, il a intégré les deux services dans Plusa, une plateforme qui regroupe Gasolinera + et Bide +. Ces outils utilisent des données publiques pour affiner leurs algorithmes, sans recourir à l’intelligence artificielle.\n\n## Comment profiter de l’application\nL’application est disponible gratuitement sur les stores iOS et Android, sans publicité. Les automobilistes peuvent la télécharger, saisir leur localisation et consulter les prix affichés pour choisir la station la plus économique. Aucun compte n’est requis, ce qui garantit la confidentialité des utilisateurs.",
+  "mots_cles": [
+    "comparateur carburant",
+    "application gratuite",
+    "prix essence",
+    "transfrontalier",
+    "économies carburant"
+  ],
+  "rubrique": "prix-pouvoir-achat",
+  "publie_le": "2026-12-21T06:19:05+00:00",
+  "photo": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fe/Supermarket_checkout_Tegut_Tauberbischofsheim_7.jpg/1280px-Supermarket_checkout_Tegut_Tauberbischofsheim_7.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "credit": "Triplec85",
+    "licence": "CC BY-SA 4.0",
+    "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Supermarket_checkout_Tegut_Tauberbischofsheim_7.jpg",
+    "legende": "Supermarket checkout Tegut Tauberbischofsheim",
+    "source": "Wikimedia Commons",
+    "cle": "commons:File:Supermarket checkout Tegut Tauberbischofsheim 7.jpg"
+  },
+  "sources": [
+    {
+      "media": "Sud Ouest",
+      "titre": "Prix des carburants en France : ce Basque propose une application transfrontalière gratuite et sans publicité pour trouver les stations les moins chères",
+      "url": "https://www.sudouest.fr/pyrenees-atlantiques/hendaye/prix-des-carburants-en-france-ce-basque-propose-une-application-transfrontaliere-gratuite-et-sans-publicite-pour-trouver-les-stations-les-moins-cheres-31785310.php"
+    }
+  ],
+  "modele": "groq/openai/gpt-oss-120b"
+}

@@ -1,0 +1,33 @@
+{
+  "slug": "jour-rouge-tempo-22-decembre-2026-prix-electricite-multiplie-4-4",
+  "titre": "Jour rouge Tempo le 22 décembre 2026 : prix de l’électricité multiplié par 4,4",
+  "chapeau": "Le mardi 22 décembre 2026 est désigné jour rouge Tempo, avec un tarif de 0,7295 €/kWh de 6 h à 22 h. Cette hausse s’inscrit dans le cadre d’un plafond de six jours rouges pour l’hiver 2026‑2027.",
+  "corps": "## Jour rouge Tempo le 22 décembre 2026\nLe mardi 22 décembre, le tarif réglementé passe à 0,7295 €/kWh entre 6 h et 22 h, soit 4,4 fois le prix des heures pleines d’un jour bleu. Après 22 h, le prix chute à 0,1615 €/kWh jusqu’à 6 h le lendemain, soit 4,5 fois moins cher que pendant la période de pointe. Un radiateur de 1 kW utilisé 10 heures pendant la journée coûterait 7,30 € alors qu’il ne coûterait que 1,65 € lors d’un jour bleu, soit une différence de 5,65 €.\n\n## Règles de désignation et plafonds\nLa Commission de régulation de l’énergie (CRE) a fixé, dans sa délibération n° 2026‑189, un maximum de six jours rouges entre le 1er novembre et la fin décembre. L’hiver 2026‑2027 en compte déjà cinq, dont le 22 décembre, laissant potentiellement une seule journée rouge supplémentaire avant la fin du mois. Les jours rouges ne peuvent être programmés que du 1er novembre au 31 mars, en semaine et hors jours fériés nationaux ; le 24 décembre et le 31 décembre sont exclus. Un signal de jour de pointe peut être transmis dès l’avant‑veille, au plus tard la veille.\n\n## Impact sur la facture et conseils pratiques\nPour un logement chauffé à l’électricité, une maison de ville typique consomme 36 kWh le jour et 15 kWh la nuit. Le jour rouge, le coût total s’élèverait à environ 28,68 € hors abonnement, contre 7,99 € pour un jour bleu. Les heures pleines d’un jour bleu sont facturées à 0,1654 €/kWh, moins que le tarif unique de l’option Base (0,2001 €/kWh en 6 kVA). Ainsi, la rentabilité de l’option Tempo dépend surtout de la part de consommation concentrée sur les heures de pointe.\n\n## Que faire ?\nLes consommateurs peuvent reporter le lancement d’appareils énergivores au soir du lundi 21 décembre, après 22 h, pour profiter du tarif des heures creuses d’un jour blanc. Selectra propose une alerte par e‑mail annonçant les jours rouges ; s’inscrire à ce service permet d’anticiper les variations tarifaires. En cas de doute sur le calcul de sa facture, il est recommandé de vérifier la consommation horaire et, le cas échéant, de contacter le médiateur énergie de son fournisseur.",
+  "mots_cles": [
+    "jour rouge",
+    "tarif électrique",
+    "option Tempo",
+    "CRE",
+    "RTE"
+  ],
+  "rubrique": "energie",
+  "publie_le": "2026-12-21T06:20:03+00:00",
+  "photo": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4f/Compteur_Linky_tout_juste_install%C3%A9_%28France%29.jpg/1280px-Compteur_Linky_tout_juste_install%C3%A9_%28France%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "credit": "Benoît Prieur",
+    "licence": "CC0",
+    "licence_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "page": "https://commons.wikimedia.org/wiki/File:Compteur_Linky_tout_juste_install%C3%A9_(France).jpg",
+    "legende": "Compteur Linky tout juste installé (France) : il affiche logiquement 0 kW/h consommé.",
+    "source": "Wikimedia Commons",
+    "cle": "commons:File:Compteur Linky tout juste installé (France).jpg"
+  },
+  "sources": [
+    {
+      "media": "Selectra",
+      "titre": "Alerte : un jour rouge Tempo arrive ce mardi. Votre prix de l'électricité va augmenter de 280 %",
+      "url": "https://selectra.info/energie/actualites/marche/jour-rouge-tempo-2026-mardi-22-decembre"
+    }
+  ],
+  "modele": "groq/openai/gpt-oss-120b"
+}
