@@ -1,0 +1,33 @@
+{
+  "slug": "tiers-francais-arnaques-pertes-12-milliards-euros",
+  "titre": "Un tiers des Français arnaqués, pertes à 12 milliards d’euros",
+  "chapeau": "Selon la Direction de la répression des fraudes (DGCCRF), plus de 30 % des Français déclarent avoir été victimes d’une escroquerie liée à la consommation en 2026. Le préjudice cumulé est estimé à près de 12 milliards d’euros, un chiffre que l’institution juge probablement sous‑évalué.",
+  "corps": "## Plus d’un tiers des Français touchés, un préjudice de 12 milliards d’euros\nLa DGCCRF indique que plus d’un tiers des habitants de l’Hexagone ont subi au moins une arnaque à la consommation cette année, ce qui représente une perte collective avoisinant les 12 milliards d’euros. L’organisme précise que ce montant reste probablement sous‑déclaré, les victimes ne signalant pas toujours les faits.\n\n## Arnaques les plus répandues pendant la période des fêtes\nParmi les escroqueries recensées, les faux arguments sur la qualité des produits sont en tête : des allégations de « bio », de labels AOP ou de matières nobles comme la soie ou le cachemire sont souvent mensongères. Les écarts entre le prix affiché et le montant facturé, ainsi que les remises fictives, figurent également parmi les pratiques frauduleuses. Le commerce en ligne voit proliférer les annonces de jouets miracles générées par l’intelligence artificielle, les colis jamais livrés, et les SMS annonçant un « colis bloqué » pour lequel il faut régler 1 à 2 €, prélèvement destiné à voler les coordonnées bancaires. Les achats importants ne sont pas épargnés : 16 % des sondés ont signalé des arnaques lors de l’acquisition de voitures, notamment électriques, ainsi que d’appareils électroménagers, de poussettes, ou de smartphones. D’autres fraudes concernent des interventions à domicile factices, des réparations simulées, ou des majorations injustifiées dans les taxis et VTC.\n\n## La DGCCRF annonce un durcissement des contrôles\nFace à la recrudescence des pratiques frauduleuses, la DGCCRF prévoit de multiplier les inspections, en particulier sur les plateformes de vente en ligne et les sites asiatiques tels que Shein, Temu ou AliExpress. L’objectif affiché est de réduire le nombre d’escroqueries et d’améliorer la transparence des offres commerciales pendant la saison des achats festifs.",
+  "mots_cles": [
+    "arnaques",
+    "consommation",
+    "DGCCRF",
+    "pertes",
+    "fêtes"
+  ],
+  "rubrique": "arnaques-litiges",
+  "publie_le": "2026-12-21T10:18:48+00:00",
+  "photo": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/a/a5/Freedom251image.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "credit": "Synamatics",
+    "licence": "CC BY-SA 4.0",
+    "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Freedom251image.jpg",
+    "legende": "Copyright to The Photographer",
+    "source": "Wikimedia Commons",
+    "cle": "commons:File:Freedom251image.jpg"
+  },
+  "sources": [
+    {
+      "media": "France Info",
+      "titre": "Plus d’un tiers des Français disent avoir été victimes d'arnaques à la consommation cette année",
+      "url": "https://www.franceinfo.fr/replay-radio/le-brief-eco/plus-d-un-tiers-des-francais-disent-avoir-ete-victimes-d-arnaques-a-la-consommation-cette-annee_8314557.html"
+    }
+  ],
+  "modele": "groq/openai/gpt-oss-120b"
+}
