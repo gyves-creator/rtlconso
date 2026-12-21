@@ -123,5 +123,24 @@
       "Rappel : boudin galabart (sans marque - fabrication maison)",
       "Rappel : camembert fermier au lait cru (5 frères)"
     ]
+  },
+  {
+    "titre": "Pouvoir d’achat : le local pour le réveillon devient un luxe",
+    "texte": "Les fêtes de fin d’année pèsent sur le portefeuille des Français, qui constatent une baisse de leur pouvoir d’achat. Cette situation les oblige à choisir entre produits locaux et alternatives moins chères.",
+    "rubrique": "prix-pouvoir-achat",
+    "publie_le": "2026-12-21T11:18:43+00:00",
+    "titres_sources": [
+      "Metz. Pouvoir d’achat : manger local pour le réveillon est-il un luxe ?",
+      "Metz Pouvoir d’achat : manger local pour le réveillon est-il un luxe ?"
+    ]
+  },
+  {
+    "titre": "Repas de Noël : précautions contre les intoxications alimentaires",
+    "texte": "À l'approche de Noël, de nombreux Français préparent leurs repas de fête. Ils sont invités à respecter des gestes d’hygiène pour prévenir les intoxications alimentaires.",
+    "rubrique": "alimentation",
+    "publie_le": "2026-12-21T11:18:43+00:00",
+    "titres_sources": [
+      "Repas de Noël : ces précautions indispensables pour éviter les intoxications alimentaires"
+    ]
   }
 ]
