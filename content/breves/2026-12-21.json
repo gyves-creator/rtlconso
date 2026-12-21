@@ -73,5 +73,26 @@
       "Hausse du prix des assurances, malus écologique, prix du timbre, loyers impayés : qu’est-ce qui change à partir du 1er janvier ?",
       "Hausse du prix des assurances, malus écologique, prix du timbre, loyers impayés : qu’est-ce qui change à partir du 1er janvier ?"
     ]
+  },
+  {
+    "titre": "Rappel de plusieurs produits de charcuterie pour contamination biologique",
+    "texte": "Le ministère de l'Agriculture a rappelé une vingtaine de produits de charcuterie, dont des confits, pâtés et galantines, fabriqués par la société La Drosera Gourmande. Les analyses ont révélé des contaminants biologiques et l'absence de preuve de stabilité, entraînant le retrait du marché.",
+    "rubrique": "rappels-produits",
+    "publie_le": "2026-12-21T09:18:45+00:00",
+    "titres_sources": [
+      "Rappel : confit de foie de porc 180g - gésiers émincés de dinde en 190 g - gésiers de canard en 380 gr - galantine de chataîgnes en 400 gr - confit de canard 2 cuisse en 4/4 - terrine de chataîgnes en 180 gr (la drosera gourmande)",
+      "Rappel : pâté de caille au sauternes-pâté foie canard 20% fg-caille fourrée au foie-gras-magrets fourrés-jambonneau-confit de canard-pâté foie canard 50% fg-galantine de dinde 20% bloc fg-pâté de campagne (la drosera gourmande)",
+      "Rappel : bloc fg canard morceaux bourguignon cou farci foie gras canard entier friton de canard friton de porc galantine de canard 25% bloc fg pâté de tête pâté faisan 20% fg pétites de laguiole rillette de canard (la drosera gourmande)",
+      "Rappel : bloc fg canard morceaux bourguignon cou farci foie gras canard entier friton de canard friton de porc galantine de canard 25% bloc fg pâté de tête pâté faisan 20% fg pétites de laguiole rillette de canard (la drosera gourmande)"
+    ]
+  },
+  {
+    "titre": "DGCCRF intensifie la lutte contre les fraudes sur les plateformes e‑commerce",
+    "texte": "La DGCCRF prévoit d’ouvrir 150 enquêtes en 2027 contre des sites de commerce en ligne extra‑européens. Cette initiative s’inscrit dans le cadre d’un renforcement de la lutte contre les fraudes à la consommation, évaluées à 12,1 milliards d’euros en 2026.",
+    "rubrique": "arnaques-litiges",
+    "publie_le": "2026-12-21T09:18:45+00:00",
+    "titres_sources": [
+      "Fraude : la DGCCRF cible les géants du e-commerce en 2027"
+    ]
   }
 ]
