@@ -178,5 +178,24 @@
     "titres_sources": [
       "Téléphone acheté avec un forfait en panne : l'opérateur est le vendeur, c'est à lui de le réparer"
     ]
+  },
+  {
+    "titre": "Chèque énergie 2026 : demande possible jusqu'au 31 décembre",
+    "texte": "Les foyers éligibles pourraient devoir demander le chèque énergie 2026 avant le 31 décembre, car il n’est pas automatiquement attribué. La démarche se fait en ligne sur le site officiel du ministère de la Transition énergétique.",
+    "rubrique": "energie",
+    "publie_le": "2026-12-21T12:48:51+00:00",
+    "titres_sources": [
+      "Chèque énergie 2026 : la marche à suivre pour demander l'aide avant le 31 décembre",
+      "Chèque énergie 2026 : la marche à suivre pour demander l'aide avant le 31 décembre"
+    ]
+  },
+  {
+    "titre": "Centrafrique : baisse prévue des tarifs gros d’Internet",
+    "texte": "Le gouvernement centrafricain pourrait réduire les tarifs de gros d’Internet afin de rendre les forfaits plus abordables, alors que moins d’un habitant sur sept utilisait le réseau en 2024. Cette mesure viserait à stimuler l’accès au numérique dans le pays.",
+    "rubrique": "telecoms",
+    "publie_le": "2026-12-21T12:48:51+00:00",
+    "titres_sources": [
+      "Centrafrique : une baisse des tarifs de gros pour rendre Internet plus abordable"
+    ]
   }
 ]
