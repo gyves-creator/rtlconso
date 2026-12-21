@@ -219,5 +219,24 @@
       "Inflation : la flambée des prix du gaz relance les tensions dans l'industrie française",
       "Inflation : la flambée des prix du gaz relance les tensions dans l'industrie française"
     ]
+  },
+  {
+    "titre": "Rappel de deux produits carnés pour présence de Listeria",
+    "texte": "Le gouvernement a rappelé la chiffonnade de poulet casher Beneli et le magret de canard séché 90 g des Treilles Gourmandes, car ils contiennent Listeria monocytogenes. Ces produits sont retirés du commerce jusqu’à vérification.",
+    "rubrique": "rappels-produits",
+    "publie_le": "2026-12-21T13:18:45+00:00",
+    "titres_sources": [
+      "Rappel : chiffonnade de poulet - l'original - casher (beneli)",
+      "Rappel : magret de canard séché tranché plaque traiteur 90g origine france (les treilles gourmandes)"
+    ]
+  },
+  {
+    "titre": "Rappel de crème Yorem pour allergène cacahuète non déclaré",
+    "texte": "Le gouvernement a rappelé la crème de noisettes Yorem après la détection d’allergène cacahuète non indiqué sur l’étiquette. Le produit doit être retiré des rayons immédiatement.",
+    "rubrique": "rappels-produits",
+    "publie_le": "2026-12-21T13:18:45+00:00",
+    "titres_sources": [
+      "Rappel : crème de noisettes (yorem)"
+    ]
   }
 ]
