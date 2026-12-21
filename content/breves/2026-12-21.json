@@ -256,5 +256,25 @@
     "titres_sources": [
       "Gurky mange uniquement des aliments Nutri-Score E"
     ]
+  },
+  {
+    "titre": "Des forestiers bloquent le dépôt TotalEnergies de Vern-sur-Seiche",
+    "texte": "Des représentants d’entreprises forestières ont bloqué lundi le dépôt pétrolier de TotalEnergies à Vern-sur-Seiche, au sud de Rennes, pour réclamer des aides gouvernementales au carburant et une simplification des procédures. L’action vise à faire pression sur les autorités.",
+    "rubrique": "prix-pouvoir-achat",
+    "publie_le": "2026-12-21T14:18:43+00:00",
+    "titres_sources": [
+      "Prix des carburants : les forestiers de l'Ouest bloquent le dépôt pétrolier de Vern-sur-Seiche au sud de Rennes",
+      "Prix du carburant : des forestiers bloquent un dépôt pétrolier près de Rennes"
+    ]
+  },
+  {
+    "titre": "Lecornu prolonge le déblocage des stocks stratégiques jusqu’à fin février",
+    "texte": "Le ministre Sébastien Lecornu a annoncé la prolongation du déblocage des stocks stratégiques de carburant jusqu’au 28 février, mesure prise depuis le 1er novembre pour contrer la hausse des prix. Cette décision vise à stabiliser l’approvisionnement en carburant.",
+    "rubrique": "prix-pouvoir-achat",
+    "publie_le": "2026-12-21T14:18:43+00:00",
+    "titres_sources": [
+      "Énergie. Prix des carburants : Sébastien Lecornu prolonge le déblocage des stocks stratégiques jusqu’à fin février",
+      "Énergie Prix des carburants : Sébastien Lecornu prolonge le déblocage des stocks stratégiques jusqu’à fin février"
+    ]
   }
 ]
