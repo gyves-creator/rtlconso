@@ -238,5 +238,23 @@
     "titres_sources": [
       "Rappel : crème de noisettes (yorem)"
     ]
+  },
+  {
+    "titre": "Arnaque WhatsApp : 4 000 € de perte, justice tranche",
+    "texte": "Un utilisateur a perdu 4 000 € suite à une escroquerie sur WhatsApp, la justice a confirmé la responsabilité de sa banque. Les messageries instantanées restent un terrain privilégié des fraudeurs.",
+    "rubrique": "arnaques-litiges",
+    "publie_le": "2026-12-21T13:37:16+00:00",
+    "titres_sources": [
+      "Cette arnaque WhatsApp lui coûte 4 000 € : la justice donne raison à sa banque"
+    ]
+  },
+  {
+    "titre": "Gurky consomme uniquement des produits Nutri‑Score E pendant une journée",
+    "texte": "Gurky a passé une journée à ne consommer que des aliments classés Nutri‑Score E, en commençant par une boisson énergisante, une barre céréalière et un kouign‑amann. Cette expérience illustre le pire classement nutritionnel disponible en France.",
+    "rubrique": "alimentation",
+    "publie_le": "2026-12-21T13:37:16+00:00",
+    "titres_sources": [
+      "Gurky mange uniquement des aliments Nutri-Score E"
+    ]
   }
 ]
