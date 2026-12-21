@@ -1,0 +1,33 @@
+{
+  "slug": "rappel-curry-vert-poulet-boudin-blanc-corps-etrangers",
+  "titre": "Rappel de curry vert poulet et boudin blanc pour corps étrangers",
+  "chapeau": "Deux produits alimentaires distribués en France sont retirés du marché à cause de la présence de corps étrangers. Les consommateurs sont invités à ne pas consommer les lots concernés et à les rapporter en magasin pour un remboursement.",
+  "corps": "## Curry vert poulet 300 g – Marcel & Fils\nLe produit « curry vert poulet » conditionné en barquette de 300 g, commercialisé par la chaîne Marcel & Fils depuis le 11 décembre 2026, fait l’objet d’un rappel. Le lot identifié 3010000574927 080034131174, dont la date limite de consommation est le 23 décembre 2026, a été signalé pour la présence d’un éclat de métal. Le risque est classé comme inerte, pouvant entraîner des blessures en cas d’ingestion. Les autorités sanitaires recommandent de ne plus consommer ce produit et d’en rapporter le contenant au point de vente pour obtenir un remboursement.\n\n## Boudin blanc forestier – La Montlouisienne\nLe boudin blanc forestier, proposé en paquets de 120 g (packs de 3, 14 ou 20 pièces) par la marque La Montlouisienne, est également rappelé. Le lot portant le numéro 490426, avec une date limite de consommation fixée au 19 décembre 2026, contient des corps étrangers inertes (verre, métal, plastique, papier, textile…) susceptibles de provoquer un étouffement. La même précaution sanitaire s’applique : ne pas consommer le produit et le retourner au point de vente pour un remboursement.\n\n## Démarches à suivre\nDans les deux cas, les consommateurs doivent se rendre dans le magasin où les produits ont été achetés, présenter le lot concerné et demander le remboursement. Aucun autre geste n’est requis. Les rappels concernent l’ensemble du territoire français et les produits sont retirés des rayons des enseignes concernées.",
+  "mots_cles": [
+    "rappel produit",
+    "corps étranger",
+    "alimentation",
+    "remboursement",
+    "sécurité alimentaire"
+  ],
+  "rubrique": "rappels-produits",
+  "publie_le": "2026-12-21T17:18:41+00:00",
+  "photo": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/a/ad/Marcel_Dessonnes_dans_%22Le_fils_de_Giboyer%22_d%27Emile_Augier_-_dessin_de_Yves_Marev%C3%A9ry_-_btv1b53049825n.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "credit": "Marevéry, Yves (1888-1914). Dessinateur",
+    "licence": "Public domain",
+    "licence_url": "",
+    "page": "https://commons.wikimedia.org/wiki/File:Marcel_Dessonnes_dans_%22Le_fils_de_Giboyer%22_d%27Emile_Augier_-_dessin_de_Yves_Marev%C3%A9ry_-_btv1b53049825n.jpg",
+    "legende": "Sujet : Dessonnes, Marcel (1877-1960) Langue : sans contenu linguistique",
+    "source": "Wikimedia Commons",
+    "cle": "commons:File:Marcel Dessonnes dans \"Le fils de Giboyer\" d'Emile Augier - dessin de Yves Marevéry - btv1b53049825n.jpg"
+  },
+  "sources": [
+    {
+      "media": "RappelConso (gouvernement)",
+      "titre": "Rappel : curry vert poulet 300g (marcel & fils)",
+      "url": "https://rappel.conso.gouv.fr/fiche-rappel/24445/interne"
+    }
+  ],
+  "modele": "groq/openai/gpt-oss-120b"
+}
