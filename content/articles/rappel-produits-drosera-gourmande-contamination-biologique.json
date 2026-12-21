@@ -1,0 +1,33 @@
+{
+  "slug": "rappel-produits-drosera-gourmande-contamination-biologique",
+  "titre": "Rappel de produits La Drosera Gourmande pour contamination biologique",
+  "chapeau": "Une vingtaine de références de charcuterie et de plats cuisinés de la marque La Drosera Gourmande sont retirées du marché français. Les lots concernés présentent des résultats d’analyse non conformes ou l’absence de preuves de sécurité, avec le risque de contaminants biologiques.",
+  "corps": "## Confit, gésiers, galantine et terrine rappelés\nLa Drosera Gourmande a fait l’objet d’un rappel concernant plusieurs préparations de viande. Il s’agit du confit de foie de porc (180 g), des gésiers émincés de dinde (190 g), des gésiers de canard (380 g), de la galantine de châtaignes (400 g), du confit de canard (2 cuisses) et de la terrine de châtaignes (180 g). Les lots concernés sont : 3760148070354 (gésiers dinde), 376014807330 (gésiers canard), 3760148070163 (galantine), 3760148070460 (terrine), 3760148070439 (confit foie de porc) et 3760148070293 (confit canard). Tous portent une date de durabilité minimale comprise entre juin 2026 et septembre 2029 et sont commercialisés depuis le 1 janvier 2022. Le motif du rappel est la non‑conformité des analyses de stabilité, avec un risque de « autres contaminants biologiques ». Les consommateurs doivent cesser de consommer ces produits, les rapporter au point de vente où ils les ont achetés, les détruire et demander le remboursement.\n\n## Pâtés, foies gras, fritons et rillettes rappelés\nUn second rappel porte sur une gamme étendue de pâtés, foies gras, fritons, galantines, rillettes et blocs de viande. Les références comprennent : pâté de caille au sauternes, pâté au foie gras 20 %, caille fourrée au foie gras, magret fourré au foie gras, jambonneaux (180 g et 360 g), confit de canard 6 cuisses, pâté de foie de canard 50 %, galantine de dinde 20 % bloc, mousse aux morilles, mousse foie de canard 50 %, galantine de châtaigne 20 % bloc, pâtés de campagne (180 g et 190 g), ainsi que les produits du lot 3 : blocs fg canard morceaux (100 g, 200 g, 400 g), bourguignon 850 ml, foie gras canard entier (50 g, 100 g, 150 g), fritons de canard (180 g, 400 g), friton de porc, galantine de canard 25 % bloc, pâté de tête, pâté faisan 20 % fg, petites de Laguiole (380 g, 765 g, 760 g), rillette de canard et cou farci. Les numéros de lots vont de 3760148070224 à 3760148070422, avec des dates de durabilité minimale s’étalant de janvier 2026 à décembre 2030. Le rappel s’appuie sur des valeurs stérilisatrices non validées ou l’absence d’éléments prouvant la sécurité du produit, le risque restant « autres contaminants biologiques ». La même consigne s’applique : ne plus consommer, rapporter le produit au point de vente, le détruire et solliciter le remboursement.\n\nLes points de vente concernés sont tant les commerces de détail que les professionnels, sur l’ensemble du territoire français. Les remboursements seront effectués par le vendeur selon les modalités habituelles.",
+  "mots_cles": [
+    "rappel produit",
+    "contamination biologique",
+    "La Drosera Gourmande",
+    "charcuterie",
+    "sécurité alimentaire"
+  ],
+  "rubrique": "rappels-produits",
+  "publie_le": "2026-12-21T13:15:01+00:00",
+  "photo": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/dc/Aisle_in_L_Intermarche_supermarket_in_Quebec_City.jpg/1280px-Aisle_in_L_Intermarche_supermarket_in_Quebec_City.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "credit": "Wilfredo Rodríguez (Wilfredor)",
+    "licence": "CC BY-SA 4.0",
+    "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Aisle_in_L_Intermarche_supermarket_in_Quebec_City.jpg",
+    "legende": "An aisle of the Intermarché supermarket, jars and bottles of preserves on the shelves to the left and the refrigerated cases of cured meat and cheese to the right, a single shopper at the far end. Que",
+    "source": "Wikimedia Commons",
+    "cle": "commons:File:Aisle in L Intermarche supermarket in Quebec City.jpg"
+  },
+  "sources": [
+    {
+      "media": "RappelConso (gouvernement)",
+      "titre": "Rappel : confit de foie de porc 180g - gésiers émincés de dinde en 190 g - gésiers de canard en 380 gr - galantine de chataîgnes en 400 gr - confit de canard 2 cuisse en 4/4 - terrine de chataîgnes en 180 gr (la drosera gourmande)",
+      "url": "https://rappel.conso.gouv.fr/fiche-rappel/24402/interne"
+    }
+  ],
+  "modele": "groq/openai/gpt-oss-120b"
+}

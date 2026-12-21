@@ -197,5 +197,27 @@
     "titres_sources": [
       "Centrafrique : une baisse des tarifs de gros pour rendre Internet plus abordable"
     ]
+  },
+  {
+    "titre": "Hausse des dépenses courantes en 2026",
+    "texte": "En 2026, les prix du gaz, des services bancaires, des mutuelles, des télécoms, des péages, des carburants, des timbres et du tabac ont augmenté, alourdissant le budget des ménages. Ces hausses pèsent sur le pouvoir d’achat des foyers.",
+    "rubrique": "prix-pouvoir-achat",
+    "publie_le": "2026-12-21T13:15:33+00:00",
+    "titres_sources": [
+      "Pouvoir d’achat : toutes ces dépenses qui ont augmenté en 2026",
+      "Immobilier 2026 : taux en hausse et baisse du pouvoir d'achat, la crise est là !",
+      "Immobilier : le pouvoir d’achat des ménages reste sous pression",
+      "Pouvoir d’achat : toutes ces dépenses qui ont augmenté en 2026"
+    ]
+  },
+  {
+    "titre": "Ralentissement de l’industrie française lié à la hausse du gaz",
+    "texte": "En novembre, les coûts de production de l’industrie française ont progressé de 2,4 % et de 9,6 % sur un an, selon l’Insee. La flambée du gaz et de l’électricité en est la principale cause.",
+    "rubrique": "prix-pouvoir-achat",
+    "publie_le": "2026-12-21T13:15:33+00:00",
+    "titres_sources": [
+      "Inflation : la flambée des prix du gaz relance les tensions dans l'industrie française",
+      "Inflation : la flambée des prix du gaz relance les tensions dans l'industrie française"
+    ]
   }
 ]

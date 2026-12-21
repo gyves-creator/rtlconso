@@ -1,0 +1,33 @@
+{
+  "slug": "sfr-vendu-20-35-mds-france-passe-trois-operateurs-mobiles",
+  "titre": "SFR vendu 20,35 Mds € : la France passe à trois opérateurs mobiles",
+  "chapeau": "Un accord signé le 19 décembre entre Altice France, Bouygues Telecom, Free‑Iliad et Orange prévoit la cession de SFR pour 20,35 milliards d’euros. La transaction devrait réduire le nombre d’opérateurs de réseau à trois, une première depuis 2012.",
+  "corps": "## Répartition des clients entre les trois futurs opérateurs\nL’accord prévoit que Bouygues Telecom prendra en charge environ 42 % du prix de SFR et héritera de l’activité entreprises (B2B) ainsi que d’une partie du grand public, soit près de 6,4 millions de clients mobile et fixe. Free‑Iliad recevra les 6 millions de clients de RED by SFR et près de 2 millions d’autres abonnés grand public. Orange se verra attribuer environ 4,9 millions de clients. La migration de ces portefeuilles s’étalera sur plusieurs années.\n\n## Risques de hausse des tarifs et surveillance gouvernementale\nLes forfaits français figurent parmi les moins chers d’Europe. Le gouvernement a indiqué qu’il suivra l’évolution des prix pour les consommateurs. Des experts cités par l’AFP évoquent une possible hausse de 7 % sur deux ans. Le baromètre de Zone ADSL montre que le prix moyen d’un forfait de plus de 100 Go est passé de 13,13 € en mai à 14,49 € en septembre 2026, soit une augmentation d’environ 10 %. Les hausses les plus fortes concernent les offres low‑cost, avec +36 % chez RED by SFR et +46 % chez Prixtel, sans que le comparateur n’établisse un lien de causalité avec le rachat.\n\nLes MVNO, qui louent les réseaux des opérateurs historiques, pourraient se retrouver avec un nombre réduit d’hébergeurs, passant de quatre à trois. Cette contraction pourrait compliquer leurs négociations d’accès en gros. Certaines marques à bas prix, comme B&You, NRJ Mobile ou La Poste Mobile, appartiennent déjà aux réseaux de Bouygues, illustrant la tendance à l’intégration verticale.\n\n## Partage des fréquences et contrôle de l’Arcep\nLes fréquences actuellement exploitées par SFR seront redistribuées entre les trois acquéreurs, sous le contrôle de l’Arcep, l’autorité de régulation des communications électroniques. Le 15 juillet 2026, la Commission européenne a renvoyé à l’Autorité de la concurrence française l’examen d’une partie de l’opération menée par Iliad, conformément à l’article 4, paragraphe 4, du règlement européen.",
+  "mots_cles": [
+    "SFR",
+    "opérateurs mobiles",
+    "ARCEP",
+    "MVNO",
+    "tarifs"
+  ],
+  "rubrique": "telecoms",
+  "publie_le": "2026-12-21T13:15:16+00:00",
+  "photo": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/91/Branch_of_the_SFR_in_Petrozavodsk_2024.jpg/1280px-Branch_of_the_SFR_in_Petrozavodsk_2024.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "credit": "AKA MBG",
+    "licence": "Public domain",
+    "licence_url": "",
+    "page": "https://commons.wikimedia.org/wiki/File:Branch_of_the_SFR_in_Petrozavodsk_2024.jpg",
+    "legende": "Branch of the SFR (Pension and Social Insurance Fund of the Russian Federation) in Petrozavodsk on Chapaeva Street.",
+    "source": "Wikimedia Commons",
+    "cle": "commons:File:Branch of the SFR in Petrozavodsk 2024.jpg"
+  },
+  "sources": [
+    {
+      "media": "EcranMobile.fr",
+      "titre": "Après SFR, à quoi ressemblerait un marché mobile à trois opérateurs ?",
+      "url": "https://www.ecranmobile.fr/actu/i/99114146/marche-mobile-trois-operateurs-apres-rachat-sfr"
+    }
+  ],
+  "modele": "groq/openai/gpt-oss-120b"
+}
