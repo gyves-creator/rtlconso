@@ -244,5 +244,23 @@
     "titres_sources": [
       "Thésée, la plainte en ligne contre les arnaques sur internet, traite désormais 1 escroquerie numérique enregistrée sur 5"
     ]
+  },
+  {
+    "titre": "Livret A : le plafond de 22 950 € peut être dépassé",
+    "texte": "Le plafond réglementaire du Livret A, fixé à 22 950 €, peut être dépassé, même si aucun nouveau versement n’est autorisé une fois la limite atteinte. Les intérêts continuent alors de s’accumuler, permettant ainsi de dépasser le plafond sans attendre une hausse officielle.",
+    "rubrique": "banque-assurance",
+    "publie_le": "2026-12-22T14:18:47+00:00",
+    "titres_sources": [
+      "Livret A : Vous pouvez dépasser les 22,950 euros sans attendre la hausse du plafond, voici comment"
+    ]
+  },
+  {
+    "titre": "Escroquerie aux faux coursiers élucidée en Corrèze",
+    "texte": "La gendarmerie de la Corrèze a résolu une escroquerie aux faux coursiers qui a ciblé une personne âgée d’Aubazine, près de Brive, en mai 2026. L’enquête, conduite par la brigade de Brive, s’est achevée mi‑décembre.",
+    "rubrique": "arnaques-litiges",
+    "publie_le": "2026-12-22T14:18:47+00:00",
+    "titres_sources": [
+      "Une affaire d'escroquerie aux faux coursiers élucidée par la gendarmerie de la Corrèze"
+    ]
   }
 ]
