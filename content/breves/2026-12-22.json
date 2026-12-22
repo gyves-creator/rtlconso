@@ -134,5 +134,14 @@
     "titres_sources": [
       "Rappel Conso. Evitez de consommer ce magret de canard pendant les fêtes"
     ]
+  },
+  {
+    "titre": "Data centers anciens pourraient payer plus cher l’électricité en 2027",
+    "texte": "Les data centers construits avant les nouvelles normes pourraient voir leur facture d'électricité augmenter dès janvier 2027. Cette hausse résulterait de l’application de critères environnementaux qui conditionneront les avantages fiscaux des sites.",
+    "rubrique": "energie",
+    "publie_le": "2026-12-22T11:18:46+00:00",
+    "titres_sources": [
+      "Data centers : les plus vieux sites risquent de payer leur électricité plus cher dès 2027"
+    ]
   }
 ]
