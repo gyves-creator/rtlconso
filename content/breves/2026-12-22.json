@@ -116,5 +116,23 @@
     "titres_sources": [
       "Rappel : bougies aux pétales de rose séchés (olea rosa lux)"
     ]
+  },
+  {
+    "titre": "Possible taxe carburant en 2027",
+    "texte": "Autoplus signale qu’une taxe sur les carburants pourrait être instaurée en 2027. Cette mesure pourrait impacter le prix du carburant à la pompe.",
+    "rubrique": "prix-pouvoir-achat",
+    "publie_le": "2026-12-22T10:48:44+00:00",
+    "titres_sources": [
+      "Carburant : une nouvelle taxe prévue en 2027 ?"
+    ]
+  },
+  {
+    "titre": "Rappel magret de canard séché pour Listeria",
+    "texte": "Un magret de canard séché est rappelé dans toute la France en raison de la présence de Listeria monocytogenes. Sa consommation peut entraîner des douleurs abdominales.",
+    "rubrique": "rappels-produits",
+    "publie_le": "2026-12-22T10:48:44+00:00",
+    "titres_sources": [
+      "Rappel Conso. Evitez de consommer ce magret de canard pendant les fêtes"
+    ]
   }
 ]
