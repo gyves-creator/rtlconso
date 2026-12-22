@@ -1,0 +1,33 @@
+{
+  "slug": "rappel-porte-cle-peluche-emoji-fluffy-serie-2-chat-4-risque",
+  "titre": "Rappel du porte‑clé peluche Emoji Fluffy série 2 – chat 4 pour risque d’étouffement",
+  "chapeau": "Un porte‑clé en peluche commercialisé sous la référence Emoji Fluffy série 2 – cat 4 est retiré du marché français. La marque Unis alerte les parents sur le danger d’ingestion d’éléments métalliques pouvant entraîner un étouffement.",
+  "corps": "## Porte‑clé peluche Emoji Fluffy série 2 – cat 4 rappelé\nLe produit concerné est le porte‑clé peluche « Emoji Fluffy stacked series 2 – cat 4 », distribué par la marque Unis. Il figure dans les séries 1, 2 et 3 du modèle Emoji Fluffy stacked – cat 4. Le lot identifié porte le code 6974165100469 $porte cle peluche serie 1 assortis 4 $non concerné$$. Commercialisé depuis le 16 septembre 2025, il a été vendu dans toute la France par le distributeur Avranches Automatic.\n\n## Risque et consignes pour les utilisateurs\nLe rappel intervient en raison d’un risque d’ingestion lié aux petites pièces métalliques intégrées au porte‑clé. Ces éléments peuvent provoquer un étouffement, notamment chez les jeunes enfants. La recommandation officielle est de cesser immédiatement l’utilisation du produit et de le détruire afin d’éliminer tout danger potentiel.\n\n## Modalités de remboursement\nLes consommateurs qui possèdent le lot concerné peuvent demander le remboursement du produit. La procédure consiste à contacter le point de vente ou le service client d’Avranches Automatic, fournir la référence du lot et suivre les indications pour le retour ou la destruction du porte‑clé.\n\n## Que faire en cas de doute\nSi le produit est déjà hors de la maison, il faut le mettre hors d’accès des enfants et le jeter dans un contenant sécurisé. En cas d’achat récent, conservez le ticket de caisse pour faciliter le remboursement. Pour signaler un problème ou obtenir davantage d’informations, il est possible de se rendre sur le site officiel du service public RappelConso ou de contacter la DGCCRF, l’autorité de protection des consommateurs en France.",
+  "mots_cles": [
+    "rappel produit",
+    "porte-clé peluche",
+    "risque d'étouffement",
+    "remboursement",
+    "Unis"
+  ],
+  "rubrique": "rappels-produits",
+  "publie_le": "2026-12-22T06:19:01+00:00",
+  "photo": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c2/Electronic_shelf_labels_on_spice_products_in_Adcoops_supermarket%2C_United_Arab_Emirates.jpg/1280px-Electronic_shelf_labels_on_spice_products_in_Adcoops_supermarket%2C_United_Arab_Emirates.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "credit": "Maheshod98",
+    "licence": "CC BY 4.0",
+    "licence_url": "https://creativecommons.org/licenses/by/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Electronic_shelf_labels_on_spice_products_in_Adcoops_supermarket,_United_Arab_Emirates.jpg",
+    "legende": "Photograph of electronic shelf labels (ESLs) installed on retail shelves displaying packaged products inside a supermarket in the United Arab Emirates.",
+    "source": "Wikimedia Commons",
+    "cle": "commons:File:Electronic shelf labels on spice products in Adcoops supermarket, United Arab Emirates.jpg"
+  },
+  "sources": [
+    {
+      "media": "RappelConso (gouvernement)",
+      "titre": "Rappel : emoji fluffy stacked series 2 – cat 4 (unis)",
+      "url": "https://rappel.conso.gouv.fr/fiche-rappel/24435/interne"
+    }
+  ],
+  "modele": "groq/openai/gpt-oss-120b"
+}

@@ -1,0 +1,38 @@
+{
+  "slug": "inflation-2026-hausse-depenses-pression-dons-associations",
+  "titre": "Inflation 2026 : hausse des dépenses et pression sur les dons aux associations",
+  "chapeau": "En 2026, le coût du gaz, des services bancaires, des mutuelles et d’autres postes du quotidien augmente, réduisant le pouvoir d’achat des ménages. Cette tension se répercute sur les associations, dont les dons stagnent malgré les incitations fiscales.",
+  "corps": "## Hausse des dépenses courantes en 2026\nSelon 20 Minutes, le prix du gaz, les frais bancaires, les cotisations mutuelles, les abonnements télécoms, les péages autoroutiers, les carburants, les timbres fiscaux et le tabac ont tous connu une augmentation au cours de l’année 2026. Ces hausses pèsent directement sur le budget des foyers, qui voient leur pouvoir d’achat se réduire.\n\n## Dons sous pression face à l’inflation\nChallenges rapporte que les associations ressentent une hausse de leurs besoins alors que les ressources des donateurs sont comprimées. Myriam Boudali, chargée de plaidoyer chez France générosités, indique une légère baisse des dons au premier semestre 2026, attribuée à l’inflation et à la hausse du prix de l’énergie. La Fondation de France note qu’après une progression de 3,6 % en 2025, alors que l’inflation était de 0,9 %, la hausse des dons au premier semestre 2026 ne s’élève qu’à 1 % alors que l’inflation dépasse 2 %. Malgré ces tendances, un appel à la solidarité après la canicule et les incendies de l’été 2026 a permis de collecter plus de 10 millions d’euros, selon le directeur du développement de la Fondation, Frédéric Théret.\n\n## Réduction fiscale des dons, dates et plafonds\nLes dons effectués auprès d’organismes d’intérêt général ouvrent droit à une réduction d’impôt sur le revenu de 66 % du montant, dans la limite de 20 % du revenu imposable. Pour les associations d’aide aux personnes en difficulté, la réduction s’élève à 75 % du versement, plafonnée à 2 000 euros, puis à 66 % au-delà. Un dispositif exceptionnel concerne les dons au profit du Domaine national de Chambord, qui bénéficient d’une réduction de 75 % dans la limite de 1 000 euros jusqu’au 31 décembre 2026. Les contribuables soumis à l’impôt sur la fortune immobilière peuvent également déduire leurs dons.\n\n## Que faire ?\nLes donateurs souhaitant profiter de ces avantages fiscaux doivent finaliser leurs versements avant le 31 décembre 2026. Il est recommandé de vérifier auprès de l’organisme bénéficiaire les modalités de réception des dons et de conserver les justificatifs pour la déclaration d’impôt. En cas de doute, le service des impôts ou le médiateur des associations peut être sollicité pour clarifier les conditions d’éligibilité.",
+  "mots_cles": [
+    "inflation",
+    "dons",
+    "pouvoir d'achat",
+    "réduction fiscale",
+    "associations"
+  ],
+  "rubrique": "prix-pouvoir-achat",
+  "publie_le": "2026-12-22T06:18:57+00:00",
+  "photo": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/88/Supermarket_checkout_Tegut_Tauberbischofsheim_5.jpg/1280px-Supermarket_checkout_Tegut_Tauberbischofsheim_5.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "credit": "Triplec85",
+    "licence": "CC BY-SA 4.0",
+    "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Supermarket_checkout_Tegut_Tauberbischofsheim_5.jpg",
+    "legende": "Supermarket checkout Tegut Tauberbischofsheim",
+    "source": "Wikimedia Commons",
+    "cle": "commons:File:Supermarket checkout Tegut Tauberbischofsheim 5.jpg"
+  },
+  "sources": [
+    {
+      "media": "20 Minutes",
+      "titre": "Pouvoir d’achat : toutes ces dépenses qui ont augmenté en 2026",
+      "url": "https://www.20minutes.fr/tv/videos/4270962-20261221-pouvoir-achat-toutes-depenses-augmente-2026"
+    },
+    {
+      "media": "Challenges",
+      "titre": "Inflation, pouvoir d’achat en berne… Pourquoi les associations comptent plus que jamais sur la générosité de décembre",
+      "url": "https://www.challenges.fr/argent-et-placements/inflation-pouvoir-dachat-en-berne-pourquoi-les-associations-comptent-plus-que-jamais-sur-la-generosite-de-decembre_647502"
+    }
+  ],
+  "modele": "groq/openai/gpt-oss-120b"
+}
