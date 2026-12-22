@@ -16,5 +16,23 @@
     "titres_sources": [
       "Noël 2026 : ce foie gras est l’un des meilleurs selon l’UFC-Que Choisir, et il est encore moins cher que le Lidl !"
     ]
+  },
+  {
+    "titre": "Alex Jaffray réclame un Nutri‑Score pour la musique IA",
+    "texte": "Le compositeur Alex Jaffray propose d’instaurer un Nutri‑Score pour la musique générée par l’IA. Dans son ouvrage « Mes disques à moi », il analyse l’impact des morceaux sur notre quotidien et celui des enfants.",
+    "rubrique": "alimentation",
+    "publie_le": "2026-12-22T07:19:05+00:00",
+    "titres_sources": [
+      "« Comme sur les produits transformés, il va falloir un Nutri-Score pour la musique face à l’IA », plaide Alex Jaffray"
+    ]
+  },
+  {
+    "titre": "Le Nutri‑Score A ne garantit pas la qualité du pain de mie",
+    "texte": "Des pains de mie labellisés Nutri‑Score A sont pourtant déconseillés pour leur faible valeur nutritionnelle. Leur composition inclut des émulsifiants nocifs, des sucres ajoutés et des arômes, ce qui incite à les éviter.",
+    "rubrique": "alimentation",
+    "publie_le": "2026-12-22T07:19:05+00:00",
+    "titres_sources": [
+      "Pain de mie : pourquoi même ceux notés Nutri-Score A sont déconseillés"
+    ]
   }
 ]
