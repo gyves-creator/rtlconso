@@ -1,0 +1,36 @@
+{
+  "slug": "prix-gaz-hausse-3-9-prix-reference-1-janvier-2027",
+  "titre": "Prix du gaz : hausse de 3,9 % du prix de référence au 1 janvier 2027",
+  "chapeau": "Le prix de référence du gaz augmente de 3,9 % le 1er janvier 2027, entraînant une hausse moyenne de 12 € TTC sur les factures mensuelles. Environ six millions de foyers, dont les contrats sont indexés sur ce repère, seront directement concernés.",
+  "corps": "## Prix de référence du gaz en hausse de 3,9 %\nLe gouvernement a annoncé une majoration de 3,9 % du prix de référence du gaz (PRVG) à compter du 1er janvier 2027. Cette hausse s’ajoute à une augmentation de 5,8 % TTC déjà appliquée le 1er décembre 2026. Elle résulte de la remontée des cours du gaz sur les marchés en novembre.\n\n## Impact sur les factures des ménages indexés\nEnviron six millions de ménages ayant souscrit une offre de fournisseur indexée sur le PRVG verront leur facture augmenter d’environ 12 € TTC en moyenne au mois de janvier. Le calcul repose sur le nouveau prix repère, qui sert de référence aux contrats à prix variable.\n\nLes prix du gaz et de l’électricité ont fortement progressé depuis le début de l’année 2026. Le mégawattheure de gaz s’échange aujourd’hui autour de 60 €, contre 26‑30 € il y a douze mois. L’électricité a franchi le plafond des 100 €, après une hausse amorcée par un été caniculaire et les premiers froids de l’hiver. Ces évolutions de marché expliquent la décision d’ajuster le PRVG, qui affecte directement les consommateurs dont les contrats sont liés aux prix du marché.\n\nLes clients concernés peuvent contacter leur fournisseur pour vérifier le mode de calcul de leur facture et envisager, le cas échéant, un changement d’offre. En cas de doute sur le montant facturé, il est possible de saisir le médiateur énergie ou de signaler le problème sur la plateforme SignalConso.",
+  "mots_cles": [
+    "gaz",
+    "prix de référence",
+    "facture énergie",
+    "contrats indexés"
+  ],
+  "rubrique": "energie",
+  "publie_le": "2026-12-22T10:18:43+00:00",
+  "photo": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/0/06/Gas-natural.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "credit": "CARLOS534",
+    "licence": "CC BY-SA 4.0",
+    "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Gas-natural.jpg",
+    "legende": "natural gas",
+    "source": "Wikimedia Commons"
+  },
+  "sources": [
+    {
+      "media": "La Voix du Nord",
+      "titre": "Prix du gaz, repentis fiscaux, cumul emploi-retraite, tabac, DPE, Belgique... Tout ce qui change le 1er janvier 2027",
+      "url": "https://www.lavoixdunord.fr/1765862/article/2026-12-21/prix-du-gaz-repentis-fiscaux-cumul-emploi-retraite-tabac-dpe-tout-ce-qui-change"
+    },
+    {
+      "media": "L'Express",
+      "titre": "Gaz, électricité : pourquoi les prix de l’énergie resteront élevés en 2027",
+      "url": "https://www.lexpress.fr/economie/gaz-electricite-pourquoi-les-prix-de-lenergie-resteront-eleves-en-2027-PMOVYG5ZGJECVAWFRUC36ASRWI/?auth=8ae71d881b"
+    }
+  ],
+  "modele": "groq/openai/gpt-oss-120b"
+}
