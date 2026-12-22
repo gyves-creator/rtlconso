@@ -143,5 +143,23 @@
     "titres_sources": [
       "Data centers : les plus vieux sites risquent de payer leur électricité plus cher dès 2027"
     ]
+  },
+  {
+    "titre": "Une femme aurait dépensé 38 000 € en voyance téléphonique",
+    "texte": "Hélène, 54 ans, aurait dépensé 38 000 € en consultations de voyance par téléphone dans l’espoir de sauver son mariage, selon la DGCCRF. Elle affirme avoir été manipulée par des promesses de réconciliation.",
+    "rubrique": "arnaques-litiges",
+    "publie_le": "2026-12-22T11:48:46+00:00",
+    "titres_sources": [
+      "38 000 euros dépensés pour rien : Hélène raconte comment elle s’est ruinée en voyance par téléphone en voulant sauver son mariage"
+    ]
+  },
+  {
+    "titre": "Cadmium : ANSES alerte sur certains plats de Noël",
+    "texte": "L’Anses signale une contamination au cadmium dans les fruits de mer, les abats et le chocolat, fréquemment servis aux fêtes. Ces produits sont donc à consommer avec précaution pendant le repas de Noël.",
+    "rubrique": "alimentation",
+    "publie_le": "2026-12-22T11:48:46+00:00",
+    "titres_sources": [
+      "Ce métal toxique pourrait s’inviter à votre table de Noël : voici les aliments à surveiller selon l’Anses"
+    ]
   }
 ]
