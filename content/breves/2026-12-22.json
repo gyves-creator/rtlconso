@@ -34,5 +34,23 @@
     "titres_sources": [
       "Pain de mie : pourquoi même ceux notés Nutri-Score A sont déconseillés"
     ]
+  },
+  {
+    "titre": "Tarif de l'électricité en Nouvelle-Calédonie limité à 0,08 %",
+    "texte": "Le gouvernement calédonien aurait débloqué un demi‑milliard pour contenir la hausse prévue des tarifs d’électricité. Ainsi, l’augmentation qui devait atteindre 1,74 % au 1 janvier 2027 serait réduite à 0,08 %.",
+    "rubrique": "energie",
+    "publie_le": "2026-12-22T08:18:44+00:00",
+    "titres_sources": [
+      "Électricité : un demi-milliard tombé du ciel pour éviter une nouvelle hausse des tarifs"
+    ]
+  },
+  {
+    "titre": "Assurance habitation exclut les drones, options dédiées 30‑100 €",
+    "texte": "L’assurance habitation ne couvrirait pas le drone lui‑même, seulement les dommages qu’il provoquerait. Une assurance spécifique coûterait entre 30 € et 100 € par an, la garantie DJI Care Refresh étant proposée à 85 € pour le Mini 4 Pro.",
+    "rubrique": "banque-assurance",
+    "publie_le": "2026-12-22T08:18:44+00:00",
+    "titres_sources": [
+      "Drone crashé ou volé : l'assurance habitation ne rembourse pas l'appareil, une assurance dédiée coûte de 30 à 100 € par an"
+    ]
   }
 ]
