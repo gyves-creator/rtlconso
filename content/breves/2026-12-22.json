@@ -161,5 +161,24 @@
     "titres_sources": [
       "Ce métal toxique pourrait s’inviter à votre table de Noël : voici les aliments à surveiller selon l’Anses"
     ]
+  },
+  {
+    "titre": "Budget 2027 : mesures sur pensions et impôts des retraités",
+    "texte": "Le projet de budget 2027 modifie les pensions et les impôts des retraités, en maintenant certaines mesures et en en abandonnant d’autres. L’abattement fiscal est réduit, ce qui impacte le pouvoir d’achat, les mutuelles et les successions.",
+    "rubrique": "prix-pouvoir-achat",
+    "publie_le": "2026-12-22T12:48:45+00:00",
+    "titres_sources": [
+      "Budget 2027 : pensions et impôts des retraités, voici les mesures sacrifiées et celles maintenues, votre pouvoir d'achat directement concerné",
+      "Budget 2027 : pensions et impôts des retraités, voici les mesures sacrifiées et celles maintenues, votre pouvoir d'achat directement concerné"
+    ]
+  },
+  {
+    "titre": "Dr Jean-Michel Cohen valide un pain au lait sans sucres ajoutés",
+    "texte": "Le nutritionniste Dr Jean‑Michel Cohen recommande une seule marque de pain au lait disponible en supermarché, la qualifiant de « bon basique ». Il met en garde contre d’autres pains au lait riches en sucres, graisses et additifs.",
+    "rubrique": "alimentation",
+    "publie_le": "2026-12-22T12:48:45+00:00",
+    "titres_sources": [
+      "C'est la une seule marque de pain au lait validé par le Dr Jean-Michel Cohen au supermarché : \"C’est un bon basique\""
+    ]
   }
 ]
