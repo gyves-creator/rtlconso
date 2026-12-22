@@ -1,0 +1,33 @@
+{
+  "slug": "rappel-plusieurs-produits-carnes-presence-listeria",
+  "titre": "Rappel de plusieurs produits carnés pour présence de Listeria",
+  "chapeau": "Une série de rappels a été déclenchée ce mardi 22 /12 /2026 suite à la détection de Listeria monocytogenes dans différents produits alimentaires. Les consommateurs sont invités à ne plus consommer les articles concernés, à les rapporter ou les détruire et peuvent demander un remboursement.",
+  "corps": "## Fromage de tête conditionné en 1/2 – La Salaison du Champsaur\nProduit vendu en demi‑portion, identifié par le lot 3468310000559$pc14d2649. La date limite de consommation était le 1 janvier 2027. Commercialisé depuis le 11 décembre 2026, il était disponible dans les magasins Auchan et Gap de la zone Haute‑Alpes (05). Le rappel intervient pour la présence de Listeria monocytogenes. Les personnes ayant consommé le produit et présentant fièvre, maux de tête ou courbatures doivent consulter leur médecin. Il faut détruire le produit et le remboursement est proposé.\n\n## Cochonette en gelée – Charculor\nDeux références (600 g et 1 100 g) sont concernées, avec plusieurs numéros de lots (3327512642373, 3327516393332, 3327519034447, 3327519031118, 3327511642992) dont la date limite de consommation s’étend du 4 au 8 janvier 2027. Commercialisées depuis le 8 décembre 2026, elles étaient distribuées par Carrefour, Intermarché et Leclerc sur l’ensemble du territoire. La présence de Listeria monocytogenes a entraîné le conseil de ne plus consommer, de rapporter le produit au point de vente et de le détruire. Un remboursement est prévu.\n\n## Ballottine volaille fine champagne – Brient\nLe lot 0206242000000 a été rappelé dans le Finistère (29) via le point de vente E. Leclerc Kerlouan. Commercialisée depuis le 7 décembre 2026, la présence de Listeria monocytogenes justifie l’interdiction de consommation, le retour du produit au magasin et le contact avec le point de vente. Le remboursement est offert.\n\n## Magret de canard séché tranché – Les Treilles gourmandes\nLe produit de 90 g, origine France, porte le lot 3760404180261 avec les références 621110‑2311, 621110‑2411, 621110‑2611, date limite de consommation le 26 janvier 2027. Distribué chez Grand Frais sur tout le pays depuis le 7 décembre 2026, il a été rappelé pour Listeria monocytogenes. Les consignes sont de ne plus consommer, de rapporter le produit, de contacter le service consommateur et de le détruire. Un remboursement est proposé.\n\n## Chiffonnade de poulet – Beneli\nLe lot 3760454240137$9776000335, date limite de consommation le 10 janvier 2027, était vendu dans les magasins de proximité casher sur l’ensemble du territoire depuis le 1 décembre 2026. La présence de Listeria monocytogenes entraîne l’interdiction de consommation et le contact avec le service consommateur. Le remboursement est prévu.\n\n## Camembert fermier au lait cru – 5 Frères\nLe camembert, identifié par le lot 3770008396005, devait être consommé avant le 1 janvier 2027. Commercialisé depuis le 8 décembre 2026, il était disponible via les éleveurs de la coopérative Chartentonne sur tout le pays. La présence de Listeria monocytogenes conduit à ne plus consommer le produit. Un remboursement ou un échange est possible.\n\nDans tous les cas, les personnes présentant des symptômes tels que fièvre, maux de tête ou courbatures après consommation sont invitées à consulter leur médecin en mentionnant le produit consommé.",
+  "mots_cles": [
+    "rappel",
+    "Listeria",
+    "alimentaire",
+    "remboursement",
+    "sécurité"
+  ],
+  "rubrique": "rappels-produits",
+  "publie_le": "2026-12-22T17:18:41+00:00",
+  "photo": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c0/Supermarket-Aisle-TrafficControl-P1640011.jpg/1280px-Supermarket-Aisle-TrafficControl-P1640011.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "credit": "citytransportinfo",
+    "licence": "CC0",
+    "licence_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "page": "https://commons.wikimedia.org/wiki/File:Supermarket-Aisle-TrafficControl-P1640011.jpg",
+    "legende": "One way walking direction signs in a supermarket aisle, filmed during the spring 2020 Covid-19 pandemic",
+    "source": "Wikimedia Commons",
+    "cle": "commons:File:Supermarket-Aisle-TrafficControl-P1640011.jpg"
+  },
+  "sources": [
+    {
+      "media": "RappelConso (gouvernement)",
+      "titre": "Rappel : fromage de tête conditionné en 1/2 (la salaison du champsaur)",
+      "url": "https://rappel.conso.gouv.fr/fiche-rappel/24441/interne"
+    }
+  ],
+  "modele": "groq/openai/gpt-oss-120b"
+}
