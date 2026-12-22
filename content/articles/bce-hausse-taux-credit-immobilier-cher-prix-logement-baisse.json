@@ -1,0 +1,38 @@
+{
+  "slug": "bce-hausse-taux-credit-immobilier-cher-prix-logement-baisse",
+  "titre": "BCE : hausse des taux, crédit immobilier plus cher et prix du logement en baisse",
+  "chapeau": "Le 17 décembre 2026, la Banque centrale européenne a relevé ses taux directeurs de 0,25 point, marquant sa troisième augmentation de l'année. Cette décision devrait entraîner une hausse des taux moyens des prêts immobiliers en 2027, alors que les prix des logements ont déjà reculé de 1,1 % sur un an.",
+  "corps": "## Taux directeurs relevés de 0,25 point le 17 décembre 2026\nLa Banque centrale européenne (BCE) a procédé, le 17 décembre, à un nouveau relèvement de ses taux directeurs de 0,25 point, après les hausses de juin et de septembre. Cette mesure vise à contenir une inflation de 3,7 % observée en novembre 2026 dans la zone euro. Les établissements bancaires, qui avaient déjà anticipé la décision, ont ajusté leurs barèmes de décembre.\n\n## Impact sur les conditions de crédit immobilier\nActuellement, les taux moyens pratiqués se situent légèrement en‑deçà de 4 % pour les prêts sur 20 ans et au‑delà de 4 % pour ceux sur 25 ans, hors assurance emprunteur et garanties, conformément aux règles du Haut Conseil de Stabilité Financière (HCSF). Les emprunteurs aux profils les plus solides peuvent encore obtenir des décotes de 10 à 20 points. Les courtiers prévoient que, dès le premier semestre 2027, le taux moyen sur 20 ans pourrait atteindre 4,25 %. Une nouvelle hausse de la BCE en mars pousserait cette moyenne à 4,5 % au printemps.\n\nLa remontée des taux réduit directement la capacité d’emprunt des ménages. À mensualité identique, le montant finançable diminue, ce qui affaiblit la demande. Cette dynamique se reflète déjà sur le marché : les prix au mètre carré ont baissé de 1,1 % sur un an, selon les observations récentes. La pression sur le pouvoir d’achat immobilier se traduit donc par une correction à la baisse des valeurs résidentielles.\n\n## Que faire pour limiter l’impact ?\nFace à la hausse attendue, les experts recommandent de comparer les offres via des comparateurs en ligne ou de solliciter un courtier spécialisé, afin de maximiser les chances d’obtenir une décote. Les banques restent concurrentielles, surtout en début d’année, quand elles cherchent à attirer de nouveaux dossiers. Les emprunteurs sont ainsi encouragés à mettre les prêteurs en concurrence avant de finaliser leur projet.",
+  "mots_cles": [
+    "BCE",
+    "taux immobilier",
+    "prix logement",
+    "inflation",
+    "crédit"
+  ],
+  "rubrique": "banque-assurance",
+  "publie_le": "2026-12-22T13:18:51+00:00",
+  "photo": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/04/European_Central_Bank_Frankfurt_Germany_18_Feb_2023.jpg/1280px-European_Central_Bank_Frankfurt_Germany_18_Feb_2023.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "credit": "Norbert Nagel",
+    "licence": "CC BY-SA 4.0",
+    "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:European_Central_Bank_Frankfurt_Germany_18_Feb_2023.jpg",
+    "legende": "European Central Bank, Frankfurt, Germany",
+    "source": "Wikimedia Commons",
+    "cle": "commons:File:European Central Bank Frankfurt Germany 18 Feb 2023.jpg"
+  },
+  "sources": [
+    {
+      "media": "magnolia",
+      "titre": "BCE : une troisième hausse des taux directeurs en 2026",
+      "url": "https://www.magnolia.fr/actualites/immobilier/hausse-taux-bce-impact-credit-immobilier-2027"
+    },
+    {
+      "media": "Le Revenu",
+      "titre": "Immobilier : les prix des logements baissent sous l’effet de la remontée des taux de crédit",
+      "url": "https://www.lerevenu.com/investir-immobilier/prix-et-tendances/immobilier-les-prix-des-logements-baissent-sous-l-effet-de-la-remontee-des-taux-de-credit/"
+    }
+  ],
+  "modele": "groq/openai/gpt-oss-120b"
+}

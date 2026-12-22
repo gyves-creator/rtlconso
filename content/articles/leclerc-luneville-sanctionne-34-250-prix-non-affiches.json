@@ -1,0 +1,38 @@
+{
+  "slug": "leclerc-luneville-sanctionne-34-250-prix-non-affiches",
+  "titre": "Leclerc de Lunéville sanctionné 34 250 € pour prix non affichés",
+  "chapeau": "L’hypermarché Leclerc de Lunéville a été verbalisé d’une amende administrative de 34 250 € pour défaut de marquage du prix. La DGCCRF a constaté que plusieurs dizaines de références étaient exposées sans étiquette de prix.",
+  "corps": "## 34 250 € d’amende pour défaut d’étiquetage\nLe 15 décembre, la Direction générale de la concurrence, de la consommation et de la répression des fraudes (DGCCRF) a infligé à l’hypermarché Leclerc de Lunéville une sanction de 34 250 €.\nLors d’un contrôle, les agents ont relevé que des produits étaient présentés en rayon sans affichage de leur prix. Selon le communiqué de la DGCCRF, 155 références étaient concernées. Un autre compte‑rendu indique que 115 produits sur les 60 000 vendus dans le magasin manquaient d’étiquette.\nL’infraction a été qualifiée de « défaut de marquage du prix des produits destinés à la vente et exposés à la vue du public ». La direction de la DGCCRF a souligné que ces manquements sont préjudiciables aux consommateurs.\n\n## Réaction du magasin et conseils aux consommateurs\nPatrice Tonnon, directeur de l’hypermarché, a déclaré : « Il n’y a pas une volonté de cacher les prix ». Il a expliqué que l’absence d’étiquettes électroniques était due à des pannes ou à la chute des bornes, et que les clients pouvaient tout de même consulter les tarifs via les bornes en magasin ou l’application Leclerc.\nPour les clients confrontés à un produit sans prix affiché, il est recommandé de signaler l’anomalie à la DGCCRF via la plateforme SignalConso ou de s’adresser directement au service clientèle du magasin. En cas de doute sur le prix réel, le consommateur peut demander la confirmation du tarif avant l’achat.\nLa sanction rappelle l’obligation légale d’afficher clairement le prix de chaque produit exposé, condition essentielle de la transparence commerciale.",
+  "mots_cles": [
+    "Leclerc",
+    "DGCCRF",
+    "amende",
+    "prix",
+    "Lunéville"
+  ],
+  "rubrique": "arnaques-litiges",
+  "publie_le": "2026-12-22T13:19:07+00:00",
+  "photo": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/1/1a/Phishing_Stadtsparkasse_M%C3%BCnchen.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "credit": "unbekannt; wahrscheinlich: Betrüger",
+    "licence": "Public domain",
+    "licence_url": "",
+    "page": "https://commons.wikimedia.org/wiki/File:Phishing_Stadtsparkasse_M%C3%BCnchen.png",
+    "legende": "Phishing-E-Mail mit Sparkassenaussehen",
+    "source": "Wikimedia Commons",
+    "cle": "commons:File:Phishing Stadtsparkasse München.png"
+  },
+  "sources": [
+    {
+      "media": "ici",
+      "titre": "Lunéville : le E.Leclerc reçoit une amende de 34 250 euros de la DGCCRF pour ne pas avoir affiché certains prix",
+      "url": "https://www.ici.fr/grand-est/meurthe-et-moselle-54/luneville/luneville-le-e-leclerc-recoit-une-amende-de-34-250-euros-de-la-dgccrf-pour-ne-pas-avoir-affiche-certains-prix-1807462"
+    },
+    {
+      "media": "Actu.fr",
+      "titre": "Plus de 100 produits sans prix affiché : un hypermarché Leclerc sanctionné en Lorraine",
+      "url": "https://actu.fr/grand-est/luneville_54329/plus-de-100-produits-sans-prix-affiche-un-hypermarche-leclerc-sanctionne-en-lorraine_65208190.html"
+    }
+  ],
+  "modele": "groq/openai/gpt-oss-120b"
+}

@@ -208,5 +208,23 @@
     "titres_sources": [
       "Sécurité alimentaire : plus de 1 574 tonnes de produits dangereux saisies et détruits en 2026"
     ]
+  },
+  {
+    "titre": "L'Anses veut plafonner le cadmium dans les engrais phosphatés",
+    "texte": "Près d’un adulte sur deux dépasse les valeurs de référence pour le cadmium dans les sols agricoles. L’Anses propose de limiter la teneur de ce métal dans les engrais phosphatés, principale source de contamination.",
+    "rubrique": "alimentation",
+    "publie_le": "2026-12-22T13:19:22+00:00",
+    "titres_sources": [
+      "Cadmium : pourquoi l’Anses veut agir à la source, dans les sols agricoles"
+    ]
+  },
+  {
+    "titre": "Récoltes 2026 en forte baisse, prix des légumes en hausse",
+    "texte": "Les récoltes agricoles ont nettement reculé en 2026 en raison des canicules et de la sécheresse. L'Insee signale une forte hausse des prix des légumes, selon le premier bilan de l'année.",
+    "rubrique": "prix-pouvoir-achat",
+    "publie_le": "2026-12-22T13:19:22+00:00",
+    "titres_sources": [
+      "Récoltes en chute, prix des légumes en forte hausse... premier bilan d'une agriculture fragilisée en 2026"
+    ]
   }
 ]
