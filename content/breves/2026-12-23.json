@@ -162,5 +162,23 @@
     "titres_sources": [
       "Rappel : saucisse de foie fraîche (maison bertrand)"
     ]
+  },
+  {
+    "titre": "Forains : hausse des frais à Saint‑Nazaire dès 2027",
+    "texte": "À compter de 2027, les forains qui s'installent à Saint‑Nazaire paieraient davantage les forfaits et prestations. La ville ne prendrait plus en charge le raccordement ni la fourniture d’électricité.",
+    "rubrique": "energie",
+    "publie_le": "2026-12-23T10:48:44+00:00",
+    "titres_sources": [
+      "À partir de 2027, faire étape à Saint-Nazaire sera plus cher pour les forains"
+    ]
+  },
+  {
+    "titre": "Fromage sans additif repéré par Que Choisir Ensemble",
+    "texte": "L’association Que Choisir Ensemble aurait identifié un fromage industriel ne contenant généralement aucun additif. Ce produit est disponible dans les supermarchés.",
+    "rubrique": "alimentation",
+    "publie_le": "2026-12-23T10:48:44+00:00",
+    "titres_sources": [
+      "Les experts de Que Choisir Ensemble sont formels : ce fromage de supermarché ne contient « généralement aucun additif »"
+    ]
   }
 ]
