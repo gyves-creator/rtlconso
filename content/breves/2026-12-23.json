@@ -68,5 +68,25 @@
       "Noël sous pression : les prix alimentaires s'envolent à Chypre, beaucoup moins en Grèce",
       "Noël sous pression : les prix alimentaires s'envolent à Chypre, beaucoup moins en Grèce"
     ]
+  },
+  {
+    "titre": "Rappel de bonbons gélifiés au THC non autorisés",
+    "texte": "Le gouvernement aurait rappelé plusieurs bonbons gélifiés contenant du THC, dont les variétés sherbert swirl, black cherry soda et des gommes à la fraise 30 mg. Ces produits sont classés comme denrées alimentaires contenant des cannabinoïdes interdits et ne sont donc pas autorisés à la vente.",
+    "rubrique": "rappels-produits",
+    "publie_le": "2026-12-23T08:18:43+00:00",
+    "titres_sources": [
+      "Rappel : bonbons gélifiés au thc « sherbert swirl » (lemonade 10 mg d9 souvenir gummies) (lemonnade)",
+      "Rappel : bonbons gélifiés au thc « black cherry soda » (lemonade 10 mg d9 souvenir gummies) (lemonnade)",
+      "Rappel : gommes au thc 30 mg – usa – saveur fraise (strawberry), vendues en vrac (sans marque (vrac, fournisseur deli-hemp pro))"
+    ]
+  },
+  {
+    "titre": "Rappel de soupes Les Conserves de Pauline pour risque de botulisme",
+    "texte": "Le gouvernement aurait rappelé les soupes de la marque Les Conserves de Pauline en raison d’un défaut de maîtrise des barèmes de stérilisation, susceptible de laisser survivre le Clostridium botulinum, responsable du botulisme. Ce défaut pourrait permettre la présence du Clostridium botulinum, agent responsable du botulisme.",
+    "rubrique": "rappels-produits",
+    "publie_le": "2026-12-23T08:18:43+00:00",
+    "titres_sources": [
+      "Rappel : soupe (les conserves de pauline)"
+    ]
   }
 ]
