@@ -1,0 +1,33 @@
+{
+  "slug": "saracroche-application-gratuite-bloque-appels-indesirables-seduit-3",
+  "titre": "Saracroche, l’application gratuite qui bloque les appels indésirables, séduit 3 millions d’utilisateurs quotidiens",
+  "chapeau": "Camille Bouvat a lancé en mars 2025 une application gratuite de blocage d’appels, déjà utilisée chaque jour par trois millions de Français. L’outil attire entre 10 000 et 15 000 nouveaux téléchargements chaque jour, même sur un smartphone à 80 €.",
+  "corps": "## 3 millions d’utilisateurs quotidiens en France\nLe développeur toulousain, 39 ans, indique que son application Saracroche compte trois millions d’utilisateurs chaque jour sur le territoire français. Conçue pour filtrer les appels de démarcheurs, elle fonctionne sur les principaux systèmes d’exploitation mobiles et se veut accessible à tous.\n\n## 10 000 à 15 000 nouvelles installations chaque jour\nDepuis son lancement, l’application enregistre entre dix mille et quinze mille nouveaux utilisateurs chaque jour. Ce rythme d’adoption reflète l’engouement des consommateurs face aux sollicitations téléphoniques jugées intrusives.\n\n## Test réalisé sur un smartphone à 80 €\nPour vérifier la compatibilité, le créateur a acheté un téléphone bas de gamme au prix de 80 euros et a déclaré : « Il faut toujours tester sur un truc le plus lent possible du marché ». L’application fonctionne correctement sur cet appareil, ce qui rassure les utilisateurs disposant de modèles modestes.\n\n## Comment en profiter\nSaracroche est disponible gratuitement sur les boutiques d’applications officielles. Les usagers peuvent la télécharger, l’activer et configurer les filtres selon leurs préférences. En cas de dysfonctionnement, il est recommandé de signaler le problème via le service d’assistance intégré à l’application ou de contacter le développeur via l’adresse e‑mail fournie dans la description.\n\nL’application a valu à son créateur une nomination parmi les « Toulousains de l’année » de La Dépêche du Midi, soulignant l’impact de cette solution sur le quotidien des Français.",
+  "mots_cles": [
+    "blocage appels",
+    "application gratuite",
+    "consommateur",
+    "téléphonie indésirable",
+    "Camille Bouvat"
+  ],
+  "rubrique": "telecoms",
+  "publie_le": "2026-12-23T06:18:56+00:00",
+  "photo": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7b/Smartphone_di_varie_marche.png/1280px-Smartphone_di_varie_marche.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "credit": "The Tech Cheat",
+    "licence": "CC BY-SA 4.0",
+    "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Smartphone_di_varie_marche.png",
+    "legende": "smartphones di varie marche",
+    "source": "Wikimedia Commons",
+    "cle": "commons:File:Smartphone di varie marche.png"
+  },
+  "sources": [
+    {
+      "media": "La Dépêche",
+      "titre": "Toulousain de l'année 2026 : cloué au lit par une sciatique, Camille Bouvat a créé une des applications stars de l'année, qui vous débarrasse du démarchage téléphonique",
+      "url": "https://www.ladepeche.fr/2026/12/23/toulousain-de-lannee-2026-cloue-au-lit-par-une-sciatique-camille-bouvat-a-cree-une-des-applications-stars-de-lannee-qui-vous-debarrasse-du-demarchage-13709994.php"
+    }
+  ],
+  "modele": "groq/openai/gpt-oss-120b"
+}

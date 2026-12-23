@@ -1,0 +1,32 @@
+{
+  "slug": "rappel-rotis-porc-mini-saucissons-secs-salmonelles",
+  "titre": "Rappel de rôtis de porc et de mini saucissons secs pour salmonelles",
+  "chapeau": "Deux produits carnés distribués en France font l'objet d'un rappel sanitaire après détection de salmonella spp. Les consommateurs sont invités à ne plus consommer les articles concernés et à les rapporter en magasin pour obtenir un remboursement.",
+  "corps": "L'hypermarché Auchan de Poitiers Sud a retiré du rayon boucherie tous les rôtis de porc Orloff vendus entre le 14 et le 21 décembre 2026. La marque Auchan signale la présence de salmonella spp, responsable de la salmonellose, dans ces lots. Le risque sanitaire correspond à des troubles gastro‑intestinaux pouvant s’accompagner de fièvre et de maux de tête. Les consommateurs ayant acheté ce produit doivent cesser de le consommer, le rapporter au point de vente et contacter le service consommateur pour obtenir un remboursement.\n\n## Mini saucissons secs nature 75 g rappelés en France\n\nLeader Price, ainsi que les réseaux de distribution Franprix, Casino, Vival et Spar, ont lancé le rappel des mini saucissons secs nature de 75 g, lot 3263859453428, commercialisés depuis le 25 septembre 2026. La présence de salmonella spp a également été détectée, exposant les acheteurs à des infections alimentaires similaires. Le rappel s'applique à l'ensemble du territoire français. Les usagers sont priés de ne plus consommer le produit, de le rapporter dans le magasin où il a été acheté et de demander le remboursement prévu.\n\nDans les deux cas, les autorités sanitaires rappellent que la cuisson à cœur à +65 °C détruit les salmonelles si le produit doit être cuit avant consommation. En l'absence de symptômes dans les sept jours suivant la consommation, il n'est pas nécessaire de consulter un médecin, mais toute manifestation de diarrhée, vomissements, fièvre ou maux de tête doit conduire à un avis médical. Les démarches de remboursement sont prises en charge par les distributeurs concernés.",
+  "mots_cles": [
+    "rappel",
+    "salmonella",
+    "viande",
+    "consommateur",
+    "remboursement"
+  ],
+  "rubrique": "rappels-produits",
+  "publie_le": "2026-12-23T06:19:09+00:00",
+  "photo": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/22/Auchan%2C_Le_Pontet%2C_Vaucluse%2C_France.jpg/1280px-Auchan%2C_Le_Pontet%2C_Vaucluse%2C_France.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "credit": "Jean-Louis Zimmermann",
+    "licence": "CC BY 2.0",
+    "licence_url": "https://creativecommons.org/licenses/by/2.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Auchan,_Le_Pontet,_Vaucluse,_France.jpg",
+    "legende": "Auchan, Le Pontet, Vaucluse, France",
+    "source": "Wikimedia Commons"
+  },
+  "sources": [
+    {
+      "media": "RappelConso (gouvernement)",
+      "titre": "Rappel : rôti de porc orloff (auchan)",
+      "url": "https://rappel.conso.gouv.fr/fiche-rappel/24458/interne"
+    }
+  ],
+  "modele": "groq/openai/gpt-oss-120b"
+}
