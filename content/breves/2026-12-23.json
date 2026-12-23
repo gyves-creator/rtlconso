@@ -16,5 +16,27 @@
     "titres_sources": [
       "Rappel : rôti de porc orloff (auchan)"
     ]
+  },
+  {
+    "titre": "Tarifs carburants publiés 23 décembre 2026, stations les moins chères par région",
+    "texte": "Les tarifs des carburants en France sont publiés ce mercredi 23 décembre 2026. Des stations affichant les prix les plus bas sont répertoriées dans le Val‑d’Oise, l’Essonne, la Seine‑Saint‑Denis et les Hauts‑de‑Seine.",
+    "rubrique": "prix-pouvoir-achat",
+    "publie_le": "2026-12-23T06:48:44+00:00",
+    "titres_sources": [
+      "Prix des carburants : voici les tarifs en France ce mercredi 23 décembre 2026",
+      "Prix des carburants dans le Val-d'Oise : où trouver les stations les moins chères ce mercredi 23 décembre",
+      "Prix des carburants en Essonne : voici les stations les moins chères ce mercredi 23 décembre",
+      "Prix des carburants en Seine-Saint-Denis : voici les stations les moins chères ce mercredi 23 décembre"
+    ]
+  },
+  {
+    "titre": "Box 5G la moins chère la première année, comparée aux offres des opérateurs et alternatives 4G/satellite",
+    "texte": "Une box 5G, annoncée comme la moins chère la première année pour les foyers sans fibre, est proposée. Elle est comparée aux offres RED, Free, Bouygues, SFR, Orange ainsi qu’aux solutions 4G et satellite selon le coût, le débit et l’offre TV.",
+    "rubrique": "telecoms",
+    "publie_le": "2026-12-23T06:48:44+00:00",
+    "titres_sources": [
+      "Si vous n’avez pas accès à la fibre, cette box 5G est la moins chère la première année, frais compris",
+      "Si vous n’avez pas accès à la fibre, cette box 5G est la moins chère la première année, frais compris"
+    ]
   }
 ]
