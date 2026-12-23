@@ -1,0 +1,33 @@
+{
+  "slug": "58-belges-estiment-pouvoir-achat-baisse",
+  "titre": "58 % des Belges estiment que leur pouvoir d’achat a baissé",
+  "chapeau": "Le grand baromètre RTL Info‑Ipsos‑Le Soir révèle que plus de la moitié des Belges ressentent une perte de pouvoir d’achat sur l’année écoulée. Le sentiment varie fortement selon la région, l’âge et l’appartenance politique.",
+  "corps": "## 58 % des sondés déclarent une baisse de pouvoir d’achat\nSelon le baromètre RTL Info‑Ipsos‑Le Soir, 58 % des Belges pensent que leur pouvoir d’achat a diminué au cours des douze derniers mois, contre 36 % qui le jugent stable et seulement 6 % qui le voient augmenter. L’enquête, réalisée en ligne le 12 décembre 2026 auprès de 2 563 répondants de 18 ans et plus, repose sur un échantillon représentatif : 1 002 en Wallonie, 1 000 en Flandre et 561 à Bruxelles. La marge d’erreur maximale est de ±3,1 points pour chaque région.\n\n## Des écarts régionaux marqués\nEn Wallonie, 65 % des personnes interrogées perçoivent une détérioration, tandis que 7 % constatent une amélioration. À Bruxelles, 61 % ressentent une baisse et 12 % une hausse, le taux le plus élevé du pays. En Flandre, 54 % déclarent une perte, mais 5 % notent une amélioration, et 41 % jugent leur situation stable, le pourcentage le plus élevé de stabilité parmi les trois régions.\n\n## Influence de l’âge et du parti politique\nLe sentiment négatif augmente avec l’âge : 46 % des 18‑34 ans le ressentent, contre 60 % des 35‑54 ans et 64 % des 55 ans et plus. Chez les plus jeunes, 13 % signalent une amélioration, contre seulement 2 % chez les plus âgés. Au niveau partisan, les sympathisants du PTB affichent le taux le plus élevé de perception négative (75 %). Le PS (69 %) et le PVDA (66 %) suivent, tandis que les électeurs du CD&V (40 %) et de la N‑VA (44 %) sont les moins touchés. Les électeurs du MR se situent à 46 % de réponses négatives, avec 45 % estimant leur situation stable.\n\n## Répartition hommes‑femmes\nLes hommes (59 %) et les femmes (57 %) affichent des réponses très proches, montrant que le sentiment de perte de pouvoir d’achat touche l’ensemble de la population de façon quasi égale.",
+  "mots_cles": [
+    "pouvoir d'achat",
+    "Baromètre RTL",
+    "Belgique",
+    "satisfaction",
+    "sondage"
+  ],
+  "rubrique": "prix-pouvoir-achat",
+  "publie_le": "2026-12-23T10:19:10+00:00",
+  "photo": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/52/Ghent_April_2012-2.jpg/1280px-Ghent_April_2012-2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "credit": "Alvesgaspar",
+    "licence": "CC BY-SA 3.0",
+    "licence_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Ghent_April_2012-2.jpg",
+    "legende": "View of the Lys river in the centre of Ghent, Belgium.",
+    "source": "Wikimedia Commons",
+    "cle": "commons:File:Ghent April 2012-2.jpg"
+  },
+  "sources": [
+    {
+      "media": "RTL",
+      "titre": "Pouvoir d’achat : près de 6 Belges sur 10 se sentent plus pauvres qu’il y a un an",
+      "url": "https://www.rtl.be/actu/belgique/politique/pouvoir-dachat-pres-de-6-belges-sur-10-se-sentent-plus-pauvres-quil-y-un/2026-12-23/article/810817"
+    }
+  ],
+  "modele": "groq/openai/gpt-oss-120b"
+}

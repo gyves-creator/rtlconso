@@ -143,5 +143,24 @@
     "titres_sources": [
       "Mieux que le Livret A : 5,75 % brut avant le 15 janvier 2027, ce livret boosté va faire grimper votre épargne à un taux hallucinant"
     ]
+  },
+  {
+    "titre": "Charles, 1800 € de retraite, exclu du chèque énergie",
+    "texte": "Charles perçoit 1 800 € de retraite et de pension de réversion, mais il ne pourrait pas être éligible au chèque énergie. Il ne bénéficierait donc d’aucune aide de ce dispositif.",
+    "rubrique": "energie",
+    "publie_le": "2026-12-23T10:19:15+00:00",
+    "titres_sources": [
+      "Avec 1800 euros de retraite et de pension de réversion, Charles n’a pas le droit au chèque énergie : \"Je suis un pigeon et une vache à lait\"",
+      "Avec 1800 euros de retraite et de pension de réversion, Charles n’a pas le droit au chèque énergie : « Je suis un pigeon et une vache à lait »"
+    ]
+  },
+  {
+    "titre": "Saucisse de foie Maison Bertrand non conforme microbiologique",
+    "texte": "Une non‑conformité microbiologique a été détectée sur la saucisse de foie fraîche de la marque Maison Bertrand. Les analyses ont révélé la présence d’Escherichia coli et de Salmonella spp.",
+    "rubrique": "rappels-produits",
+    "publie_le": "2026-12-23T10:19:15+00:00",
+    "titres_sources": [
+      "Rappel : saucisse de foie fraîche (maison bertrand)"
+    ]
   }
 ]
