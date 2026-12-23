@@ -254,5 +254,23 @@
     "titres_sources": [
       "Assurance automobile: la responsabilité civile augmentera d’environ 12 % dès janvier 2027"
     ]
+  },
+  {
+    "titre": "Livret A en retrait de plus de 10 milliards en 2026",
+    "texte": "Le Livret A devrait clôturer 2026 en retrait, avec plus de 10 milliards d’euros retirés au cours de l’année, selon l’AGEFI. La décollecte ralentirait en novembre mais la tendance négative resterait, sauf si le rendement augmentait dès le 1er février, ce qui pourrait inverser la situation.",
+    "rubrique": "banque-assurance",
+    "publie_le": "2026-12-23T14:48:45+00:00",
+    "titres_sources": [
+      "Le Livret A va finir l’année dans le rouge"
+    ]
+  },
+  {
+    "titre": "EDF OPA prévoit diversification des ventes à terme en 2027",
+    "texte": "L’Obligation d’Achat d’EDF envisagerait de diversifier ses ventes à terme dès 2027. La valeur exacte de l’électricité produite par les panneaux solaires français en juillet 2027 ne serait connue qu’après sa vente, bien qu’une partie puisse être estimée.",
+    "rubrique": "energie",
+    "publie_le": "2026-12-23T14:48:45+00:00",
+    "titres_sources": [
+      "Électricité renouvelable : pourquoi EDF Obligation d’Achat va diversifier ses ventes à terme en 2027"
+    ]
   }
 ]
