@@ -88,5 +88,23 @@
     "titres_sources": [
       "Rappel : soupe (les conserves de pauline)"
     ]
+  },
+  {
+    "titre": "Décollecte nette du Livret A : 590 M€ retirés en novembre",
+    "texte": "Les Français ont retiré 590 M€ de leurs Livrets A en novembre, soit plus que les dépôts. Cette différence crée une décollecte nette, signe d’un désengagement des épargnants.",
+    "rubrique": "banque-assurance",
+    "publie_le": "2026-12-23T08:48:54+00:00",
+    "titres_sources": [
+      "Des retraits bien plus massifs que les dépôts : les épargnants continuent de se détourner du Livret A"
+    ]
+  },
+  {
+    "titre": "Anthrax au Kenya : risque lié à la viande d’hippopotame",
+    "texte": "Une épidémie d’anthrax a été signalée dans le comté de Kilifi, au Kenya, où des cas sont liés à la consommation de viande d’hippopotame. Les autorités soulignent le danger de consommer des animaux morts dans des circonstances inconnues.",
+    "rubrique": "alimentation",
+    "publie_le": "2026-12-23T08:48:54+00:00",
+    "titres_sources": [
+      "Viande d'hippopotame et épidémie d'anthrax au Kenya : faut-il s'inquiéter des risques alimentaires ?"
+    ]
   }
 ]
