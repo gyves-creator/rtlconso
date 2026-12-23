@@ -1,0 +1,32 @@
+{
+  "slug": "prix-gaz-143-quatre-ans-impact-budget-francais",
+  "titre": "Prix du gaz +143 % en quatre ans : impact sur le budget des Français",
+  "chapeau": "Le prix du gaz a bondi de 143 % entre 2022 et 2026, atteignant 206,26 € le mégawattheure au 1er décembre. Cette flambée alimente la précarité énergétique, 89 % des foyers déclarant être très inquiets du poids de leurs factures.",
+  "corps": "## Hausse de 143 % du prix du gaz en quatre ans\nSelon l’Insee, le tarif du gaz naturel a progressé de 143 % depuis 2022, passant de 140,10 € à 206,26 € le mégawattheure le 1er décembre 2026, après le déclenchement du conflit au Moyen‑Orient. Sur la même période, le fioul a augmenté de 122 % et l’électricité de 22 %. En comparaison, l’inflation globale en novembre 2026 s’établissait à +2,8 % sur un an, tandis que les prix de l’énergie ont grimpé de 18,6 % sur la même période, bien au‑delà des services (+2,3 %) et de l’alimentation (+1,3 %).\n\n## Près de 90 % des foyers inquiets du poids des factures\nLe baromètre « énergie‑info » du médiateur national de l’énergie indique que 89 % des ménages interrogés en 2026 se déclarent préoccupés par le poids financier des factures d’énergie, et 86 % estiment que ces factures pèsent lourdement sur leur budget. Le même sondage, mené auprès de 2 000 personnes, révèle que 34 % ont rencontré des difficultés à régler leurs factures d’électricité ou de gaz, contre 18 % en 2020.\n\n## Jeunes et ménages modestes les plus exposés\nStéphanie Cayrol, cheffe du service information et communication du médiateur national de l’énergie, précise que les foyers modestes et les personnes de moins de 35 ans, souvent en début de vie active ou encore étudiantes, sont les plus vulnérables. Face à la hausse, certains adoptent des pratiques de restriction énergétique, comme réduire le chauffage, le limiter dans le temps ou le couper complètement, une forme de sobriété contrainte.\n\n## Que faire en cas de difficulté ?\nLe médiateur national de l’énergie a identifié plusieurs pistes pour lutter contre la précarité énergétique, dont le recours à des programmes de rénovation énergétique d’envergure. Les consommateurs confrontés à des factures difficiles à payer peuvent se rapprocher du médiateur national de l’énergie pour obtenir des informations sur les aides disponibles et les solutions de régularisation.",
+  "mots_cles": [
+    "gaz",
+    "inflation énergie",
+    "précarité énergétique",
+    "médiateur énergie",
+    "factures"
+  ],
+  "rubrique": "energie",
+  "publie_le": "2026-12-23T17:19:21+00:00",
+  "photo": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/39/Republique-MNE-H-RVB.jpg/1280px-Republique-MNE-H-RVB.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "credit": "Médiateur national de l'énergie",
+    "licence": "CC BY-SA 4.0",
+    "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Republique-MNE-H-RVB.jpg",
+    "legende": "médiateur national de l'énergie, institution publique indépendante",
+    "source": "Wikimedia Commons"
+  },
+  "sources": [
+    {
+      "media": "Challenges",
+      "titre": "+ 143 % en quatre ans pour le prix du gaz : jusqu’où ira la flambée de l’énergie qui étrangle le budget des Français ?",
+      "url": "https://www.challenges.fr/entreprise/energie/143-en-quatre-ans-pour-le-prix-du-gaz-jusquou-ira-la-flambee-de-lenergie-qui-etrangle-le-budget-des-francais_647783"
+    }
+  ],
+  "modele": "groq/openai/gpt-oss-120b"
+}
