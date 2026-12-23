@@ -1,0 +1,33 @@
+{
+  "slug": "retraits-nets-590-m-livret-novembre",
+  "titre": "Retraits nets de 590 M€ sur le Livret A en novembre",
+  "chapeau": "En novembre, les Français ont retiré 590 millions d’euros de plus qu’ils n’en ont versés sur le Livret A, selon la Caisse des Dépôts. Le même phénomène touche le Livret de développement durable et solidaire, dont l’encours a baissé de 380 millions d’euros sur la même période.",
+  "corps": "## 590 M€ de désengagement sur le Livret A\nEn novembre, les mouvements nets sur le Livret A sont négatifs : les retraits ont dépassé les dépôts de 590 millions d’euros. Cette tendance, qui se confirme presque chaque mois, reflète une préférence croissante pour d’autres placements, notamment l’assurance vie, dont les rendements sont perçus comme supérieurs.\n\n## Le LDDS suit la même dynamique\nLe Livret de développement durable et solidaire (LDDS) a enregistré une perte d’encours de 380 millions d’euros en novembre. Les deux livrets partagent un taux de rémunération identique, fixé à 1,7 %, ce qui les rend moins attractifs face à des solutions d’épargne offrant des rendements plus élevés.\n\n## Encours toujours massifs malgré les retraits\nÀ la clôture du mois, les Français détenaient encore 439,5 milliards d’euros sur leurs Livrets A et 162,7 milliards d’euros sur leurs LDDS. Le Livret d’épargne populaire (LEP), qui propose un taux de 2,5 % sous conditions de ressources, a enregistré un afflux net de 150 millions d’euros, mais son encours a tout de même reculé de près de 5 milliards d’euros depuis le début de l’année.\n\nLe taux du Livret A, calculé en partie sur l’inflation, devrait être revu à la hausse à partir de février 2027, avec une possible augmentation jusqu’à 2,5 %. Le plafond de dépôt, actuellement fixé à 22 950 euros, resterait inchangé. Cette évolution pourrait relancer l’attractivité du produit au début de l’année prochaine.",
+  "mots_cles": [
+    "Livret A",
+    "retraits",
+    "taux d'intérêt",
+    "LDDS",
+    "épargne"
+  ],
+  "rubrique": "banque-assurance",
+  "publie_le": "2026-12-23T13:18:45+00:00",
+  "photo": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fa/Nexo_Crypto_Credit_Card.jpg/1280px-Nexo_Crypto_Credit_Card.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "credit": "XoMEoX",
+    "licence": "CC BY 4.0",
+    "licence_url": "https://creativecommons.org/licenses/by/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Nexo_Crypto_Credit_Card.jpg",
+    "legende": "Nexo Crypto Credit Card",
+    "source": "Wikimedia Commons",
+    "cle": "commons:File:Nexo Crypto Credit Card.jpg"
+  },
+  "sources": [
+    {
+      "media": "CNEWS",
+      "titre": "Livret A : les Français continuent de retirer leur argent du produit d'épargne le plus populaire",
+      "url": "https://www.cnews.fr/france/2026-12-23/livret-les-francais-continuent-de-retirer-leur-argent-du-produit-depargne-le-plus"
+    }
+  ],
+  "modele": "groq/openai/gpt-oss-120b"
+}

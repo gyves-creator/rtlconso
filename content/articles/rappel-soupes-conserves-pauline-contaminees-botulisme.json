@@ -1,0 +1,33 @@
+{
+  "slug": "rappel-soupes-conserves-pauline-contaminees-botulisme",
+  "titre": "Rappel des soupes Les Conserves de Pauline contaminées au botulisme",
+  "chapeau": "Les soupes de la marque Les Conserves de Pauline sont rappelées dans le Haut‑Rhin en raison d’une stérilisation non maîtrisée, exposant les consommateurs au risque de botulisme. Les produits doivent être retournés en magasin pour obtenir un remboursement.",
+  "corps": "## Lots et points de vente concernés\nLes soupes concernées portent les références suivantes : potimarron, butternut, potimarron châtaigne, potiron rouge vif d’estampe, potiron musqué de Provence, velouté asperges, velouté chou‑fleur, lentilles corail, patate douce et légumes d’hiver. Elles sont identifiées par les numéros de lot :\n- 3770003682639\n- 3770003682851\n- 3770003682028\n- 3770003682912\n- 3770003682035\n- 3770003682608\n- 3770003682646\n- 3770003682516\n- 3770003682950\n- 3770003682837\nTous ces lots ont une date de consommation recommandée du 1 juin 2023 au 22 décembre 2026. Ils ont été commercialisés à partir du 1 juin 2023 et sont distribués chez Leclerc, La Ferme la Pommaraie et La Ferme du Château, uniquement dans le département du Haut‑Rhin (68). \n\n## Risque sanitaire et consignes\nLe défaut de maîtrise des barèmes de stérilisation peut entraîner la présence du *Clostridium botulinum*, responsable du botulisme. Cette maladie rare se manifeste par des troubles neurologiques tels que vision floue, paupières tombantes, difficultés d’élocution ou de déglutition, sécheresse buccale et faiblesse musculaire, apparaissant généralement entre 12 et 72 heures après ingestion, voire jusqu’à 10 jours.\nLes personnes ayant consommé ces soupes et présentant de tels symptômes dans les dix jours suivant la prise doivent consulter immédiatement un médecin et mentionner le produit, le lieu et la date d’achat. En l’absence de symptômes après ce délai, il n’est pas nécessaire de consulter.\n\n## Conduite à tenir et remboursement\nIl est impératif de ne plus consommer les soupes concernées et de les rapporter au point de vente où elles ont été achetées. Le remboursement du produit sera effectué par le commerçant.",
+  "mots_cles": [
+    "soupe",
+    "botulisme",
+    "rappel produit",
+    "Les Conserves de Pauline",
+    "Haut‑Rhin"
+  ],
+  "rubrique": "rappels-produits",
+  "publie_le": "2026-12-23T13:20:32+00:00",
+  "photo": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/6/64/LIDL%2C_Shelf_-_geograph.org.uk_-_6124679.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "credit": "Stephen Craven",
+    "licence": "CC BY-SA 2.0",
+    "licence_url": "https://creativecommons.org/licenses/by-sa/2.0",
+    "page": "https://commons.wikimedia.org/wiki/File:LIDL,_Shelf_-_geograph.org.uk_-_6124679.jpg",
+    "legende": "LIDL, Shelf",
+    "source": "Wikimedia Commons",
+    "cle": "commons:File:LIDL, Shelf - geograph.org.uk - 6124679.jpg"
+  },
+  "sources": [
+    {
+      "media": "RappelConso (gouvernement)",
+      "titre": "Rappel : soupe (les conserves de pauline)",
+      "url": "https://rappel.conso.gouv.fr/fiche-rappel/24462/interne"
+    }
+  ],
+  "modele": "groq/openai/gpt-oss-120b"
+}
