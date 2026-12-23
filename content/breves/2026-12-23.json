@@ -124,5 +124,24 @@
     "titres_sources": [
       "Livret A : les retraits se poursuivent en novembre, confirmant la désaffection des Français"
     ]
+  },
+  {
+    "titre": "La France en tête du classement européen des connexions fixes",
+    "texte": "La France se place en tête du classement européen de la qualité des connexions fixes. Les opérateurs proposent désormais des box jusqu’à 8 Gb/s, soulevant la question du prix à payer pour ces débits très élevés.",
+    "rubrique": "telecoms",
+    "publie_le": "2026-12-23T09:48:49+00:00",
+    "titres_sources": [
+      "Internet : faut-il vraiment payer plus cher pour une box à 8 Gb/s ?",
+      "Internet : faut-il vraiment payer plus cher pour une box à 8 Gb/s ?"
+    ]
+  },
+  {
+    "titre": "Un nouveau livret propose 5,75 % brut jusqu’en 2027",
+    "texte": "Un livret boosté offre un taux brut de 5,75 % jusqu’au 15 janvier 2027, bien supérieur au Livret A. Cette rémunération attire les épargnants face à la moindre attractivité du Livret A.",
+    "rubrique": "banque-assurance",
+    "publie_le": "2026-12-23T09:48:49+00:00",
+    "titres_sources": [
+      "Mieux que le Livret A : 5,75 % brut avant le 15 janvier 2027, ce livret boosté va faire grimper votre épargne à un taux hallucinant"
+    ]
   }
 ]
