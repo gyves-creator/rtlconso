@@ -1,0 +1,33 @@
+{
+  "slug": "rappel-pates-parepous-180-g-200-g-defaut-sterilisation",
+  "titre": "Rappel des pâtes Parepous 180 g et 200 g – défaut de stérilisation",
+  "chapeau": "Les pâtes Parepous 180 g et 200 g de la marque Délices de Guyane sont rappelées en raison d'un défaut de stérilisation et d'étanchéité. Les consommateurs doivent cesser de les consommer et les rapporter pour obtenir un remboursement.",
+  "corps": "## Parepous 180 g et 200 g rappelés sur tout le territoire\n\nSelon la fiche officielle du service public, les paquets de pâtes « Parepous » conditionnés en formats 180 g et 200 g, commercialisés depuis le 1 février 2025, font l’objet d’un rappel. Le rappel concerne le lot identifié par le code 3760033990064, valable pour tous les lots, avec une date de durabilité minimale comprise entre le 1 février 2027 et le 31 mars 2028. La distribution s’est faite dans l’ensemble du territoire français.\n\nLe motif du rappel porte sur un défaut de stérilisation, ainsi que sur des problèmes d’étanchéité (micro‑fuites, thermoscellage défectueux) et d’anomalies de conditionnement. Ces défauts entraînent une absence de garantie sanitaire satisfaisante, exposant les consommateurs à un danger potentiel pour la santé.\n\n## Consignes de retrait et remboursement\n\nLes autorités sanitaires recommandent de ne plus consommer les produits concernés et de les rapporter immédiatement au point de vente où ils ont été achetés. Les consommateurs peuvent également détruire les paquets s’ils ne souhaitent pas les retourner. Le fabricant a indiqué que le remboursement sera effectué aux personnes ayant présenté le produit retourné.\n\nLes points de vente concernés sont répertoriés dans la liste fournie par le service public. Les consommateurs sont invités à se rapprocher du commerçant pour connaître les modalités exactes de remboursement.",
+  "mots_cles": [
+    "rappel",
+    "alimentaire",
+    "stérilisation",
+    "Délices de Guyane",
+    "consommateur"
+  ],
+  "rubrique": "rappels-produits",
+  "publie_le": "2026-12-24T06:20:19+00:00",
+  "photo": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/42/Rayon_p%C3%A2tes_s%C3%A8ches_d%27un_supermarch%C3%A9_%C3%A0_Rome%2C_en_Italie.png/1280px-Rayon_p%C3%A2tes_s%C3%A8ches_d%27un_supermarch%C3%A9_%C3%A0_Rome%2C_en_Italie.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "credit": "Thomas Housieaux",
+    "licence": "CC BY 4.0",
+    "licence_url": "https://creativecommons.org/licenses/by/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Rayon_p%C3%A2tes_s%C3%A8ches_d%27un_supermarch%C3%A9_%C3%A0_Rome,_en_Italie.png",
+    "legende": "Dried pasta bags aisle in an Italian supermarket",
+    "source": "Wikimedia Commons",
+    "cle": "commons:File:Rayon pâtes sèches d'un supermarché à Rome, en Italie.png"
+  },
+  "sources": [
+    {
+      "media": "RappelConso (gouvernement)",
+      "titre": "Rappel : parepous 180g et 200g (delices de guyane)",
+      "url": "https://rappel.conso.gouv.fr/fiche-rappel/24483/interne"
+    }
+  ],
+  "modele": "groq/openai/gpt-oss-120b"
+}

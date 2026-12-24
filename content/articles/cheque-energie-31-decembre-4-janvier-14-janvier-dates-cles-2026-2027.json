@@ -1,0 +1,38 @@
+{
+  "slug": "cheque-energie-31-decembre-4-janvier-14-janvier-dates-cles-2026-2027",
+  "titre": "Chèque énergie : 31 décembre, 4 janvier, 14 janvier, dates clés 2026‑2027",
+  "chapeau": "Le dispositif du chèque énergie modifie son calendrier pour la fin 2026 et le début 2027. Trois échéances – le 31 décembre, le 4 janvier et le 14 janvier – déterminent la possibilité de demander l’aide et la réception du premier envoi.",
+  "corps": "## 31 décembre 2026 : clôture du guichet de réclamation\nLes ménages qui n’ont pas reçu le chèque énergie 2026 doivent déposer leur demande avant le 31 décembre. L’administration précise que toute nouvelle demande après cette date sera rejetée. Les dossiers peuvent être soumis en ligne ou par courrier, après appel préalable au numéro vert 0 805 204 805. Le site officiel sera indisponible du 24 décembre 12 h au 28 décembre 8 h, puis du 31 décembre 12 h au 4 janvier 8 h, ce qui rend impossible toute démarche en ligne pendant ces créneaux.\n\n## 4 janvier 2027 : mise à jour du simulateur d’éligibilité\nÀ compter du 4 janvier, l’espace personnel des bénéficiaires affichera les nouvelles informations d’éligibilité et le simulateur sera actualisé. Les critères restent les mêmes : revenu fiscal de référence inférieur à 11 000 € par unité de consommation (UC) – 1 UC pour la première personne, 0,5 UC pour la seconde, 0,3 UC pour chaque autre membre – et possession d’un contrat d’électricité actif. Le montant du chèque varie entre 48 € et 277 € selon la composition du foyer et les ressources.\n\n## 14 janvier 2027 : premiers envois et ouverture du guichet 2027\nLe 14 janvier, l’administration déclenchera les premiers envois postaux automatiques aux foyers identifiés. Le même jour, le guichet de réclamation pour l’année 2027 ouvrira afin que les foyers non identifiés puissent formuler une demande. D’après MoneyVox, 4,6 millions de ménages recevront le chèque automatiquement, soit 100 000 de plus que l’an passé, tandis que sur un total de 5,1 millions de bénéficiaires potentiels, environ 500 000 devront encore se manifester.\n\n**À faire** : vérifier son éligibilité dès que le simulateur est à jour, déposer la demande avant le 31 décembre si le chèque 2026 n’a pas été reçu, et, le cas échéant, se rendre dans une maison France Services ou appeler le 0 805 204 805 pour obtenir de l’aide.",
+  "mots_cles": [
+    "chèque énergie",
+    "dates clés",
+    "éligibilité",
+    "demande",
+    "maintenance"
+  ],
+  "rubrique": "energie",
+  "publie_le": "2026-12-24T06:19:24+00:00",
+  "photo": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/1a/1896_-_Cochinchine_-_Sa%C3%AFgon_-_Palais_du_Gouvernement_G%C3%A9n%C3%A9ral.jpg/1280px-1896_-_Cochinchine_-_Sa%C3%AFgon_-_Palais_du_Gouvernement_G%C3%A9n%C3%A9ral.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "credit": "Salles, André (1860-1929)",
+    "licence": "Public domain",
+    "licence_url": "",
+    "page": "https://commons.wikimedia.org/wiki/File:1896_-_Cochinchine_-_Sa%C3%AFgon_-_Palais_du_Gouvernement_G%C3%A9n%C3%A9ral.jpg",
+    "legende": "Palais du Gouvernement Général en Cochinchine",
+    "source": "Wikimedia Commons",
+    "cle": "commons:File:1896 - Cochinchine - Saïgon - Palais du Gouvernement Général.jpg"
+  },
+  "sources": [
+    {
+      "media": "Planet",
+      "titre": "Chèque énergie : trois échéances à connaître avant la fin 2026 et début 2027",
+      "url": "https://www.planet.fr/cheque-energie-trois-echeances-a-connaitre-avant-la-fin-2026-et-debut-2027.3001013.817026.html"
+    },
+    {
+      "media": "MoneyVox",
+      "titre": "Chèque énergie : 31 décembre, 4 janvier et 14 janvier, trois dates à retenir en 2026 et 2027",
+      "url": "https://www.moneyvox.fr/energie/actualites/111866/cheque-energie-31-decembre-4-janvier-et-14-janvier-trois-dates-a-retenir-en-2026-et-2027"
+    }
+  ],
+  "modele": "groq/openai/gpt-oss-120b"
+}
