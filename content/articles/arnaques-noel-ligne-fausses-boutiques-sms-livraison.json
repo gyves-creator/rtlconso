@@ -1,0 +1,33 @@
+{
+  "slug": "arnaques-noel-ligne-fausses-boutiques-sms-livraison",
+  "titre": "Arnaques de Noël en ligne : fausses boutiques et SMS de livraison",
+  "chapeau": "Les cybercriminels intensifient leurs escroqueries pendant les fêtes, en créant des boutiques fictives aux prix alléchants. Les autorités et associations alertent sur les risques de contrefaçons, de non‑livraison et de phishing aux frais de douane.",
+  "corps": "## Fausses boutiques et offres trop belles pour être vraies\nLe commerce électronique, désormais incontournable des achats de Noël, attire les fraudeurs qui reproduisent l’apparence de sites reconnus. Les consommateurs paient souvent pour des produits qui ne sont jamais expédiés ou qui se révèlent être des contrefaçons de mauvaise qualité. L’Office fédéral de la cybersécurité (OFCS) signale que les escrocs utilisent désormais des textes et des images générés par l’intelligence artificielle, rendant plus difficile la détection des sites frauduleux. La Fondation pour la protection des consommateurs souligne que les erreurs de rédaction autrefois typiques des arnaques ont disparu grâce à ces outils, renforçant le caractère professionnel des faux sites.\n\n## Phishing aux frais de douane et livraisons fictives\nParallèlement, les attaques par hameçonnage se multiplient. De nombreux internautes reçoivent des SMS prétendant provenir de services de livraison et demandant le paiement d’un supplément, souvent présenté comme des droits de douane ou des frais de transport. Les montants demandés restent volontairement bas pour inciter à régler rapidement. Selon une étude Ipsos commandée par Helvetia, 42 % des fraudes liées aux achats en ligne concernent ce type d’arnaque, ce qui en fait la forme la plus répandue de cybercriminalité en Suisse.\n\n## Produits les plus ciblés et recommandations pratiques\nL’Association suisse du commerce et Stop Piracy constatent une hausse des contrefaçons, notamment dans les secteurs de l’électronique, des vêtements de marque, des bijoux et des montres. Face à ces menaces, les experts conseillent de vérifier l’identité du vendeur, d’analyser les avis avec prudence, d’utiliser exclusivement des moyens de paiement sécurisés (ex. carte bancaire avec 3‑DS) et d’éviter de cliquer sur les liens contenus dans des SMS inattendus. En cas de doute, il est recommandé de signaler le site ou le message suspect sur la plateforme SignalConso.",
+  "mots_cles": [
+    "arnaque",
+    "Noël",
+    "achats en ligne",
+    "fraude",
+    "cybersécurité"
+  ],
+  "rubrique": "arnaques-litiges",
+  "publie_le": "2026-12-24T13:18:48+00:00",
+  "photo": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/24/Bundesamt_f%C3%BCr_Cybersicherheit_und_Eidgen%C3%B6ssische_Ausgleichskasse.jpg/1280px-Bundesamt_f%C3%BCr_Cybersicherheit_und_Eidgen%C3%B6ssische_Ausgleichskasse.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "credit": "Hadi",
+    "licence": "CC0",
+    "licence_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "page": "https://commons.wikimedia.org/wiki/File:Bundesamt_f%C3%BCr_Cybersicherheit_und_Eidgen%C3%B6ssische_Ausgleichskasse.jpg",
+    "legende": "Bundesamt für Cybersicherheit und Eidgenössische Ausgleichskasse",
+    "source": "Wikimedia Commons",
+    "cle": "commons:File:Bundesamt für Cybersicherheit und Eidgenössische Ausgleichskasse.jpg"
+  },
+  "sources": [
+    {
+      "media": "bluewin",
+      "titre": "Cadeaux de dernière minute: attention aux arnaques de Noël !",
+      "url": "https://www.bluewin.ch/fr/tech-et-digital/le-gouvernement-federal-met-en-garde-contre-les-escroqueries-de-noel-voici-les-stratagemes-perfides-li.3727334"
+    }
+  ],
+  "modele": "groq/openai/gpt-oss-120b"
+}

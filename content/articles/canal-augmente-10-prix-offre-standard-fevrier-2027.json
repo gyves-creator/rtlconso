@@ -1,0 +1,32 @@
+{
+  "slug": "canal-augmente-10-prix-offre-standard-fevrier-2027",
+  "titre": "Canal+ augmente de 10 % le prix de son offre standard dès février 2027",
+  "chapeau": "Canal+ informe ses abonnés d’une hausse de 10 % de son abonnement de base, qui passe de 19,99 € à 21,99 € par mois à compter du 1er février 2027. Cette majoration s’appliquera au moment du renouvellement du contrat, mais les clients peuvent résilier avant pour éviter le nouveau tarif.",
+  "corps": "## Passage de 19,99 € à 21,99 € au 1er février 2027\nCanal+ a envoyé un courrier le 22 décembre aux titulaires d’abonnements, annonçant que, dès le 1er février 2027, la première offre mensuelle sera facturée 21,99 € TTC, contre 19,99 € auparavant. Le groupe justifie cet ajustement par la hausse de la TVA sur la télévision payante, qui doit passer à 20 % le 1er janvier 2027, suite au budget 2027 encore soumis au Conseil constitutionnel. Le calcul de la hausse dépasse légèrement le simple effet de la TVA, la différence restant non détaillée par Canal+.\n\n## Possibilité de résiliation avant le renouvellement\n« Pour la grande majorité des abonnés, cette hausse tarifaire interviendra au renouvellement de leur contrat », a précisé une porte‑parole du groupe à l’AFP. Ainsi, la nouvelle tarification ne s’appliquera qu’au moment du renouvellement de chaque contrat. Les abonnés qui souhaitent éviter le nouveau prix peuvent résilier leur abonnement avant la date de reconduction. La procédure de résiliation doit être effectuée auprès du service client de Canal+, en respectant les conditions contractuelles habituelles.\n\n## Conseils pratiques aux abonnés\nPour vérifier l’impact de la hausse, il est recommandé de comparer le détail du mail reçu avec la dernière facture, en portant une attention particulière aux promotions expirées ou aux options ajoutées récemment. En cas de doute, le consommateur peut contacter le service client de Canal+ pour confirmer la date de renouvellement et les modalités de résiliation. Si la résiliation est engagée, il convient de conserver l’accusé de réception du courrier ou l’email de confirmation, afin de disposer d’une preuve en cas de litige.\n\n## Impact fiscal de la mesure\nLe passage de la TVA de 10 % à 20 % sur l’ensemble du prix de l’abonnement aurait un effet maximal de 9,1 % d’augmentation, selon les calculs fournis par le groupe. La hausse annoncée de 10 % dépasse donc légèrement ce plafond, laissant supposer d’autres facteurs de tarification non précisés dans la communication officielle.",
+  "mots_cles": [
+    "Canal+",
+    "hausse tarifaire",
+    "TVA",
+    "abonnement télévision"
+  ],
+  "rubrique": "telecoms",
+  "publie_le": "2026-12-24T13:19:26+00:00",
+  "photo": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a0/Canal_de_la_Peyrade%2C_S%C3%A8te%2C_H%C3%A9rault_01.jpg/1280px-Canal_de_la_Peyrade%2C_S%C3%A8te%2C_H%C3%A9rault_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "credit": "Christian Ferrer",
+    "licence": "CC BY-SA 3.0",
+    "licence_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Canal_de_la_Peyrade,_S%C3%A8te,_H%C3%A9rault_01.jpg",
+    "legende": "Canal de la Peyrade, Sète , Hérault , France .",
+    "source": "Wikimedia Commons",
+    "cle": "commons:File:Canal de la Peyrade, Sète, Hérault 01.jpg"
+  },
+  "sources": [
+    {
+      "media": "JeChange",
+      "titre": "Canal+ augmente ses abonnements de 10 % au 1er février 2027 à cause de la hausse de TVA",
+      "url": "https://www.jechange.fr/telecom/internet/news/canal-plus-hausse-10-pourcent-1er-fevrier-2027-tva-abonnements-resiliation"
+    }
+  ],
+  "modele": "groq/openai/gpt-oss-120b"
+}
