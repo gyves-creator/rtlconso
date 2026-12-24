@@ -101,5 +101,33 @@
     "titres_sources": [
       "LU, Société Générale, Barilla… En 2026, ils vous ont pris pour des pigeons"
     ]
+  },
+  {
+    "titre": "Prix du gaz en chute en Europe, allègement des factures belges",
+    "texte": "Les prix du gaz ont baissé sur les marchés européens, selon les dernières cotations. Cette baisse pourrait alléger les factures de chauffage des ménages belges cet hiver.",
+    "rubrique": "energie",
+    "publie_le": "2026-12-24T11:48:55+00:00",
+    "titres_sources": [
+      "Gaz : les prix dégringolent en Europe, une bonne nouvelle pour les factures des Belges?",
+      "Gaz : les prix dégringolent en Europe, une bonne nouvelle pour les factures des Belges?"
+    ]
+  },
+  {
+    "titre": "Loi pérennisant les titres-restaurant en supermarché promulguée",
+    "texte": "Le Journal officiel aurait publié jeudi la loi prolongeant la dérogation d’usage des titres-restaurant en supermarché jusqu’en 2027. À compter du 1er janvier suivant, cette disposition deviendrait permanente, assurant la continuité du dispositif.",
+    "rubrique": "droits-consommateurs",
+    "publie_le": "2026-12-24T11:48:55+00:00",
+    "titres_sources": [
+      "Titres-restaurant : la loi qui pérennise leur usage au supermarché promulguée au Journal officiel"
+    ]
+  },
+  {
+    "titre": "Revolut propose un compte standard sans frais d’abonnement mensuels",
+    "texte": "Revolut annoncerait que son offre Standard permettrait de gérer son argent sans frais d’abonnement mensuels. L’abonnement inclurait également divers services détaillés sur la plateforme de la fintech.",
+    "rubrique": "banque-assurance",
+    "publie_le": "2026-12-24T11:48:55+00:00",
+    "titres_sources": [
+      "Un compte bancaire sans frais d’abonnement mensuels ? Bienvenue chez Revolut"
+    ]
   }
 ]
