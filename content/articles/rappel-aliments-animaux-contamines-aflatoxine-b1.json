@@ -1,0 +1,32 @@
+{
+  "slug": "rappel-aliments-animaux-contamines-aflatoxine-b1",
+  "titre": "Rappel d'aliments pour animaux contaminés à l'aflatoxine B1",
+  "chapeau": "Six produits d'alimentation animale destinés aux professionnels sont retirés du marché français après détection d'un taux d'aflatoxine B1 supérieur à la limite autorisée. Les lots concernés doivent être arrêtés immédiatement et rapportés au point de vente pour être remboursés.",
+  "corps": "## Six lots rappelés pour excès d'aflatoxine B1\nLe 24 décembre 2026, les autorités ont publié plusieurs fiches RappelConso concernant des aliments pour animaux d'élevage. Tous les produits proviennent de différents fabricants, sont distribués à l’échelle nationale et concernent des lots identifiés par leurs numéros de lot et leurs dates de durabilité minimale (DDM).\n\n## Produits Evialis\n- **tradiponte perfo mi** – référence *aa025522 – tradiponte perfo mi s25k* – lot *47612040050001* – DDM 31 août 2027 – commercialisé depuis le 7 décembre 2026.\n- **tradicoq fit dem ini ini** – référence *aa007346 – tradicoq fit dem ini mi s25k* – lot *47612040060001* – DDM 31 août 2027 – commercialisé depuis le 7 décembre 2026.\n\n## Produits Vert Vallon\n- **vv pondeuse ve** (référence *aa041674 – v.v pondeuse ve s20*) – lot *47612070020001* – DDM 3 septembre 2027 – commercialisé depuis le 9 décembre 2026.\n- **vv pondeuse ve** (référence *aa011663 – vv pondeuse ve s25k*) – lot *47612070030001* – DDM 3 septembre 2027 – commercialisé depuis le 8 décembre 2026.\n\n## Produits Regal\n- **pondeuse regal** – références *aa014727* et *aa014728* – lots *47612040010001* (DDM 31 août 2027) et *47612040020001* (DDM 1 septembre 2027) – commercialisé depuis le 7 décembre 2026.\n\n## Produit Stargib\n- **st entretien finition** – référence *aa011571 – st entretien finition ve s25k* – lot *47612030080001* – DDM 30 août 2027 – commercialisé depuis le 8 décembre 2026.\n\nTous les produits sont classés dans la catégorie « aliments pour animaux d'élevage » et destinés aux clients professionnels. Le rappel s'explique par une teneur en aflatoxine B1 dépassant la limite réglementaire, ce qui représente un risque sanitaire pour les animaux.\n\n## Conduite à tenir\nLes utilisateurs doivent immédiatement cesser d’utiliser les lots mentionnés, les rapporter au point de vente où ils les ont acquis et demander le remboursement prévu par le fabricant. Aucun autre geste n’est requis.",
+  "mots_cles": [
+    "aflatoxine B1",
+    "rappel alimentaire",
+    "aliments pour animaux",
+    "remboursement"
+  ],
+  "rubrique": "rappels-produits",
+  "publie_le": "2026-12-24T10:18:46+00:00",
+  "photo": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a4/Grocery_Store_Aisle%2C_vermont.jpg/1280px-Grocery_Store_Aisle%2C_vermont.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "credit": "Tessa Bury",
+    "licence": "CC BY 4.0",
+    "licence_url": "https://creativecommons.org/licenses/by/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Grocery_Store_Aisle,_vermont.jpg",
+    "legende": "An aisle of a Hannaford supermarket in vermont.",
+    "source": "Wikimedia Commons",
+    "cle": "commons:File:Grocery Store Aisle, vermont.jpg"
+  },
+  "sources": [
+    {
+      "media": "RappelConso (gouvernement)",
+      "titre": "Rappel : tradiponte perfo mi (evialis)",
+      "url": "https://rappel.conso.gouv.fr/fiche-rappel/24479/interne"
+    }
+  ],
+  "modele": "groq/openai/gpt-oss-120b"
+}
