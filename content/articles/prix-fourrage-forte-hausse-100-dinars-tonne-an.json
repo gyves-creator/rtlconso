@@ -1,0 +1,33 @@
+{
+  "slug": "prix-fourrage-forte-hausse-100-dinars-tonne-an",
+  "titre": "Prix du fourrage en forte hausse : +100 dinars/tonne en un an",
+  "chapeau": "Le coût des aliments pour bétail a grimpé de près de 100 dinars la tonne sur les douze derniers mois, d’après le Syndicat des agriculteurs de Tunisie. Cette flambée pèse sur la rentabilité des éleveurs et risque de se répercuter sur les prix des produits d’origine animale.",
+  "corps": "## Cumul d’environ 100 dinars/tonne sur une année\nSelon Imed Ouadhour, président du bureau régional de Bizerte du Syndicat des agriculteurs de Tunisie, les tarifs pratiqués par les industriels du fourrage ont connu plusieurs hausses successives. Une première augmentation d’environ 20 dinars la tonne a été relevée il y a deux mois, suivie d’une hausse de 15 dinars la semaine précédente, puis d’un nouveau relèvement quelques jours plus tard. Au total, les augmentations cumulées atteignent près de 100 dinars la tonne sur une période d’un an.\n\n## Soja et maïs, matières premières, +225 et +165 dinars/tonne\nLe même porte‑parole indique que le renchérissement des matières premières importées explique en grande partie cette évolution. Le prix du soja a progressé d’environ 225 dinars la tonne, tandis que celui du maïs a grimpé de 165 dinars la tonne. Ces deux céréales composent la majeure partie des aliments composés, qui représentent près de 70 % de la ration alimentaire des bovins et des ovins.\n\n## Production locale de paille en chute, 70 bottes/ha\nOutre la hausse des prix, la disponibilité du fourrage grossier se réduit. La production de paille, auparavant comprise entre 120 et 150 bottes par hectare, serait aujourd’hui tombée à environ 70 bottes dans certaines exploitations, en raison du manque d’engrais et de la baisse des rendements agricoles.\n\nLes éleveurs sont invités à suivre l’évolution du marché des matières premières et à se rapprocher du Syndicat des agriculteurs pour toute assistance ou information sur les alternatives d’alimentation. Le suivi des coûts d’alimentation reste crucial pour anticiper l’impact sur les marges et, le cas échéant, ajuster les prix de vente des produits animaux.",
+  "mots_cles": [
+    "fourrage",
+    "prix feed",
+    "élevage",
+    "Tunisie",
+    "coût alimentation"
+  ],
+  "rubrique": "prix-pouvoir-achat",
+  "publie_le": "2026-12-24T17:19:04+00:00",
+  "photo": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/43/Supermarket_checkout_Tegut_Tauberbischofsheim_10.jpg/1280px-Supermarket_checkout_Tegut_Tauberbischofsheim_10.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "credit": "Triplec85",
+    "licence": "CC BY-SA 4.0",
+    "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Supermarket_checkout_Tegut_Tauberbischofsheim_10.jpg",
+    "legende": "Supermarket checkout Tegut Tauberbischofsheim",
+    "source": "Wikimedia Commons",
+    "cle": "commons:File:Supermarket checkout Tegut Tauberbischofsheim 10.jpg"
+  },
+  "sources": [
+    {
+      "media": "Business News",
+      "titre": "Hausse des prix des fourrages : les éleveurs étranglés, les consommateurs en ligne de mire",
+      "url": "https://businessnews.com.tn/2026/12/24/hausse-des-prix-des-fourrages-les-eleveurs-etrangles-les-consommateurs-en-ligne-de-mire/1435216/"
+    }
+  ],
+  "modele": "groq/openai/gpt-oss-120b"
+}
