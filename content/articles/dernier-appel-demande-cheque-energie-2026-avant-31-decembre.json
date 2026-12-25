@@ -1,0 +1,33 @@
+{
+  "slug": "dernier-appel-demande-cheque-energie-2026-avant-31-decembre",
+  "titre": "Dernier appel : demande de chèque énergie 2026 avant le 31 décembre",
+  "chapeau": "Les ménages modestes qui n'ont pas reçu le chèque énergie 2026 peuvent encore le réclamer jusqu'au 31 décembre. Le site de dépôt reste fermé jusqu'au 28 décembre, mais la demande par courrier reste possible jusqu'au dernier jour de l'année.",
+  "corps": "## Date limite de dépôt et accès au site\nLe dispositif de soutien, qui varie entre 48 € et 277 € avec une moyenne de 150 € selon le ministère de l'Économie, doit être sollicité avant le 31 décembre pour les foyers n'ayant rien reçu. Le portail en ligne, dédié à la demande, est indisponible jusqu'au 28 décembre à 8 h et connaît une seconde interruption à partir du 31 décembre midi, ne laissant que quelques jours aux internautes. En dehors de ces créneaux, la démarche postale reste ouverte jusqu'au dernier jour de l'année, le cachet de la poste étant la référence légale.\n\n## Conditions d'éligibilité et pièces à fournir\nL'éligibilité repose sur le revenu fiscal de référence de 2024, indiqué sur l'avis d'impôt reçu en 2025. Ce revenu est divisé par les \"unités de consommation\" : 1 pour le premier occupant, 0,5 pour le second et 0,3 pour chaque autre membre. Le résultat doit être inférieur à 11 000 €, ce qui correspond à des plafonds de 11 000 € pour une personne seule, 16 500 € pour un couple et 23 100 € pour un couple avec deux enfants (hors garde alternée). Le contrat d'électricité du logement doit être au nom d'un membre du foyer fiscal.\n\n## Démarche à suivre\nPour déposer une demande en ligne, il faut préparer le numéro fiscal, une attestation de contrat d'électricité datant de moins de trois mois, une copie de la pièce d'identité et l'avis d'impôt. Un appel gratuit au 0 805 204 805 permet d'obtenir le numéro de ticket à reporter sur le formulaire. Si le site reste inaccessible, il suffit d'adresser le dossier complet par courrier ; le cachet de la poste doit être apposé avant le 31 décembre. Les points d'accueil France services peuvent également accompagner les demandeurs.\n\nLe chèque énergie 2027 sera envoyé à partir du 14 janvier, au lieu d'avril comme les années précédentes, selon le même ministère.",
+  "mots_cles": [
+    "chèque énergie",
+    "aide énergie",
+    "demande 2026",
+    "revenu fiscal",
+    "éligibilité"
+  ],
+  "rubrique": "energie",
+  "publie_le": "2026-12-25T10:18:46+00:00",
+  "photo": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a8/Gas_meter.JPG/1280px-Gas_meter.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "credit": "RadRafe",
+    "licence": "Public domain",
+    "licence_url": "",
+    "page": "https://commons.wikimedia.org/wiki/File:Gas_meter.JPG",
+    "legende": "A residential gas meter",
+    "source": "Wikimedia Commons",
+    "cle": "commons:File:Gas meter.JPG"
+  },
+  "sources": [
+    {
+      "media": "TF1 INFO",
+      "titre": "Chèque énergie 2026 : plus que quelques jours pour en faire la demande si vous ne l'avez pas automatiquement reçu",
+      "url": "https://www.tf1info.fr/conso-argent/cheque-energie-2026-plus-que-quelques-jours-pour-en-faire-la-demande-si-vous-ne-l-avez-pas-automatiquement-recu-et-vous-etre-eligible-2484763.html"
+    }
+  ],
+  "modele": "groq/openai/gpt-oss-120b"
+}
