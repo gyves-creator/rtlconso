@@ -102,5 +102,23 @@
       "Négociations 2027 : Michel-Edouard Leclerc fixe la hausse maximale du prix des courses sur RMC",
       "Négociations 2027 : Michel-Edouard Leclerc fixe la hausse maximale du prix des courses sur RMC"
     ]
+  },
+  {
+    "titre": "Arnaque à Montrabé : 1 000 € débités au lieu de 10 €",
+    "texte": "À Montrabé, près de Toulouse, un don de 10 euros a été transformé en prélèvement de 1 000 euros dans un centre commercial. La police municipale met en garde contre ce type d’escroquerie.",
+    "rubrique": "arnaques-litiges",
+    "publie_le": "2026-12-25T12:18:45+00:00",
+    "titres_sources": [
+      "« 1 000 euros débités au lieu de 10 » : la police municipale alerte sur une arnaque bien huilée, près de Toulouse"
+    ]
+  },
+  {
+    "titre": "Frais bancaires 2027 : hausse jusqu’à 44 % dès le 1er janvier",
+    "texte": "À partir du 1er janvier 2027, les frais bancaires augmentent de 44 % dans plusieurs réseaux, la tenue de compte passant de 18 à 26 euros dans une caisse régionale. Les clients peuvent refuser ces nouveaux tarifs avant le 31 décembre.",
+    "rubrique": "banque-assurance",
+    "publie_le": "2026-12-25T12:18:45+00:00",
+    "titres_sources": [
+      "Frais bancaires : jusqu’à 44 % de hausse au 1er janvier. Ce que vous pouvez encore refuser avant le 31 décembre"
+    ]
   }
 ]
