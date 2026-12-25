@@ -1,0 +1,32 @@
+{
+  "slug": "escroquerie-montrabe-1-000-debites-don-10",
+  "titre": "Escroquerie à Montrabé : 1 000 € débités pour un don de 10 €",
+  "chapeau": "Un habitant du centre commercial Bel Souleil a vu son compte débité de 1 000 € alors qu’il ne souhaitait donner que 10 €. La police municipale de Montrabé met en garde contre une technique d’escroquerie qui exploite le code confidentiel de la carte bancaire.",
+  "corps": "## Une fraude sur le parking du Bel Souleil\nLe vendredi 18 décembre 2026, un client du centre commercial Bel Souleil, à Montrabé, a été approché sur le parking par une personne ayant des difficultés d’élocution. L’individu a présenté un livret d’aide à la communication et un document à l’en‑tête d’une association prétendant solliciter des dons. Après avoir inscrit son nom et son adresse, la victime a proposé un billet de 10 €, mais l’escroc a refusé les espèces et a exigé le paiement par carte bancaire. La carte a été insérée, le code confidentiel saisi, et le débit effectué a porté le montant à 1 000 € au lieu de 10 €. La police municipale indique que l’abus de faiblesse, la tromperie ou l’escroquerie sont des délits punis par la loi, et signale que plusieurs victimes ont perdu au total 9 000 €.\n\n## Les recommandations de la police municipale\nLes autorités locales conseillent de ne jamais communiquer son code secret en présence d’un inconnu, quel que soit le prétexte. Il est recommandé de vérifier le montant exact avant de valider toute transaction et d’éviter les paiements par carte en dehors d’un point de vente identifié. En cas de doute sur l’existence d’une association, il faut la vérifier auprès de la préfecture ou du répertoire national des associations. Si la situation se produit, la première réaction doit être de faire opposition immédiatement auprès de sa banque, puis de déposer une plainte auprès de la gendarmerie ou de la police nationale. La police rappelle également l’importance de refuser poliment et de s’éloigner face à une sollicitation insistante.",
+  "mots_cles": [
+    "arnaque",
+    "carte bancaire",
+    "abuse de faiblesse",
+    "Montrabé",
+    "association"
+  ],
+  "rubrique": "arnaques-litiges",
+  "publie_le": "2026-12-25T13:18:40+00:00",
+  "photo": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/34/Montrab%C3%A9_-_Place_Fran%C3%A7ois_Mitterrand.jpg/1280px-Montrab%C3%A9_-_Place_Fran%C3%A7ois_Mitterrand.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "credit": "Didier Descouens",
+    "licence": "CC BY-SA 4.0",
+    "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Montrab%C3%A9_-_Place_Fran%C3%A7ois_Mitterrand.jpg",
+    "legende": "Montrabé , France. François Mitterrand's square.",
+    "source": "Wikimedia Commons"
+  },
+  "sources": [
+    {
+      "media": "Actu.fr",
+      "titre": "« 1 000 euros débités au lieu de 10 » : la police municipale alerte sur une arnaque bien huilée, près de Toulouse",
+      "url": "https://actu.fr/occitanie/montrabe_31389/1-000-euros-debites-au-lieu-de-10-la-police-municipale-alerte-sur-une-arnaque-bien-huilee-pres-de-toulouse_65220508.html"
+    }
+  ],
+  "modele": "groq/openai/gpt-oss-120b"
+}

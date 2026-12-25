@@ -1,0 +1,33 @@
+{
+  "slug": "maurice-inflation-6-5-hausse-prix-alimentaires-malgre-subventions",
+  "titre": "Maurice : inflation à 6,5 % et hausse des prix alimentaires malgré les subventions",
+  "chapeau": "Les ménages mauriciens voient leur pouvoir d’achat se réduire alors que le gouvernement a mobilisé plusieurs milliards de roupies en subventions. L’inflation annuelle a atteint 6,5 % en novembre 2026 et les prix du bœuf, du mouton et du lait infantile ont fortement progressé.",
+  "corps": "## Inflation et hausse des prix alimentaires\nL’inflation en glissement annuel est passée de 4 % en novembre 2025 à 6,5 % en novembre 2026, selon le ministère du Commerce et de la Protection des consommateurs. Au cours de la même période, le prix du bœuf surgelé a augmenté de 21,2 %, celui du mouton de 18,9 % et le lait infantile de 8,6 %, d’après le même ministère. Ces hausses pèsent lourdement sur le budget des foyers, surtout pour les produits de première nécessité.\n\n## Prix du carburant et subventions\nLe litre d’essence s’élève à Rs 77,70 et le diesel à Rs 78,35, toujours selon le ministère du Commerce et de la Protection des consommateurs. Le gouvernement a annoncé Rs 10 milliards pour le Price Stabilisation Fund en 2025/26, puis Rs 2 milliards supplémentaires pour 2026/27, mais les ménages continuent de financer les subventions sur le riz, la farine et le gaz ménager, à hauteur de Rs 7,20 sur chaque litre de carburant, d’après les mêmes autorités.\n\n## Manque d’outil de comparaison en temps réel\nL’Observatoire des prix ne repose que sur des relevés périodiques, tandis que l’application Ki Pri indique surtout les prix maximaux autorisés. Aucun comparateur numérique permettant aux consommateurs de vérifier en temps réel les tarifs pratiqués dans les commerces de proximité n’est disponible, selon le ministère. Les consommateurs réclament donc un outil capable de suivre les prix au quotidien.\n\n## Que peuvent faire les consommateurs ?\nLes usagers peuvent signaler les pratiques commerciales jugées abusives sur la plateforme SignalConso et solliciter le médiateur de la consommation pour toute difficulté liée aux prix. Ils sont également invités à conserver leurs factures d’énergie afin de vérifier le calcul des subventions appliquées.",
+  "mots_cles": [
+    "Maurice",
+    "inflation",
+    "pouvoir d'achat",
+    "subventions",
+    "prix carburant"
+  ],
+  "rubrique": "prix-pouvoir-achat",
+  "publie_le": "2026-12-25T13:18:46+00:00",
+  "photo": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/04/Supermarket_checkout_Tegut_Tauberbischofsheim_8.jpg/1280px-Supermarket_checkout_Tegut_Tauberbischofsheim_8.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "credit": "Triplec85",
+    "licence": "CC BY-SA 4.0",
+    "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Supermarket_checkout_Tegut_Tauberbischofsheim_8.jpg",
+    "legende": "Supermarket checkout Tegut Tauberbischofsheim",
+    "source": "Wikimedia Commons",
+    "cle": "commons:File:Supermarket checkout Tegut Tauberbischofsheim 8.jpg"
+  },
+  "sources": [
+    {
+      "media": "lemauricien",
+      "titre": "APEC : Des milliards en subventions, mais les consommateurs continuent de souffrir",
+      "url": "https://www.lemauricien.com/le-mauricien/apec-des-milliards-en-subventions-mais-les-consommateurs-continuent-de-souffrir/726393/"
+    }
+  ],
+  "modele": "groq/openai/gpt-oss-120b"
+}
