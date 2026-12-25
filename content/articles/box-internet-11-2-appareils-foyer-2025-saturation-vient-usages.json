@@ -1,0 +1,33 @@
+{
+  "slug": "box-internet-11-2-appareils-foyer-2025-saturation-vient-usages",
+  "titre": "Box internet : 11,2 appareils par foyer en 2025, la saturation vient des usages simultanés",
+  "chapeau": "En 2025, un foyer moyen possède 11,2 équipements numériques, mais aucune page officielle de box ne précise de plafond. La lenteur du Wi‑Fi à Noël s’explique surtout par les usages simultanés que par le nombre d’appareils.",
+  "corps": "## 11,2 équipements numériques en moyenne dans chaque foyer\nLe Baromètre du numérique, publié le 9 février 2026 par l’Arcep à partir d’une enquête du Crédoc réalisée en 2025 auprès de 4 145 personnes, indique que le foyer connecté possède en moyenne 11,2 appareils numériques. Chaque année, les ménages gagnent 1,6 dispositif supplémentaire, dont un tiers est attribué aux objets connectés. Parmi ces nouveaux équipements, un appareil reste rangé dans un tiroir tandis que 0,6 est réellement utilisé.\n\n## Aucun plafond officiel, la saturation dépend des usages\nAucune des fiches de box consultées ne mentionne de nombre maximal d’appareils pouvant être raccordés. La véritable cause de la dégradation du débit réside dans les requêtes simultanées : une console qui télécharge une mise à jour, deux écrans qui diffusent un film et plusieurs téléphones d’invités suffisent à faire « ramer » le réseau domestique. Le Wi‑Fi fonctionne comme une conversation à table : un seul appareil peut parler sur le canal radio à la fois, les autres attendent leur tour. Le laboratoire grenoblois IMAG a montré dès 2003 que le dispositif le plus lent impose son rythme aux autres.\n\n## Une présence croissante des objets connectés\nEn 2025, 46 % des personnes de 12 ans et plus possèdent au moins un objet lié à la santé, la sécurité, la domotique ou l’électroménager, soit 9 points de plus qu’en 2020. Ce taux atteint 65 % chez les 18‑24 ans. Par ailleurs, 37 % des foyers équipés d’internet fixe disposent d’une enceinte connectée.\n\n## Que faire en cas de ralentissement le soir de Noël ?\nLorsque la bande passante de la ligne (fibre ou ADSL) est déjà saturée, aucun réglage du Wi‑Fi ne crée de débit supplémentaire. Un test de vitesse, comme proposé dans le guide du débit de la fibre, permet de vérifier si le problème vient de la ligne ou du trafic interne. Réduire les téléchargements lourds et les flux vidéo simultanés reste la solution la plus efficace pour retrouver un débit satisfaisant pendant les fêtes.",
+  "mots_cles": [
+    "box internet",
+    "appareils connectés",
+    "saturation Wi‑Fi",
+    "Arcep",
+    "Noël"
+  ],
+  "rubrique": "telecoms",
+  "publie_le": "2026-12-25T17:18:42+00:00",
+  "photo": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f5/Optical_fiber_cable-01ASD.jpg/1280px-Optical_fiber_cable-01ASD.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "credit": "Asurnipal",
+    "licence": "CC BY-SA 4.0",
+    "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Optical_fiber_cable-01ASD.jpg",
+    "legende": "Optical fiber cable for signal transmission for burial in the ground. White maincores = empty cores, red and green maincores each with 12 signal single cores. In the middle the \"cablesoul\".",
+    "source": "Wikimedia Commons",
+    "cle": "commons:File:Optical fiber cable-01ASD.jpg"
+  },
+  "sources": [
+    {
+      "media": "JeChange",
+      "titre": "Cadeaux connectés de Noël : à partir de quand la box internet sature ?",
+      "url": "https://www.jechange.fr/telecom/internet/news/cadeaux-connectes-noel-box-internet-sature-combien-appareils"
+    }
+  ],
+  "modele": "groq/openai/gpt-oss-120b"
+}
