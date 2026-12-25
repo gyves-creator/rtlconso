@@ -55,5 +55,33 @@
     "titres_sources": [
       "Picard propose 44 bûches glacées et pâtissières pour Noël : celle-ci est la moins lourde et elle est vendue moins de 10 euros"
     ]
+  },
+  {
+    "titre": "Derniers jours pour demander le chèque énergie 2026",
+    "texte": "Les ménages modestes n'ayant pas reçu le chèque énergie 2026 peuvent encore le demander jusqu'à la fin de l'année. Le site officiel reste en maintenance jusqu'au 28 décembre.",
+    "rubrique": "energie",
+    "publie_le": "2026-12-25T09:48:44+00:00",
+    "titres_sources": [
+      "Chèque énergie 2026 : plus que quelques jours pour en faire la demande si vous ne l'avez pas automatiquement reçu",
+      "Chèque énergie 2026 : plus que quelques jours pour en faire la demande si vous ne l'avez pas automatiquement reçu"
+    ]
+  },
+  {
+    "titre": "Budget 2027 : décret décembre pour réviser carburant et électricité",
+    "texte": "Le gouvernement prévoit, dans le cadre du programme conclu avec le FMI, d'adopter avant fin décembre un décret visant à réviser chaque mois les prix du carburant et de l'électricité.",
+    "rubrique": "energie",
+    "publie_le": "2026-12-25T09:48:44+00:00",
+    "titres_sources": [
+      "Carburant, gaz, électricité : Une ligne inquiétante du budget 2027 découverte"
+    ]
+  },
+  {
+    "titre": "E.Leclerc Lunéville sanctionné de 34 250 € pour 155 références non conformes",
+    "texte": "La direction générale de la concurrence, de la consommation et de la répression des fraudes a infligé à l'hypermarché E.Leclerc de Lunéville une amende administrative de 34 250 euros après avoir identifié 155 références non conformes.",
+    "rubrique": "arnaques-litiges",
+    "publie_le": "2026-12-25T09:48:44+00:00",
+    "titres_sources": [
+      "155 références visées et 34 250 euros d’amende : ce que la Répression des fraudes a repéré dans ce E.Leclerc"
+    ]
   }
 ]
