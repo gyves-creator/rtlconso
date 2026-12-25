@@ -1,0 +1,37 @@
+{
+  "slug": "livret-pel-assurance-vie-taux-attendus-janvier-2027",
+  "titre": "Livret A, PEL et assurance-vie : les taux attendus en janvier 2027",
+  "chapeau": "Les principaux produits d’épargne sans risque pourraient voir leurs rendements évoluer dès le début de l’année 2027. Livret A, plan d’épargne logement et fonds en euros d’assurance‑vie font l’objet d’annonces prévues en janvier.",
+  "corps": "## Livret A : un nouveau taux possible de 2,6 %\nActuellement fixé à 1,7 %, le Livret A devrait être recalculé selon la formule officielle dès la publication des données d’inflation de décembre 2026 par l’Insee, prévue le 15 janvier. La Banque de France et le ministère de l’Économie indiqueraient alors un taux de 2,5 % au minimum, voire 2,6 % à compter du 1er février 2027. Le même ajustement s’appliquerait au Livret de développement durable et solidaire.\n\n## PEL : taux brut de 2,5 % à compter du 1er janvier 2027\nLe plan d’épargne logement verra son taux brut passer de 2 % à 2,5 % pour les contrats ouverts à partir du 1er janvier. Après application du prélèvement forfaitaire unique (12,8 % d’impôt sur le revenu et 17,2 % de cotisations sociales), le rendement net s’établirait à 1,75 %, contre 1,4 % actuellement. Les taux des PEL déjà ouverts restent inchangés.\n\n## Assurance‑vie : rendements moyens attendus autour de 3 %\nLes assureurs communiqueront leurs performances de fonds en euros pour l’année 2026 au cours du mois de janvier. Ampli Mutuelle doit publier ses résultats le 1er, La France Mutualiste le 7, et l’Afer le 18. Les prévisions évoquent un rendement moyen proche de 3 %, grâce à la hausse des revenus obligataires, mais les taux affichés peuvent différer des offres promotionnelles conditionnées à des versements supplémentaires ou à une exposition aux unités de compte, qui comportent un risque de perte en capital.\n\n## Ce que le consommateur peut faire\nSurveillez les comptes en début de janvier : les intérêts de 2026 sont crédités au 31 décembre et apparaissent quelques jours plus tard selon chaque banque. Consultez le Journal officiel ou le site de votre établissement pour confirmer les nouveaux taux. En cas de doute, contactez le service client de votre banque ou le médiateur bancaire.",
+  "mots_cles": [
+    "Livret A",
+    "PEL",
+    "assurance-vie",
+    "taux",
+    "janvier 2027"
+  ],
+  "rubrique": "banque-assurance",
+  "publie_le": "2026-12-25T06:18:49+00:00",
+  "photo": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/db/Paris_BdF.jpg/1280px-Paris_BdF.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "credit": "Boubloub",
+    "licence": "CC0",
+    "licence_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "page": "https://commons.wikimedia.org/wiki/File:Paris_BdF.jpg",
+    "legende": "Entrance of the Bank of France in Paris",
+    "source": "Wikimedia Commons"
+  },
+  "sources": [
+    {
+      "media": "Le Revenu",
+      "titre": "Livret A, PEL, assurance-vie : le calendrier des changements de janvier 2027",
+      "url": "https://www.lerevenu.com/diversifier-placements/livrets-epargne-logement/livret-a-pel-assurance-vie-le-calendrier-des-changements-de-janvier-2027/"
+    },
+    {
+      "media": "MoneyVox",
+      "titre": "Livret A, PEL, taux de l'assurance vie... Le calendrier des annonces et changements de janvier 2027",
+      "url": "https://www.moneyvox.fr/placement/actualites/111879/livret-a-pel-taux-de-assurance-vie-le-calendrier-des-annonces-et-changements-de-janvier-2027"
+    }
+  ],
+  "modele": "groq/openai/gpt-oss-120b"
+}

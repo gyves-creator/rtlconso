@@ -1,0 +1,38 @@
+{
+  "slug": "rappel-rotis-volaille-contamines-salmonelle-lot-26349",
+  "titre": "Rappel de rôtis de volaille contaminés à la salmonelle, lot 26349",
+  "chapeau": "Le site officiel RappelConso a signalé la mise en retrait du lot 26349 de rôtis de canard, chapon et pintade contenant farce de volaille forestière, foie gras, miel et agrumes, en raison d’une suspicion de salmonelle. Les produits, commercialisés depuis le 16 décembre et vendus dans toute la France, doivent être détruits et remboursés.",
+  "corps": "## Lot 26349 rappelé pour risque salmonelle\r\nLe rappel concerne plusieurs références : roti de canard miel agrumes farce volaille 800 g, roti de chapon foie gras farce volaille 800 g, roti de pintade forestier farce volaille 800 g et roti de chapon forestier farce volaille 1,2 kg. Le lot 26349 porte une date limite de consommation du 23 au 24 décembre 2026.Les produits ont été distribués par les enseignes Ce Cavac et Marcy Volailles et étaient disponibles sur l’ensemble du territoire français.\r\n\r\n## Que faire en cas de possession du produit\r\nLe rappel impose de ne plus consommer ces rôtis et de les détruire immédiatement. Les consommateurs peuvent se rendre dans le point de vente où ils ont acheté le produit, munis de leur ticket de caisse, pour obtenir le remboursement. Si le produit devait être cuit avant consommation, la cuisson à cœur supérieure à 65 °C élimine la bactérie, mais la recommandation officielle reste de ne pas le consommer du tout.\r\n\r\n## Risques sanitaires\r\nLa présence suspectée de salmonella spp., responsable de la salmonellose, peut entraîner des troubles gastro‑intestinaux, fièvre et maux de tête, surtout chez les jeunes enfants, les femmes enceintes, les personnes immunodéprimées et les personnes âgées. En l’absence de symptômes dans les sept jours suivant la consommation, il n’est pas nécessaire de consulter un médecin.",
+  "mots_cles": [
+    "rappel",
+    "salmonelle",
+    "rôtis",
+    "volaille",
+    "remboursement"
+  ],
+  "rubrique": "rappels-produits",
+  "publie_le": "2026-12-25T06:19:26+00:00",
+  "photo": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6f/Empty_bread_shelf_at_supermarket.jpg/1280px-Empty_bread_shelf_at_supermarket.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "credit": "Maksym Kozlenko",
+    "licence": "CC BY-SA 4.0",
+    "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Empty_bread_shelf_at_supermarket.jpg",
+    "legende": "Empty bread shelf at supermarket",
+    "source": "Wikimedia Commons",
+    "cle": "commons:File:Empty bread shelf at supermarket.jpg"
+  },
+  "sources": [
+    {
+      "media": "RappelConso (gouvernement)",
+      "titre": "Rappel : rotis de canard / chapon / pintade - farce de volaille forestiere / foie gras / miel agrumes (sans marque)",
+      "url": "https://rappel.conso.gouv.fr/fiche-rappel/24468/interne"
+    },
+    {
+      "media": "TF1 INFO",
+      "titre": "Rappel de produit : ne mangez pas ces rôtis pour votre réveillon !",
+      "url": "https://www.tf1info.fr/conso/videos/video-rappel-de-produit-ne-mangez-pas-ces-rotis-pour-votre-reveillon-96616-2484605.html"
+    }
+  ],
+  "modele": "groq/openai/gpt-oss-120b"
+}
