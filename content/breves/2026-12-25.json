@@ -28,5 +28,14 @@
     "titres_sources": [
       "En Europe, les prix des aliments de Noël varient : poisson et bœuf plus chers, beurre moins cher"
     ]
+  },
+  {
+    "titre": "Les taux de crédit immobilier continuent d'augmenter",
+    "texte": "Le coût du crédit immobilier poursuit sa forte hausse, une tendance amorcée il y a plusieurs mois. Cette hausse devrait se maintenir au moins jusqu'au printemps, ce qui risque d'alourdir le marché immobilier.",
+    "rubrique": "banque-assurance",
+    "publie_le": "2026-12-25T08:18:47+00:00",
+    "titres_sources": [
+      "Immobilier : la hausse des taux de crédit se poursuit"
+    ]
   }
 ]
