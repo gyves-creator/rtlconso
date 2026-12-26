@@ -1,0 +1,32 @@
+{
+  "slug": "escroquerie-nom-sfr-20-000-voles-via-prise-controle-bancaire",
+  "titre": "Escroquerie au nom de SFR : 20 000 € volés via prise de contrôle bancaire",
+  "chapeau": "Le 25 janvier 2023, une cliente de la BNP Paribas a été dupée par un faux conseiller Red by SFR, qui a ensuite vidé son compte bancaire. Le tribunal judiciaire de Paris a rendu un jugement le 30 novembre 2026, mais la victime n’a toujours pas récupéré la totalité des sommes perdues.",
+  "corps": "## Appel frauduleux et commande d’eSIM\nLe mercredi 25 janvier 2023, aux alentours de 18 h, une femme a reçu un appel d’un homme se présentant comme conseiller Red by SFR. Celui‑ci lui propose d’acquérir une eSIM, carte SIM dématérialisée. À 19 h 07, la cliente reçoit un SMS et un courriel de son opérateur confirmant la commande, alors que son téléphone n’est pas compatible avec la technologie eSIM.\n\n## Prise de contrôle du compte bancaire\nLe lendemain, le téléphone cesse de fonctionner. À 8 h 14 le 26 janvier, le mot de passe de son espace bancaire en ligne est modifié, suivi de l’activation d’une clé digitale sur un appareil nommé « iPhone de Isa ». À 11 h 24, le plafond de paiement est relevé à 15 000 €. Les fraudeurs utilisent alors les accès pour réaliser de multiples transactions.\n\n## Dépenses frauduleuses et poursuites judiciaires\nParmi les opérations contestées figurent deux virements Western Union de 3 000 € et 2 000 €, un paiement de 2 500 € à une société de change, 850 € chez Balenciaga, 317,10 € chez Eurostar, 399 € chez Boulanger, deux commandes Deliveroo et plusieurs achats de cartes‑cadeaux. Le 27 janvier, la victime découvre l’existence d’une demande de prêt en ligne de 25 900 € et d’un transfert de 5 500 € de son compte d’épargne vers son compte courant. Le tribunal judiciaire de Paris a rendu un jugement le 30 novembre 2026, mais le remboursement reste partiel.\n\n## Que faire en cas d’arnaque similaire ?\nBloquer immédiatement les accès bancaires et mettre la carte en opposition. Contacter le service antifraude officiel de la banque et signaler l’incident à l’opérateur téléphonique. Déposer une plainte sur la plateforme SignalConso ou auprès de la police. Conserver toutes les preuves (SMS, courriels, relevés) pour faciliter la procédure de remboursement.",
+  "mots_cles": [
+    "escroquerie",
+    "eSIM",
+    "fraude bancaire",
+    "SFR",
+    "BNP Paribas"
+  ],
+  "rubrique": "arnaques-litiges",
+  "publie_le": "2026-12-26T10:18:43+00:00",
+  "photo": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/34/Italiens12.jpg/1280px-Italiens12.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "credit": "Boubloub",
+    "licence": "CC BY-SA 4.0",
+    "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Italiens12.jpg",
+    "legende": "Building at 16, boulevard des Italiens in Paris, registered head office of BNP Paribas",
+    "source": "Wikimedia Commons"
+  },
+  "sources": [
+    {
+      "media": "Actu.fr",
+      "titre": "Son téléphone cesse de fonctionner, près de 20 000 euros lui sont dérobés : le piège d'un faux conseiller SFR",
+      "url": "https://actu.fr/ile-de-france/paris_75056/son-telephone-cesse-de-fonctionner-pres-de-20-000-euros-lui-sont-derobes-le-piege-d-un-faux-conseiller-sfr_65222877.html"
+    }
+  ],
+  "modele": "groq/openai/gpt-oss-120b"
+}
