@@ -1,0 +1,33 @@
+{
+  "slug": "viimbaore-naam-organise-rencontre-contractualisation-ouahigouya",
+  "titre": "Viimbaoré/Naam organise une rencontre de contractualisation à Ouahigouya",
+  "chapeau": "Le mardi 22 décembre 2026, la coopérative Viimbaoré/Naam a réuni producteurs, responsables de Greniers de sécurité alimentaire, acheteurs institutionnels et entreprises privées à Ouahigouya. L’objectif affiché était de créer des débouchés commerciaux pour la production locale et de renforcer la sécurité alimentaire au Burkina Faso.",
+  "corps": "## Rencontre de contractualisation à Ouahigouya le 22 décembre 2026\nLa coopérative Viimbaoré/Naam a accueilli, le 22 décembre, une séance de contractualisation réunissant plusieurs acteurs de la chaîne agricole. Parmi les participants figuraient les producteurs locaux, les responsables des Greniers de sécurité alimentaire (GSA), des acheteurs institutionnels et des entreprises privées. Cette première réunion a permis d’échanger directement sur les besoins d’approvisionnement, les mécanismes de collaboration et les conditions de mise en place de contrats durables.\n\n## Objectifs affichés par la coopérative\nSelon le directeur général, El Hadj Hamidou Ganamé, la démarche vise à rapprocher les producteurs des consommateurs et des structures d’achat afin de garantir des débouchés sûrs. Il a indiqué que la création d’un cadre de concertation devait « permettre aux producteurs de disposer de débouchés sûrs pour leurs productions et encourager les acheteurs à s’approvisionner auprès des acteurs locaux ». La coopérative entend ainsi contribuer à la résilience économique de ses membres et à la sécurité alimentaire, conformément à la vision des autorités et à la stratégie de la Réforme de la Politique Paysanne (RPP).\n\n## Impacts attendus sur les circuits de commercialisation\nEn rassemblant les différents partenaires autour d’une même table, Viimbaoré/Naam cherche à améliorer la compréhension mutuelle des attentes et à favoriser des engagements réciproques. Le soutien des partenaires financiers, présents lors de la rencontre, est présenté comme un levier essentiel pour accompagner les initiatives locales. Cette mobilisation vise à structurer les circuits de commercialisation, à valoriser la production locale et à renforcer l’accès aux marchés pour les agriculteurs.\n\n## Que faire pour les producteurs intéressés ?\nLes agriculteurs souhaitant bénéficier de ces nouveaux débouchés sont invités à contacter directement la coopérative Viimbaoré/Naam pour connaître les modalités d’adhésion et les prochaines étapes de contractualisation. Les informations de contact sont généralement diffusées via les réseaux locaux de la coopérative.",
+  "mots_cles": [
+    "sécurité alimentaire",
+    "producteurs",
+    "coopérative",
+    "Burkina Faso",
+    "marchés locaux"
+  ],
+  "rubrique": "alimentation",
+  "publie_le": "2026-12-26T13:18:49+00:00",
+  "photo": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0b/A_Food_City_supermarket_in_Cleveland%2C_Tennessee.jpg/1280px-A_Food_City_supermarket_in_Cleveland%2C_Tennessee.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "credit": "Harrison Keely",
+    "licence": "CC BY 4.0",
+    "licence_url": "https://creativecommons.org/licenses/by/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:A_Food_City_supermarket_in_Cleveland,_Tennessee.jpg",
+    "legende": "A Food City supermarket in Cleveland, Tennessee",
+    "source": "Wikimedia Commons",
+    "cle": "commons:File:A Food City supermarket in Cleveland, Tennessee.jpg"
+  },
+  "sources": [
+    {
+      "media": "sidwaya",
+      "titre": "Sécurité alimentaire : Viimbaoré/Naam renforce les passerelles entre producteurs et acheteurs",
+      "url": "https://www.sidwaya.info/2026/12/25/securite-alimentaire-viimbaore-naam-renforce-les-passerelles-entre-producteurs-et-acheteurs/"
+    }
+  ],
+  "modele": "groq/openai/gpt-oss-120b"
+}

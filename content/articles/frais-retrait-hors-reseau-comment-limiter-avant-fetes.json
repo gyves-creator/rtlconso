@@ -1,0 +1,32 @@
+{
+  "slug": "frais-retrait-hors-reseau-comment-limiter-avant-fetes",
+  "titre": "Frais de retrait hors réseau : comment les limiter avant les fêtes",
+  "chapeau": "Les retraits d'espèces effectués sur des distributeurs qui n'appartiennent pas à votre banque peuvent rapidement alourdir le budget des achats de fin d'année. Des gestes simples et le recours au réseau Cash Services permettent d'éviter ces commissions.",
+  "corps": "## Retraits hors réseau : le coût réel\nEn décembre, la tentation de s'arrêter au premier distributeur rencontré pour financer les étrennes ou les petites dépenses de Noël conduit souvent à dépasser le nombre d'opérations gratuites autorisées. La plupart des banques traditionnelles offrent entre deux et trois retraits hors réseau gratuits chaque mois. Au-delà, une commission forfaitaire est prélevée. Selon l’enquête de l’UFC‑Que Choisir sur les frais bancaires de 2026, le coût moyen pondéré de ces retraits s’élève à 1,01 €.\n\nPar exemple, cinq retraits de 20 € réalisés sur des bornes tierces peuvent générer plusieurs euros de frais, selon les conditions tarifaires de chaque établissement. Les banques restent libres de modifier leurs grilles tarifaires, à condition d’en informer leurs clients au moins deux mois avant l’entrée en vigueur.\n\n## Réseau Cash Services : une alternative gratuite\nQuatre grandes enseignes – BNP Paribas, Crédit Mutuel, CIC et Société Générale – ont mutualisé leurs distributeurs au sein du dispositif Cash Services. Les clients de ces banques peuvent retirer de l’argent sans frais sur les automates du réseau commun. Cette gratuité ne s’applique pas automatiquement aux titulaires d’autres établissements.\n\n## Bonnes pratiques pour éviter les frais\n- Vérifier chaque mois le nombre de retraits hors réseau inclus dans votre contrat bancaire.\n- Consulter la brochure tarifaire ou le site de votre banque pour connaître le montant éventuel des commissions.\n- Privilégier les distributeurs du réseau Cash Services si vous êtes client d’une des quatre banques participantes.\n- Regrouper les besoins en liquide pour limiter le nombre d’opérations et réduire le risque de frais supplémentaires.",
+  "mots_cles": [
+    "frais bancaires",
+    "retrait ATM",
+    "Cash Services",
+    "budget fêtes",
+    "banques"
+  ],
+  "rubrique": "banque-assurance",
+  "publie_le": "2026-12-26T13:18:45+00:00",
+  "photo": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/34/Italiens12.jpg/1280px-Italiens12.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "credit": "Boubloub",
+    "licence": "CC BY-SA 4.0",
+    "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Italiens12.jpg",
+    "legende": "Building at 16, boulevard des Italiens in Paris, registered head office of BNP Paribas",
+    "source": "Wikimedia Commons"
+  },
+  "sources": [
+    {
+      "media": "Marie France",
+      "titre": "BNP Paribas, Société Générale, CIC : comment échapper aux frais de retrait qui augmentent ?",
+      "url": "https://www.mariefrance.fr/budget/bnp-paribas-societe-generale-cic-comment-echapper-aux-frais-de-retrait-qui-augmentent-en-2026-1323185.html"
+    }
+  ],
+  "modele": "groq/openai/gpt-oss-120b"
+}
