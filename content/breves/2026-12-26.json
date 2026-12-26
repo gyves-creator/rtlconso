@@ -85,5 +85,32 @@
       "Vie chère : un collectif prévient contre les répercussions d’une hausse des prix",
       "Vie chère : un collectif prévient contre les répercussions d’une hausse des prix"
     ]
+  },
+  {
+    "titre": "Immobilier : bilan 2026 et perspectives 2027",
+    "texte": "France Info a publié un bilan de l’activité immobilière en 2026, incluant l’évolution des transactions, des prix et des conditions de crédit. Le même reportage présente les projections pour 2027.",
+    "rubrique": "banque-assurance",
+    "publie_le": "2026-12-26T17:18:54+00:00",
+    "titres_sources": [
+      "Immobilier : Quel bilan pour l’année 2026 et quelles perspectives ?"
+    ]
+  },
+  {
+    "titre": "Intoxication alimentaire post-réveillon : symptômes et gestes à suivre",
+    "texte": "E‑Santé détaille les symptômes d’une intoxication alimentaire pouvant survenir quelques heures ou plusieurs jours après le réveillon, comme nausées, vomissements, diarrhée et douleurs abdominales. Le même article indique les réflexes à adopter dès les premiers signes et les erreurs à éviter.",
+    "rubrique": "alimentation",
+    "publie_le": "2026-12-26T17:18:54+00:00",
+    "titres_sources": [
+      "Intoxication alimentaire après le réveillon : les bons réflexes à adopter dès les premiers symptômes et les erreurs à éviter"
+    ]
+  },
+  {
+    "titre": "UEMOA : inflation attendue 2,9 % en décembre, prix en hausse",
+    "texte": "KOACI rapporte que les prix ont accéléré en fin d’année dans les pays de l’UEMOA, poussant les ménages d’Afrique de l’Ouest à faire face à des coûts plus élevés. La BCEAO anticipe une inflation de 2,9 % pour décembre.",
+    "rubrique": "prix-pouvoir-achat",
+    "publie_le": "2026-12-26T17:18:54+00:00",
+    "titres_sources": [
+      "UEMOA : les prix accélèrent en fin d'année, la BCEAO attend 2,9 % d'inflation en décembre"
+    ]
   }
 ]

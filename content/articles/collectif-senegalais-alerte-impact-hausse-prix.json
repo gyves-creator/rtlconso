@@ -1,0 +1,33 @@
+{
+  "slug": "collectif-senegalais-alerte-impact-hausse-prix",
+  "titre": "Collectif sénégalais alerte sur l’impact d’une hausse des prix",
+  "chapeau": "Le collectif Citoyens engagés pour le juste prix a averti que la hausse du carburant pourrait entraîner une chaîne d’augmentations de prix, touchant alimentation, transport et logement. Il a signalé plus de 527 plaintes, dont 43 % concernent l’alimentation, et a lancé une plateforme numérique pour répertorier les loyers.",
+  "corps": "## Hausse des prix de produits de base depuis juin\nLe 26 décembre 2026, à Dakar, le collectif Citoyens engagés pour le juste prix a rappelé que l’augmentation du prix du carburant se répercute sur toute la chaîne d’approvisionnement. Dieynaba Ndiaye, co‑initiatrice du groupe, a déclaré : « Si le carburant augmente, c’est toute une chaîne qui va augmenter ». Elle a indiqué que les prix de l’oignon local, de la pomme de terre, du gasoil et du supercarburant ont connu une hausse depuis le mois de juin, alors que les revenus des ménages et les salaires restent inchangés.\n\n## Plus de 527 signalements, 43 % liés à l’alimentation\nLe collectif a reçu plus de 527 signalements relatifs à la vie chère. L’alimentation représente 43 % de ces plaintes, suivie de l’eau et de l’électricité (plus de 18 %) puis du logement (12 %). Selon Mme Ndiaye, les consommateurs sont les premiers à supporter ces augmentations. La plateforme yombalco, créée par le collectif, compte plus de 7 000 inscrits et a permis de recueillir ces données. Les usagers peuvent y déposer leurs réclamations ou suivre les évolutions des prix.\n\n## Plateforme numérique pour répertorier et plafonner les loyers\nMoustapha Sané, responsable de la commission logement, a présenté une plateforme numérique qui recense les logements disponibles par quartier et propose de plafonner les loyers selon les zones. Il a suggéré d’appuyer cette estimation sur les données de la Sénégalaise des eaux (SDE) et de la Société nationale d’électricité du Sénégal (Senelec). Le président du collectif, Samba Kane (alias Bathie Drizzy), a souligné le caractère citoyen de l’initiative et a rappelé que des mémorandums ont été remis à la Présidence, au ministère du Commerce et de l’Industrie ainsi qu’à l’Assemblée nationale, sans réponse officielle à ce jour.\n\n## Mobilisation numérique et sur le terrain\nEn moins de dix jours, la manifestation numérique du collectif a cumulé plus de sept millions de vues et de réactions, tandis qu’une marche à Dakar a rassemblé plus de 200 participants. Les membres du collectif incitent les consommateurs à signaler leurs difficultés via yombalco ou à contacter les autorités compétentes pour demander un suivi des revendications.",
+  "mots_cles": [
+    "vie chère",
+    "Sénégal",
+    "prix carburant",
+    "logement",
+    "consommateurs"
+  ],
+  "rubrique": "prix-pouvoir-achat",
+  "publie_le": "2026-12-26T17:18:46+00:00",
+  "photo": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/b/bb/EAN-Obst.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "credit": "REWE",
+    "licence": "Public domain",
+    "licence_url": "",
+    "page": "https://commons.wikimedia.org/wiki/File:EAN-Obst.jpg",
+    "legende": "Price tag for fruit with an European Article Number barcode",
+    "source": "Wikimedia Commons",
+    "cle": "commons:File:EAN-Obst.jpg"
+  },
+  "sources": [
+    {
+      "media": "Agence de presse sénégalaise - APS",
+      "titre": "Vie chère : un collectif prévient contre les répercussions d’une hausse des prix",
+      "url": "https://aps.sn/vie-chere-un-collectif-previent-contre-les-repercussions-dune-hausse-des-prix/"
+    }
+  ],
+  "modele": "groq/openai/gpt-oss-120b"
+}
