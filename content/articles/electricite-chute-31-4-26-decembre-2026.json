@@ -1,0 +1,33 @@
+{
+  "slug": "electricite-chute-31-4-26-decembre-2026",
+  "titre": "L'électricité chute de 31,4 % le 26 décembre 2026",
+  "chapeau": "Le prix de gros de l'électricité a reculé de 31,4 % par rapport à la veille, avec un minimum de 20 €/MWh à 23 h et un maximum de 110 €/MWh à minuit. La France se situe parmi les pays les moins chers d'Europe sur le marché de l'électricité ce jour‑là.",
+  "corps": "Le 26 décembre 2026, le marché day‑ahead français a affiché une forte baisse du tarif spot, 31,4 % inférieur à celui du 25 décembre. Le creux le plus bas de la journée a été enregistré à 23 h, à 20 €/MWh, tandis que le pic le plus élevé a atteint 110 €/MWh à 0 h. Cette évolution place la journée comme la deuxième la moins chère des trente derniers jours, avec un prix moyen d’environ 8,1 c€ par kWh au niveau du gros, hors frais d’acheminement et taxes.\n\n## Baisse record du prix spot day‑ahead\n\nLes données proviennent d’EPEX SPOT SE, la bourse où producteurs et fournisseurs négocient l’électricité à la livraison du lendemain. Le calcul exclut les taxes et les coûts de distribution. Selon le même opérateur, la variation de 31,4 % représente la plus forte diminution observée depuis le début du mois de novembre.\n\n## La France parmi les plus compétitives d’Europe\n\nEn comparant les prix spot de onze pays européens le 26 décembre, la France a affiché le tarif le plus bas, à égalité avec l’Allemagne. Cette position est issue du mix de production national, dominé par le nucléaire, complété par le solaire, le fioul, le charbon et le déstockage des batteries, ainsi que par les échanges nets avec les pays voisins, qui étaient importateurs ce jour‑là.\n\n## Que faire en tant que consommateur ?\n\nLes prix de gros ne sont pas directement facturés aux ménages, mais ils influencent les offres commerciales. Un conseiller de Selectra propose de comparer les offres d’électricité en fonction de la consommation et d’accompagner jusqu’à la souscription. Les usagers souhaitant profiter de tarifs plus avantageux peuvent ainsi vérifier leurs contrats actuels et envisager un changement d’offre via un comparateur spécialisé.",
+  "mots_cles": [
+    "prix de l'électricité",
+    "marché spot",
+    "EPEX SPOT",
+    "France",
+    "comparateur énergie"
+  ],
+  "rubrique": "energie",
+  "publie_le": "2026-12-26T06:19:05+00:00",
+  "photo": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/9/94/EPEX_SPOT_Shareholder_structure_2017.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "credit": "Ursula Goetze",
+    "licence": "CC BY-SA 4.0",
+    "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:EPEX_SPOT_Shareholder_structure_2017.jpg",
+    "legende": "EPEX SPOT Shareholder structure (2017, new logos)",
+    "source": "Wikimedia Commons",
+    "cle": "commons:File:EPEX SPOT Shareholder structure 2017.jpg"
+  },
+  "sources": [
+    {
+      "media": "Selectra",
+      "titre": "Prix de l'électricité ce 26 décembre : le marché de gros recule de 31,4 % par rapport à la veille",
+      "url": "https://selectra.info/energie/actualites/prix-electricite/2026-12-26"
+    }
+  ],
+  "modele": "groq/openai/gpt-oss-120b"
+}

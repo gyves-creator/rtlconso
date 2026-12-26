@@ -1,0 +1,32 @@
+{
+  "slug": "rappel-consommateur-blocs-foie-gras-drosera-gourmande",
+  "titre": "Rappel consommateur des blocs de foie gras La Drosera gourmande",
+  "chapeau": "Tous les blocs de foie gras de la marque La Drosera gourmande commercialisés jusqu’au 18 décembre 2026 font l’objet d’un rappel. Le produit est jugé potentiellement dangereux en raison d’une absence d’éléments de sécurité et de possibles contaminants biologiques.",
+  "corps": "## Rappel de tous les formats de foie gras\nLa DGCCRF a signalé que l’ensemble des blocs de foie gras de canard de la marque La Drosera gourmande, vendus dans certaines enseignes professionnelles sur tout le territoire, est concerné. Les références concernées sont :\n- Bloc de foie gras de canard morceaux 100 g – tous les lots – date de durabilité minimale entre le 21 /07 /2026 et le 31 /12 /2030\n- Bloc de foie gras de canard morceaux 200 g – tous les lots – date de durabilité minimale entre le 23 /06 /2026 et le 31 /12 /2030\n- Bloc de foie gras de canard morceaux 400 g – tous les lots – date de durabilité minimale entre le 28 /08 /2027 et le 31 /12 /2030\n- Foie gras de canard entier 50 g – tous les lots – date de durabilité minimale entre le 03 /05 /2026 et le 31 /12 /2030\n- Foie gras de canard entier 100 g – tous les lots – date de durabilité minimale entre le 03 /05 /2026 et le 31 /12 /2030\n- Foie gras de canard entier 150 g – tous les lots – date de durabilité minimale entre le 18 /05 /2026 et le 31 /12 /2030\nLe rappel s’applique aux produits commercialisés du 01 /01 /2022 au 18 /12 /2026.\n\n## Consignes à suivre pour les consommateurs\nLe motif invoqué est l’absence d’éléments permettant d’attester de la sécurité du produit ainsi que la présence éventuelle de contaminants biologiques. La recommandation officielle est de ne plus consommer le produit, de le rapporter au point de vente où il a été acheté, de contacter le service client de la marque au 06 08 26 57 55 et de détruire le produit s’il ne peut être retourné. En cas de doute ou de symptômes, les centres antipoison restent joignables. Les consommateurs peuvent également signaler la présence continue du produit dans les commerces via le site SignalConso (https://signal.conso.gouv.fr). Toutes les informations détaillées sont disponibles sur le portail officiel des rappels (https://rappel.conso.gouv.fr).",
+  "mots_cles": [
+    "foie gras",
+    "rappel consommateur",
+    "contaminants biologiques",
+    "La Drosera gourmande"
+  ],
+  "rubrique": "rappels-produits",
+  "publie_le": "2026-12-26T06:19:09+00:00",
+  "photo": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/80/Daipers%2C_pet_food%2C_etc._aisle_in_Meny_Supermarket_in_Bergen_Storsenter_Shopping_Mall%2C_Bergen%2C_Norway_2017-10-23.jpg/1280px-Daipers%2C_pet_food%2C_etc._aisle_in_Meny_Supermarket_in_Bergen_Storsenter_Shopping_Mall%2C_Bergen%2C_Norway_2017-10-23.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "credit": "Wolfmann",
+    "licence": "CC BY-SA 4.0",
+    "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Daipers,_pet_food,_etc._aisle_in_Meny_Supermarket_in_Bergen_Storsenter_Shopping_Mall,_Bergen,_Norway_2017-10-23.jpg",
+    "legende": "Daipers, pet food, etc. aisle in Meny Supermarket at Bergen Stormarked Shopping Mall in Bergen, Norway.",
+    "source": "Wikimedia Commons",
+    "cle": "commons:File:Daipers, pet food, etc. aisle in Meny Supermarket in Bergen Storsenter Shopping Mall, Bergen, Norway 2017-10-23.jpg"
+  },
+  "sources": [
+    {
+      "media": "AlloDocteurs",
+      "titre": "Rappel conso : ces blocs de foie gras ne doivent plus être consommés",
+      "url": "https://www.allodocteurs.fr/rappel-conso-ces-blocs-de-foie-gras-ne-doivent-plus-etre-consommes-48003.html"
+    }
+  ],
+  "modele": "groq/openai/gpt-oss-120b"
+}
