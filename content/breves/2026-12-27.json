@@ -121,5 +121,23 @@
     "titres_sources": [
       "Crédit immobilier : la hausse des taux de la BCE pourrait coûter 6 800 euros aux emprunteurs"
     ]
+  },
+  {
+    "titre": "PEL 2027 : rémunération à 2,5 % dès janvier",
+    "texte": "Le plan d’épargne logement sera rémunéré à 2,5 % dès janvier 2027. L’analyse porte sur les intérêts nets, le taux du prêt, les anciens PEL et la comparaison avec le Livret A.",
+    "rubrique": "banque-assurance",
+    "publie_le": "2026-12-27T14:48:48+00:00",
+    "titres_sources": [
+      "Projet immobilier : Faut-il ouvrir un plan d’épargne logement (PEL) en 2027 ?"
+    ]
+  },
+  {
+    "titre": "Lindt baisse ses prix en Allemagne après fortes hausses",
+    "texte": "Après d’importantes hausses, le chocolatier suisse Lindt a baissé ses prix en Allemagne pour reconquérir sa clientèle. Cette remise à la baisse intervient après une hausse marquée des tarifs, visant à restaurer les ventes sur le marché allemand.",
+    "rubrique": "prix-pouvoir-achat",
+    "publie_le": "2026-12-27T14:48:48+00:00",
+    "titres_sources": [
+      "Allemagne Après de fortes hausses, les prix du chocolat Lindt bradés outre-Rhin pour reconquérir des clients"
+    ]
   }
 ]
