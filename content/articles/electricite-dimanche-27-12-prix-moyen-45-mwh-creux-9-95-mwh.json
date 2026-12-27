@@ -1,0 +1,33 @@
+{
+  "slug": "electricite-dimanche-27-12-prix-moyen-45-mwh-creux-9-95-mwh",
+  "titre": "Électricité dimanche 27 /12 : prix moyen 45 €/MWh, creux à 9,95 €/MWh",
+  "chapeau": "Le prix spot day‑ahead de l’électricité en France a atteint 45 €/MWh en moyenne dimanche, le plus bas du mois. Le tarif chute à 9,95 €/MWh à 5 h et grimpe à 97 €/MWh à 18 h.",
+  "corps": "## Prix moyen de 45 €/MWh, le plus bas du mois\nLe marché de gros de l’électricité a enregistré, dimanche 27 décembre, un prix moyen de 45 €/MWh, soit environ 4,5 c€/kWh hors taxes et hors frais d’acheminement. Selon les données d’EPEX SPOT SE, il s’agit du tarif le plus bas observé depuis le 28 novembre, soit sur les 30 derniers jours.\n\n## Heures creuses et pointes\nLe graphique horaire montre un creux à 5 h du matin, où le prix atteint 9,95 €/MWh. En revanche, le pic se situe à 18 h, avec un tarif de 97 €/MWh. Ces variations reflètent le mix de production français, dominé par le nucléaire en base et complété par le solaire et d’autres filières selon la demande.\n\n## La France parmi les pays européens\nSur un panel de onze pays européens, la France se classe deuxième du moins cher au plus cher le 27 décembre, d’après les cotations publiées par ENTSO‑E. Les prix de gros des pays voisins sont accessibles via les bourses européennes de l’électricité.\n\n## Que faire en pratique ?\nLes consommateurs disposant d’un contrat à tarif horaire ou d’appareils programmables peuvent réduire leur facture en concentrant les usages énergivores (chauffage, lavage, cuisson) pendant les heures creuses, notamment autour de 5 h. Il convient de vérifier auprès de son fournisseur si le contrat permet une facturation à l’heure ou d’envisager le passage à une offre à prix indexé sur le spot. Les données jour‑a‑jour sont consultables sur les sites de RTE (éCO2mix) et d’EPEX SPOT SE.",
+  "mots_cles": [
+    "électricité",
+    "prix spot",
+    "heure creuse",
+    "France",
+    "consommation"
+  ],
+  "rubrique": "energie",
+  "publie_le": "2026-12-27T06:19:04+00:00",
+  "photo": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/93/Poste_RTE_de_Bissy_-_Avenue_verte_nord_de_Chamb%C3%A9ry.jpg/1280px-Poste_RTE_de_Bissy_-_Avenue_verte_nord_de_Chamb%C3%A9ry.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "credit": "Gros chat violet",
+    "licence": "CC BY-SA 4.0",
+    "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Poste_RTE_de_Bissy_-_Avenue_verte_nord_de_Chamb%C3%A9ry.jpg",
+    "legende": "Poste RTE de Bissy - Avenue verte nord de Chambéry",
+    "source": "Wikimedia Commons",
+    "cle": "commons:File:Poste RTE de Bissy - Avenue verte nord de Chambéry.jpg"
+  },
+  "sources": [
+    {
+      "media": "Selectra",
+      "titre": "Prix de l'électricité ce dimanche 27 décembre : la journée la moins chère du mois, les heures à viser",
+      "url": "https://selectra.info/energie/actualites/prix-electricite/2026-12-27"
+    }
+  ],
+  "modele": "groq/openai/gpt-oss-120b"
+}

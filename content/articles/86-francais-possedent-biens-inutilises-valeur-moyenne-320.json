@@ -1,0 +1,31 @@
+{
+  "slug": "86-francais-possedent-biens-inutilises-valeur-moyenne-320",
+  "titre": "86 % des Français possèdent des biens inutilisés, valeur moyenne 320 €",
+  "chapeau": "Selon un sondage réalisé en septembre 2025, la grande majorité des Français détient des objets qu’ils n’utilisent plus. L’étude estime que la vente de ces biens pourrait rapporter en moyenne trois cent vingt euros par foyer.",
+  "corps": "## Un patrimoine dormant évalué à 320 € en moyenne\nLe sondage OpinionWay commandé par le site leboncoin indique que 86 % des Français déclarent posséder des objets inutilisés. Parmi les répondants capables de les compter, le nombre moyen d’articles s’élève à 19 ; il atteint 27 chez les plus de 65 ans, et trois seniors sur dix en recensent plus de 30. Ceux qui ont estimé la valeur financière de leurs biens attendent en moyenne 320 € de revenu potentiel, et un sur cinq espère obtenir 500 € ou davantage. Cependant, 68 % des personnes potentiellement vendeuses ne savent pas chiffrer le gain réel d’une telle opération.\n\n## Types d’objets et freins à la vente\nLes catégories les plus fréquemment envisagées pour la revente sont les vêtements (65 %) et les livres (56 %). Viennent ensuite les jouets (31 %), les objets de décoration comme les tableaux ou les vases (30 %) et les meubles (21 %). Malgré cet intérêt, plusieurs obstacles freinent le passage à l’acte : le manque de temps (29 %), le sentiment que le prix serait trop faible (28 %), l’attachement sentimental (22 %) et la complexité perçue des démarches en ligne (20 %).\n\n## Solutions numériques et recours aux experts\nPour lever ces freins, les plateformes de vente entre particuliers développent des outils d’estimation assistés par intelligence artificielle, visant à simplifier la rédaction des annonces et à fournir une première indication de prix. Une alternative parfois méconnue consiste à solliciter un commissaire-priseur, notamment pour les objets de valeur. Des exemples remarquables illustrent le potentiel du marché secondaire : un sceau impérial chinois du XVIIIᵉ siècle a été adjugé à Toulouse en 2017 pour un million d’euros, et le tableau « Judith et Holopherne », attribué au Caravage, a trouvé acquéreur pour environ cent dix millions de dollars après avoir été découvert dans un grenier.\n\nLes Français disposent ainsi d’un petit patrimoine dormant dont la monétisation pourrait contribuer à améliorer le pouvoir d’achat, à condition de surmonter les obstacles pratiques et de recourir aux outils mis à disposition par les acteurs du secteur.",
+  "mots_cles": [
+    "biens inutilisés",
+    "pouvoir d'achat",
+    "seconde main"
+  ],
+  "rubrique": "prix-pouvoir-achat",
+  "publie_le": "2026-12-27T06:18:58+00:00",
+  "photo": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/0/0b/Euro_Series_Banknotes_%282019%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "credit": "PawełMM",
+    "licence": "CC BY-SA 3.0",
+    "licence_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Euro_Series_Banknotes_(2019).jpg",
+    "legende": "Euro Banknotes Europa series as of 28th May 2019",
+    "source": "Wikimedia Commons",
+    "cle": "commons:File:Euro Series Banknotes (2019).jpg"
+  },
+  "sources": [
+    {
+      "media": "La Dépêche",
+      "titre": "Pouvoir d'achat en berne : votre grenier peut-il vous réserver de bonnes surprises ?",
+      "url": "https://www.ladepeche.fr/2026/12/27/pouvoir-dachat-en-berne-votre-grenier-peut-il-vous-reserver-de-bonnes-surprises-13714391.php"
+    }
+  ],
+  "modele": "groq/openai/gpt-oss-120b"
+}
