@@ -1,0 +1,36 @@
+{
+  "slug": "taux-usure-2027-plafond-immobilier-passe-5-53",
+  "titre": "Taux d'usure 2027 : le plafond immobilier passe à 5,53 %",
+  "chapeau": "À compter du 1er janvier 2027, le taux d’usure applicable aux prêts immobiliers de 20 ans ou plus s’élève à 5,53 % TAEG, assurance et frais compris. Cette hausse ouvre la porte à des dossiers récemment refusés pour dépassement marginal du précédent plafond.",
+  "corps": "## Plafond immobilier à 5,53 % pour les prêts de 20 ans et plus\nLe nouveau taux d’usure, publié dans le Journal officiel le 27 décembre, fixe à 5,53 % le coût maximal annuel d’un crédit immobilier d’une durée de 20 ans ou davantage, toutes composantes incluses. Le même niveau s’applique aux prêts de 25 ans, tandis que les échéances plus courtes conservent des seuils inférieurs : pour 15 ans, la limite ne progresse que de 0,05 point. Les crédits relais atteignent désormais 6,64 %.\n\n## Nouvelles limites pour la consommation, la LOA et le découvert\nLes plafonds relatifs aux crédits à la consommation dépassant 6 000 € sont passés à 8,63 %. La location avec option d’achat (LOA) conserve un seuil de 11,68 %. Pour les découverts bancaires des particuliers, le taux maximal est fixé à 23,84 % (19,24 % pour les professionnels). Un découvert de 800 € se situe déjà à ce niveau.\n\n## Calcul du taux d’usure\nChaque trimestre, la Banque de France calcule la moyenne du taux annuel effectif global (TAEG) pratiqué par les établissements, puis ajoute un tiers à cette moyenne pour obtenir le plafond légal. Au dernier trimestre, la moyenne des prêts immobiliers de 20 ans et plus était de 4,15 %, d’où le plafond de 5,53 % (4,15 % + un tiers). Cette méthode, prévue par l’article L. 341‑50 du Code de la consommation, s’applique à toutes les catégories de crédit.\n\nUn crédit qui dépassait de peu le plafond de 5,40 % en décembre peut être à nouveau proposé dès le 1er janvier, à condition que la banque accepte l’offre. Les emprunteurs concernés peuvent donc solliciter une nouvelle proposition auprès de leur établissement. Les prêts à taux fixe déjà signés restent soumis aux conditions contractuelles initiales et ne sont pas revalorisés par ce nouveau barème.\n\n## Risques de dépassement\nPrêter au‑delà du taux d’usure constitue un délit puni jusqu’à deux ans d’emprisonnement et une amende de 300 000 €, conformément à la législation en vigueur.",
+  "mots_cles": [
+    "taux d'usure",
+    "crédit immobilier",
+    "prêt à la consommation",
+    "plafond légal"
+  ],
+  "rubrique": "banque-assurance",
+  "publie_le": "2026-12-27T13:18:47+00:00",
+  "photo": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/db/Paris_BdF.jpg/1280px-Paris_BdF.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "credit": "Boubloub",
+    "licence": "CC0",
+    "licence_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "page": "https://commons.wikimedia.org/wiki/File:Paris_BdF.jpg",
+    "legende": "Entrance of the Bank of France in Paris",
+    "source": "Wikimedia Commons"
+  },
+  "sources": [
+    {
+      "media": "JeChange",
+      "titre": "Taux d'usure au 1er janvier 2027 : le plafond légal du crédit immobilier monte à 5,53 % sur 25 ans",
+      "url": "https://www.jechange.fr/credit/news/taux-usure-1er-janvier-2027-credit-immobilier-5-53-pourcent-25-ans"
+    },
+    {
+      "media": "Stéphane Larue",
+      "titre": "Taux d’usure 2027 : le plafond sur 20 ans et plus monte à 5,53 % dès janvier",
+      "url": "https://stephanelarue.com/taux-dusure-2027-le-plafond-sur-20-ans-et-plus-monte-a-553-des-janvier/"
+    }
+  ],
+  "modele": "groq/openai/gpt-oss-120b"
+}

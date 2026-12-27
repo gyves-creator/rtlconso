@@ -101,5 +101,25 @@
       "Assurance habitation : 2027, nouvelle année de hausse",
       "Assurances auto et habitation : la contribution contre les émeutes fixée pour 2027"
     ]
+  },
+  {
+    "titre": "Chèque énergie : délai jusqu’au 31 décembre pour réclamer 277 €",
+    "texte": "Les bénéficiaires disposent jusqu’au 31 décembre pour demander le chèque énergie, dont le montant peut atteindre 277 €. Le site de déclaration est en maintenance jusqu’au 28, réduisant ainsi le temps restant pour la démarche.",
+    "rubrique": "energie",
+    "publie_le": "2026-12-27T13:19:02+00:00",
+    "titres_sources": [
+      "Chèque énergie : Il vous reste quelques jours pour réclamer jusqu’à 277 euros",
+      "Chèque énergie : les Français ont jusqu’au 31 décembre pour réclamer leur aide, le gouvernement met le site en maintenance jusqu’au 28",
+      "Chèque énergie : Il vous reste quelques jours pour réclamer jusqu’à 277 euros"
+    ]
+  },
+  {
+    "titre": "Hausse des taux BCE : un coût supplémentaire de 6 800 € pour les emprunteurs",
+    "texte": "La remontée des taux de la BCE pourrait alourdir le crédit immobilier de 6 800 € pour les ménages. Cette pression monétaire, qui s’intensifie à l’approche de 2027, risque d’entraîner de nouvelles hausses de taux.",
+    "rubrique": "banque-assurance",
+    "publie_le": "2026-12-27T13:19:02+00:00",
+    "titres_sources": [
+      "Crédit immobilier : la hausse des taux de la BCE pourrait coûter 6 800 euros aux emprunteurs"
+    ]
   }
 ]
