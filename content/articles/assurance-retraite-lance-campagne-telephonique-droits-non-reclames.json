@@ -1,0 +1,32 @@
+{
+  "slug": "assurance-retraite-lance-campagne-telephonique-droits-non-reclames",
+  "titre": "Assurance retraite lance une campagne téléphonique pour les droits non réclamés",
+  "chapeau": "L'organisme public Caisse nationale de l'Assurance retraite va contacter par téléphone les retraités qui n'ont pas encore demandé leurs pensions. Un rapport de 2024 indique que 940 000 assurés de 70 à 90 ans laissent au moins une pension non réclamée.",
+  "corps": "## 940 000 retraités concernés selon le rapport 2024\nLe dernier rapport publié par l'Assurance retraite révèle que 940 000 assurés âgés de 70 à 90 ans n’ont pas réclamé au moins une pension à laquelle ils ont droit. Le dispositif de retraite repose sur le principe du droit quérable : c’est à l’assuré de faire la demande pour percevoir les prestations, qui ne sont pas versées automatiquement.\n\n## Une campagne d’appels et de SMS\nPour pallier ce phénomène, la Caisse nationale de l'Assurance retraite a annoncé le lancement d’une campagne de démarchage téléphonique. Les appelants informeront les personnes ciblées qu’elles peuvent faire valoir leurs droits. Chaque appel sera accompagné d’un SMS précisant que la caisse de retraite va contacter le bénéficiaire dans les minutes qui suivent, afin de rassurer les retraités face aux nombreuses arnaques téléphoniques.\n\n## Le porte‑parole de l’Assurance retraite\nFrédéric Birrittieri, directeur national de la retraite à l’Assurance retraite, a expliqué que le public est aujourd’hui légitimement méfiant. Il a ajouté que la stratégie combine systématiquement appel et SMS pour garantir la légitimité de la prise de contact.\n\n## Ce que cela implique pour les bénéficiaires\nLes personnes qui recevront ces appels devront simplement écouter les informations fournies et, le cas échéant, suivre les instructions pour déclarer leurs droits auprès de leur caisse.",
+  "mots_cles": [
+    "Assurance retraite",
+    "retraite",
+    "démarchage téléphonique",
+    "droits non réclamés"
+  ],
+  "rubrique": "telecoms",
+  "publie_le": "2026-12-27T10:18:41+00:00",
+  "photo": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/4/40/L%E2%80%99Assurance_retraite_Caisse_nationale.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "credit": "Cnav",
+    "licence": "CC BY-SA 4.0",
+    "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:L%E2%80%99Assurance_retraite_Caisse_nationale.png",
+    "legende": "Logo de l’Assurance retraite Caisse nationale",
+    "source": "Wikimedia Commons",
+    "cle": "commons:File:L’Assurance retraite Caisse nationale.png"
+  },
+  "sources": [
+    {
+      "media": "TF1 INFO",
+      "titre": "Droits non réclamés : rassurez-vous, cette campagne de démarchage téléphonique de l'Assurance retraite n’est pas une arnaque",
+      "url": "https://www.tf1info.fr/conso-argent/droits-non-reclames-rassurez-vous-cette-campagne-de-demarchage-telephonique-de-l-assurance-retraite-vous-promettant-de-l-argent-n-est-pas-une-arnaque-2484409.html"
+    }
+  ],
+  "modele": "groq/openai/gpt-oss-120b"
+}
