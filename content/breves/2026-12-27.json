@@ -139,5 +139,33 @@
     "titres_sources": [
       "Allemagne Après de fortes hausses, les prix du chocolat Lindt bradés outre-Rhin pour reconquérir des clients"
     ]
+  },
+  {
+    "titre": "Forfaits 5G sans engagement : 10 meilleures offres de 100 à 500 Go",
+    "texte": "Linternaute.com a présenté une sélection de dix forfaits mobiles 5G sans engagement, proposant entre 100 Go et 500 Go de data. La comparaison inclut notamment les offres de SFR, RED by SFR et d’autres opérateurs.",
+    "rubrique": "telecoms",
+    "publie_le": "2026-12-27T16:18:43+00:00",
+    "titres_sources": [
+      "Forfait mobile 5G sans engagement : les 10 meilleures offres de 100 à 500 Go",
+      "Forfait mobile 5G sans engagement : les 10 meilleures offres de 100 à 500 Go"
+    ]
+  },
+  {
+    "titre": "Attendre la baisse des taux de crédit pourrait coûter plusieurs milliers d’euros",
+    "texte": "Jordi Sánchez, spécialiste du crédit immobilier, indique que les acquéreurs qui reportent leur achat en espérant une baisse des taux risquent de perdre plusieurs milliers d’euros. Cette perte résulterait du différé de remboursement à un taux plus élevé.",
+    "rubrique": "banque-assurance",
+    "publie_le": "2026-12-27T16:18:43+00:00",
+    "titres_sources": [
+      "Jordi Sánchez, expert en crédit immobilier, l'assure : les futurs acheteurs font fausse route quand ils attendent la baisse des taux"
+    ]
+  },
+  {
+    "titre": "Disparition progressive des sardines en boîte premier prix des supermarchés",
+    "texte": "Les rayons des supermarchés français constatent une raréfaction des boîtes de sardines à prix discount depuis plusieurs mois. Selon une enquête, ce manque résulte d’une combinaison de tensions sur la ressource et d’un engouement sur les réseaux sociaux.",
+    "rubrique": "prix-pouvoir-achat",
+    "publie_le": "2026-12-27T16:18:43+00:00",
+    "titres_sources": [
+      "Pénurie de sardines en boîte : pourquoi les références premier prix disparaissent de plus en plus des supermarchés en France ?"
+    ]
   }
 ]
