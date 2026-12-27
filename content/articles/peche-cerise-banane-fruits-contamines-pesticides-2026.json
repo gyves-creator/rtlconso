@@ -1,0 +1,33 @@
+{
+  "slug": "peche-cerise-banane-fruits-contamines-pesticides-2026",
+  "titre": "Pêche, cerise, banane : les fruits les plus contaminés aux pesticides en 2026",
+  "chapeau": "L’enquête de l’UFC‑Que‑Choisir révèle que la pêche/nectarine, la cerise et trois autres fruits affichent des taux de contamination aux pesticides supérieurs à 95 %. La proportion d’aliments contaminés a progressé entre 2023 et 2024, tant pour les productions françaises que pour les importations.",
+  "corps": "## Six fruits parmi les plus contaminés\nL’étude de l’UFC‑Que‑Choisir, basée sur plus de 5 000 analyses d’aliments d’origine végétale réalisées entre 2022 et 2024 par les autorités françaises, classe la pêche/nectarine à 100 % de contamination, suivie de la cerise à 98 %. La banane, le raisin et le pamplemousse affichent chacun 96 % de produits contenant des résidus de pesticides. D’autres fruits se situent dans la tranche 90‑80 % : abricot (89 %), fraise (89 %), pomme (88 %), clementine/mandarine, fruit de la passion, melon et orange (84 % chacun), puis citron vert (83 %).\n\n## Contamination en hausse et risques sanitaires\nUn rapport antérieur de l’ONG Générations futures indiquait que 80 % des fruits et 48 % des légumes français non‑bio contenaient des résidus, avec 137 substances actives détectées. L’UFC‑Que‑Choisir signale que la contamination n’a pas diminué ; au contraire, elle a progressé de 44 % pour les aliments produits en France et de 27 % pour les importés entre 2023 et 2024. Les pesticides peuvent provoquer des intoxications aiguës (irritations, nausées, troubles respiratoires) et, en cas d’exposition répétée, augmenter le risque de cancers, de maladies neurodégénératives et de troubles du développement.\n\n## Limiter l’exposition\nL’association recommande l’achat de fruits issus de l’agriculture biologique. Elle conseille également de rincer, éplucher et repasser les fruits sous l’eau avant consommation. Une étude publiée en août 2024 dans la revue *Nano Letters* de l’American Chemical Society précise que « les opérations traditionnelles de nettoyage des fruits ne peuvent pas éliminer totalement les pesticides ». Le même travail indique que l’épluchage élimine presque tous les résidus, contrairement au simple lavage.",
+  "mots_cles": [
+    "pesticides",
+    "fruits contaminés",
+    "UFC‑Que‑Choisir",
+    "risques sanitaires",
+    "alimentation"
+  ],
+  "rubrique": "alimentation",
+  "publie_le": "2026-12-27T14:18:41+00:00",
+  "photo": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5c/A_Food_Lion_supermarket_in_Clyde%2C_North_Carolina.jpg/1280px-A_Food_Lion_supermarket_in_Clyde%2C_North_Carolina.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "credit": "Harrison Keely",
+    "licence": "CC BY 4.0",
+    "licence_url": "https://creativecommons.org/licenses/by/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:A_Food_Lion_supermarket_in_Clyde,_North_Carolina.jpg",
+    "legende": "A Food Lion supermarket in Clyde, North Carolina",
+    "source": "Wikimedia Commons",
+    "cle": "commons:File:A Food Lion supermarket in Clyde, North Carolina.jpg"
+  },
+  "sources": [
+    {
+      "media": "Top Santé",
+      "titre": "Pesticides : ces 6 fruits très populaires sont parmi les plus contaminés en 2026, selon une nouvelle enquête",
+      "url": "https://www.topsante.com/medecine/environnement_et_sante/pesticides/pesticides-ces-6-fruits-tres-populaires-sont-parmi-les-plus-contamines-en-2026-selon-une-nouvelle-enquete-1005388"
+    }
+  ],
+  "modele": "groq/openai/gpt-oss-120b"
+}
