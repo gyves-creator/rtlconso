@@ -1,0 +1,33 @@
+{
+  "slug": "arnaque-ligne-dakar-6-m-fcfa-extorques-11-victimes",
+  "titre": "Arnaque en ligne à Dakar : plus de 6 M FCFA extorqués à 11 victimes",
+  "chapeau": "Une personne soupçonnée d’escroquerie en ligne a été déférée au parquet après que onze acheteurs ont perdu plus de six millions de FCFA. Les victimes, dupées par de fausses annonces de bijoux en or et de meubles diffusées sur les réseaux sociaux, ont versé entre 170 000 et 1 000 000 de FCFA sans jamais recevoir les articles.",
+  "corps": "Le 22 décembre 2026, la Division spéciale de lutte contre la cybercriminalité (DSC) de la Police nationale a interpellé une personne soupçonnée d’avoir escroqué onze acheteurs via des annonces frauduleuses publiées sur les réseaux sociaux.\n\n## Préjudice financier estimé à plus de 6 M FCFA\n\nSelon la Police nationale, le préjudice total subi par les victimes s’élève à plus de six millions de francs CFA. Les montants versés par les acheteurs variaient entre 170 000 FCFA et 1 000 000 FCFA, soit une fourchette de pertes importante pour chaque victime.\n\n## Mode opératoire de l’escroquerie\n\nLes enquêteurs ont décrit le schéma suivant : des offres de vente de bijoux en or et de meubles étaient publiées sur les réseaux sociaux. Les personnes intéressées étaient invitées à confirmer leur commande en effectuant un virement via un service de paiement électronique. Les fonds étaient ensuite transférés sur une ligne téléphonique enregistrée au nom d’une tierce personne, dont l’identité a été retrouvée dans les possessions de la suspecte. Aucun des articles commandés n’a jamais été livré.\n\n## Démarches pour les victimes\n\nLes victimes ont déposé des plaintes auprès de la police, ce qui a permis l’ouverture de l’enquête. Toute personne confrontée à une offre similaire est invitée à signaler immédiatement les faits à la Police nationale ou à la Division spéciale de lutte contre la cybercriminalité, en fournissant les captures d’écran des annonces, les preuves de paiement et toute information relative à la ligne téléphonique utilisée.\n\nCes signalements facilitent l’identification des auteurs et la récupération éventuelle des fonds. Les autorités rappellent que le recours à un service de paiement électronique ne garantit pas la sécurité de la transaction si le vendeur n’est pas vérifié au préalable.",
+  "mots_cles": [
+    "arnaque",
+    "cybercriminalité",
+    "FCFA",
+    "bijoux",
+    "meubles"
+  ],
+  "rubrique": "arnaques-litiges",
+  "publie_le": "2026-12-27T22:28:39+00:00",
+  "photo": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/d/dd/Phishing_warnung.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "credit": "-- Muellercrtp 20:46, 7. Sep 2006 (CEST)",
+    "licence": "CC BY-SA 2.0 de",
+    "licence_url": "https://creativecommons.org/licenses/by-sa/2.0/de/deed.en",
+    "page": "https://commons.wikimedia.org/wiki/File:Phishing_warnung.jpg",
+    "legende": "Phishingwarnung unter Firefox 2.0",
+    "source": "Wikimedia Commons",
+    "cle": "commons:File:Phishing warnung.jpg"
+  },
+  "sources": [
+    {
+      "media": "dakar92",
+      "titre": "Arnaque sur Internet : plus de 6 millions de FCFA extorqués à onze victimes",
+      "url": "https://dakar92.com/arnaque-sur-internet-plus-de-6-millions-de-fcfa-extorques-a-onze-victimes/"
+    }
+  ],
+  "modele": "groq/openai/gpt-oss-120b"
+}
