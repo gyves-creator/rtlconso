@@ -107,5 +107,23 @@
     "titres_sources": [
       "Chaque soir de novembre, la consommation d'électricité remonte entre 22 h et 23 h : pourquoi ?"
     ]
+  },
+  {
+    "titre": "Rappel de terrines « Les Gourmets du Perche »",
+    "texte": "Le gouvernement a lancé un rappel de terrines de la marque Les Gourmets du Perche, faute d’enregistrement précis de la température lors de la stérilisation. Cette omission représente un risque sanitaire pour les consommateurs.",
+    "rubrique": "rappels-produits",
+    "publie_le": "2026-12-28T09:48:56+00:00",
+    "titres_sources": [
+      "Rappel : terrines (les gourmets du perche)"
+    ]
+  },
+  {
+    "titre": "Rappel de chips truffées NETTO",
+    "texte": "Un rappel a été émis pour les chips saveur truffe de la marque NETTO, en raison de la présence possible de glycoalkaloïdes. Cette alerte s’ajoute aux récents retraits de produits alimentaires, dont certains fruits de mer.",
+    "rubrique": "rappels-produits",
+    "publie_le": "2026-12-28T09:48:56+00:00",
+    "titres_sources": [
+      "Rappel produit : Chips saveur truffe NETTO, risque de glycoalcaloïdes"
+    ]
   }
 ]
