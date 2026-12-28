@@ -62,5 +62,23 @@
     "titres_sources": [
       "Super-livrets : voici les 9 meilleures offres, au-delà des taux promotionnels"
     ]
+  },
+  {
+    "titre": "Super‑livrets : taux jusqu’à 5,5 % vs Livret A à 1,70 %",
+    "texte": "Les super‑livrets bancaires affichent des taux allant jusqu’à 5,5 %. Ces produits, à taux fixes ou boostés, dépassent le Livret A à 1,70 % et figurent parmi les neuf meilleures offres présentées par 60 Millions de Consommateurs.",
+    "rubrique": "banque-assurance",
+    "publie_le": "2026-12-28T08:18:44+00:00",
+    "titres_sources": [
+      "Ces super-livrets bancaires grimpent jusqu’à 5,5 %, bien au-dessus du Livret A à 1,70 %"
+    ]
+  },
+  {
+    "titre": "Royaume‑Uni : majorité des 45‑54‑ans jugent l’aide familiale vitale",
+    "texte": "Des parents continuent d’aider leurs enfants à régler les factures même après qu’ils ont atteint quarante ans. Au Royaume‑Uni, une enquête indique que plus de la moitié des épargnants de 45 à 54 ans jugent l’appui familial essentiel pour garder leur niveau de vie.",
+    "rubrique": "prix-pouvoir-achat",
+    "publie_le": "2026-12-28T08:18:44+00:00",
+    "titres_sources": [
+      "Pouvoir d’achat : même après 40 ans, les parents aident encore à payer les factures"
+    ]
   }
 ]
