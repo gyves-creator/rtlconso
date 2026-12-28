@@ -144,5 +144,15 @@
       "Prix du fioul et du gaz cet hiver : où en sont-ils vraiment ?",
       "Prix du fioul et du gaz cet hiver : où en sont-ils vraiment ?"
     ]
+  },
+  {
+    "titre": "IA capable d'identifier les frais bancaires inutilisés",
+    "texte": "Une intelligence artificielle serait capable d'identifier les services bancaires facturés mais non utilisés. Elle transformerait le récapitulatif des frais en simulation annuelle afin de comparer les offres aux services équivalents.",
+    "rubrique": "banque-assurance",
+    "publie_le": "2026-12-28T10:48:41+00:00",
+    "titres_sources": [
+      "Frais bancaires 2027 : comment l’IA peut détecter les services que vous payez sans les utiliser",
+      "Frais bancaires 2027 : comment l’IA peut détecter les services que vous payez sans les utiliser"
+    ]
   }
 ]
