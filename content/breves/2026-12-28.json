@@ -172,5 +172,25 @@
     "titres_sources": [
       "Démarchage téléphonique : Android préparerait une solution radicale pour bloquer les appels indésirables"
     ]
+  },
+  {
+    "titre": "Assurances téléphoniques : signature écrite obligatoire dès 2027",
+    "texte": "À compter du 1 janvier 2027, la souscription d’une assurance par téléphone ne sera valable qu’après la signature d’un document écrit. Un simple accord verbal ne liera plus le consommateur.",
+    "rubrique": "telecoms",
+    "publie_le": "2026-12-28T11:48:44+00:00",
+    "titres_sources": [
+      "Le démarchage téléphonique change encore de règles au 1er janvier, et dire \"oui\" ne suffira plus pour une assurance",
+      "Le démarchage téléphonique change encore de règles au 1er janvier, et dire \"oui\" ne suffira plus pour une assurance"
+    ]
+  },
+  {
+    "titre": "Assurances auto‑habitation : hausse attendue en 2027",
+    "texte": "Après une progression de 32 % des tarifs d’assurance automobile et habitation sur les cinq dernières années, les prix devraient encore augmenter en 2027. Cette évolution pèse davantage sur le budget des ménages.",
+    "rubrique": "banque-assurance",
+    "publie_le": "2026-12-28T11:48:44+00:00",
+    "titres_sources": [
+      "Assurances auto et habitationNouvelle flambée des prix en France, après 32% de hausse en cinq ans",
+      "Assurances auto et habitationNouvelle flambée des prix en France, après 32% de hausse en cinq ans"
+    ]
   }
 ]
