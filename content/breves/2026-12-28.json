@@ -211,5 +211,25 @@
     "titres_sources": [
       "Plus de gigas en Europe sans payer plus cher : ce qui change pour les forfaits mobiles au 1er janvier 2027"
     ]
+  },
+  {
+    "titre": "Rappel de plusieurs produits chocolatés au THC par la marque Cookies",
+    "texte": "Cookies a rappelé trois produits chocolatés au THC — milk chocolate 100 g (200 mg), cones 30 mg, mini‑cookies 20 mg — pour dépassement du taux autorisé. Le rappel retire ces confiseries dont la teneur en delta‑9‑THC dépasse la dose de référence aiguë.",
+    "rubrique": "rappels-produits",
+    "publie_le": "2026-12-28T12:48:46+00:00",
+    "titres_sources": [
+      "Rappel : milk chocolate 100g - 200mg thc - marque cookies",
+      "Rappel : chocolate cones triple scoop - 30 mg thc par cone - marque cookies",
+      "Rappel : mini cookies 200 mg - 20 mg thc par cookies - marque cookies"
+    ]
+  },
+  {
+    "titre": "Rappel de jus de pomme pétillant pour défaut de pasteurisation",
+    "texte": "Un lot de jus de pomme pétillant de la cidrerie Tromelin‑Kan ar Mor a été rappelé pour défaut de pasteurisation pouvant provoquer fermentation et rupture de la bouteille. Ce défaut d’étanchéité expose les consommateurs à un risque de blessure ou d’inconfort digestif.",
+    "rubrique": "rappels-produits",
+    "publie_le": "2026-12-28T12:48:46+00:00",
+    "titres_sources": [
+      "Rappel : jus de pommes petillant (cidrerie de tromelin - kan ar mor)"
+    ]
   }
 ]
