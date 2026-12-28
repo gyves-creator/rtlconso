@@ -1,0 +1,33 @@
+{
+  "slug": "decret-impose-libelles-communs-frais-bancaires-pros-2027",
+  "titre": "Décret impose des libellés communs aux frais bancaires pros dès 2027",
+  "chapeau": "À compter du 1er janvier 2027, les établissements de crédit devront harmoniser les intitulés de leurs frais et services destinés aux professionnels et aux associations. Cette mesure, issue du décret n° 2026‑1225, vise à faciliter la comparaison tarifaire sans fixer de plafonds de prix.",
+  "corps": "## 59 services et frais bancaires concernés\nLe texte encadre la dénomination de cinquante‑neuf produits et services bancaires fréquemment facturés aux entreprises, comme les comptes professionnels, les virements ou les découverts. Les établissements de crédit et les prestataires de services de paiement devront reprendre ces libellés dans leurs plaquettes tarifaires à partir du 1er janvier 2027.\n\n## Un cadre déjà appliqué aux particuliers depuis 2014\nL’obligation d’utiliser des intitulés communs existe déjà pour les clients particuliers, instaurée en 2014. Le nouveau décret étend ce principe aux micro‑entrepreneurs, artisans, commerçants, professions libérales, sociétés de toutes formes juridiques et associations, conformément à l’article 29 de la loi n° 2026‑403 du 26 mai 2026.\n\n## Pas d’impact direct sur les montants\nLe décret modifie l’article D. 312‑1‑1 du code monétaire et financier mais ne prévoit aucun plafond ni aucune fixation de tarifs. Ainsi, l’uniformisation des libellés ne signifie pas une réduction automatique des frais bancaires. Les professionnels restent invités à comparer les prix affichés dans les nouvelles plaquettes pour identifier d’éventuelles économies.\n\n## Que faire concrètement\nDès la mise en œuvre du décret, les entreprises doivent vérifier que les documents tarifaires reçus mentionnent les libellés prévus par la réglementation. En cas d’incohérence, il est possible de solliciter des explications auprès de l’établissement concerné ou de recourir au médiateur bancaire. Cette démarche permet de s’assurer que les informations présentées sont conformes aux exigences légales.",
+  "mots_cles": [
+    "frais bancaires",
+    "professionnels",
+    "décret",
+    "libellés communs",
+    "comparaison tarifaire"
+  ],
+  "rubrique": "banque-assurance",
+  "publie_le": "2026-12-28T13:20:17+00:00",
+  "photo": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/c/cb/Mega_Travel_Card.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "credit": "Bank Mega",
+    "licence": "CC BY-SA 4.0",
+    "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Mega_Travel_Card.png",
+    "legende": "A suitable Credit Card product for travel enthusiasts, offering Free Access to Domestic &amp; International Airport Lounges &amp; a Guarantee of Competitive Exchange Rates.",
+    "source": "Wikimedia Commons",
+    "cle": "commons:File:Mega Travel Card.png"
+  },
+  "sources": [
+    {
+      "media": "MoneyVox",
+      "titre": "Frais bancaires professionnels : des libellés communs dès le 1er janvier 2027",
+      "url": "https://www.moneyvox.fr/tarif-bancaire/actualites/111901/frais-bancaires-professionnels-des-libelles-communs-des-le-1er-janvier-2027"
+    }
+  ],
+  "modele": "groq/openai/gpt-oss-120b"
+}

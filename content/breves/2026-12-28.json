@@ -231,5 +231,24 @@
     "titres_sources": [
       "Rappel : jus de pommes petillant (cidrerie de tromelin - kan ar mor)"
     ]
+  },
+  {
+    "titre": "Factures d'eau, gaz et électricité en hausse dès janvier 2027 en Belgique",
+    "texte": "À compter du 1er janvier 2027, de nombreux foyers belges verront leurs factures d'eau, de gaz et d'électricité augmenter. Cette revalorisation résulte de l'application de nouveaux tarifs par plusieurs distributeurs et gestionnaires de réseaux.",
+    "rubrique": "energie",
+    "publie_le": "2026-12-28T13:20:33+00:00",
+    "titres_sources": [
+      "Eau, gaz, électricité : les factures de nombreux Belges vont grimper dès le 1er janvier 2027",
+      "Eau, gaz, électricité : les factures de nombreux Belges vont grimper dès le 1er janvier 2027"
+    ]
+  },
+  {
+    "titre": "Écart de 43,58 € entre la BRED et le Crédit Agricole sur 14 services à La Réunion",
+    "texte": "À La Réunion, la BRED demeure la banque la plus chère tandis que le Crédit Agricole reste la moins chère malgré une hausse des frais. L'écart s'élève à 43,58 € sur un panier de 14 services courants, suivi de près par l'Iedom.",
+    "rubrique": "banque-assurance",
+    "publie_le": "2026-12-28T13:20:33+00:00",
+    "titres_sources": [
+      "Frais bancaires : la Bred toujours la plus chère, le Crédit Agricole reste le meilleur marché malgré une hausse"
+    ]
   }
 ]

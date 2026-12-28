@@ -1,0 +1,33 @@
+{
+  "slug": "assurances-telephoniques-signature-ecrite-obligatoire-2027",
+  "titre": "Assurances téléphoniques : signature écrite obligatoire dès 2027",
+  "chapeau": "À compter du 1er janvier 2027, la souscription d’une assurance par téléphone ne liera le consommateur que s’il signe une offre écrite. La mesure, présentée par la DGCCRF, prévoit des amendes pouvant atteindre 375 000 € en cas de non‑respect.",
+  "corps": "## Signature écrite requise pour toute souscription téléphonique\nÀ partir du 1er janvier 2027, un contrat d’assurance conclu par appel, que le professionnel initie le démarchage ou que le client sollicite l’assureur, ne sera effectif que lorsque l’offre aura été signée, manuscrite ou électronique. Le professionnel doit transmettre une « confirmation de l’offre » sur papier ou sur un support durable, tel un PDF, que le consommateur pourra conserver. Un simple « oui » ou « d’accord » ne constitue plus un engagement.\n\n## Sanctions pouvant atteindre 375 000 €\nLa nouvelle ordonnance du 5 janvier 2026, qui transpose une directive européenne, prévoit des peines sévères. Une personne physique, comme un courtier indépendant, s’expose à une amende maximale de 75 000 €, tandis qu’une société peut être condamnée à 375 000 €, soit cinq fois le plafond habituel pour les manquements à la vente à distance. Le même barème s’applique aux mutuelles et aux institutions de prévoyance. La DGCCRF est chargée de la surveillance et pourra infliger ces sanctions aux entreprises qui ne respecteraient pas l’obligation d’offre écrite et de signature.\n\nLe consommateur devra attendre la réception de l’offre écrite avant de s’engager. Une fois le document signé, le contrat prend effet immédiatement ; il n’y a plus de délai de réflexion imposé, sauf la règle générale de rétractation de 14 jours pour les contrats à distance, qui ne s’applique pas à l’assurance auto, où la signature rend le contrat ferme. En cas de doute, il est recommandé de vérifier la présence d’une offre signée et de conserver le support durable. En cas de non‑conformité, le consommateur peut signaler le professionnel à la DGCCRF via le site SignalConso ou saisir le médiateur de l’assurance.",
+  "mots_cles": [
+    "assurance téléphonique",
+    "signature écrite",
+    "DGCCRF",
+    "amende",
+    "contrat à distance"
+  ],
+  "rubrique": "telecoms",
+  "publie_le": "2026-12-28T13:18:47+00:00",
+  "photo": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/d/d2/Optical_fiber_cable-06ASD.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "credit": "Asurnipal",
+    "licence": "CC BY-SA 4.0",
+    "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Optical_fiber_cable-06ASD.jpg",
+    "legende": "Optical fiber cable for signal transmission for burial in the ground. White maincores = empty cores, red and green maincores each with 12 signal single cores. In the middle the \"cablesoul\".",
+    "source": "Wikimedia Commons",
+    "cle": "commons:File:Optical fiber cable-06ASD.jpg"
+  },
+  "sources": [
+    {
+      "media": "Clubic",
+      "titre": "Le démarchage téléphonique change encore de règles au 1er janvier, et dire \"oui\" ne suffira plus pour une assurance",
+      "url": "https://www.clubic.com/actualite-645925-le-demarchage-telephonique-change-encore-de-regles-au-1er-janvier-et-dire-oui-ne-suffira-plus-pour-une-assurance.html"
+    }
+  ],
+  "modele": "groq/openai/gpt-oss-120b"
+}
