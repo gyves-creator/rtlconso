@@ -80,5 +80,23 @@
     "titres_sources": [
       "Pouvoir d’achat : même après 40 ans, les parents aident encore à payer les factures"
     ]
+  },
+  {
+    "titre": "Tarifs de distribution électrique en hausse en Wallonie et Bruxelles",
+    "texte": "Les tarifs de distribution d'électricité devraient augmenter dans toute la Wallonie et à Bruxelles. Cette hausse reflète les coûts de modernisation des réseaux imposés aux gestionnaires de réseau de distribution.",
+    "rubrique": "energie",
+    "publie_le": "2026-12-28T08:49:09+00:00",
+    "titres_sources": [
+      "Les tarifs de distribution de l’électricité vont augmenter partout en Wallonie et à Bruxelles : que faire pour limiter les frais ?"
+    ]
+  },
+  {
+    "titre": "Logos Nutri-Score parfois absents ou non actualisés en rayon",
+    "texte": "L’enquête de l’UFC-Que Choisir aurait relevé des Nutri-Score manquants ou non actualisés dans les rayons d’un grand magasin parisien. Ces irrégularités soulèvent des interrogations sur la conformité de l’affichage nutritionnel.",
+    "rubrique": "alimentation",
+    "publie_le": "2026-12-28T08:49:09+00:00",
+    "titres_sources": [
+      "UFC-Que Choisir : Nutri-Score, des logos disparus ou non actualisés en rayon"
+    ]
   }
 ]
