@@ -1,0 +1,33 @@
+{
+  "slug": "retraites-gaz-aides-taxes-changements-janvier-2027",
+  "titre": "Retraites, gaz, aides et taxes : les changements de janvier 2027",
+  "chapeau": "À partir du 1er janvier 2027, plusieurs mesures touchent le portefeuille des Français : hausse des pensions, du prix du gaz, du tarif de la Poste et de la taxe attentat, mais aussi réduction du budget MaPrimeRénov'. Les nouvelles obligations d’affichage sur les factures d’électricité complètent ce panorama.",
+  "corps": "## Pensions de retraite revalorisées de 1,8 %\nLe gouvernement a confirmé une revalorisation de 1,8 % des pensions de retraite de base au 1 janvier 2027, calculée selon les règles d’indexation sur l’inflation. Pour un retraité percevant 1 500 € brut mensuels, cela représente une hausse de 27 €. La plupart des bénéficiaires de l’Assurance retraite recevront le versement le 9 février, tandis que les assurés d’Alsace‑Moselle le toucheront dès le 4 janvier.\n\n## Prix du gaz en hausse et nouvelles mentions sur les factures d'électricité\nLe prix de référence du gaz augmente de 3,9 %, passant de 206,26 € à 214,37 € TTC le mégawattheure. Selon la Commission de régulation de l’énergie (CRE), cela engendrera un surcoût moyen de 12 € en janvier pour les ménages dont le contrat est indexé sur ce tarif. Par ailleurs, les fournisseurs d’électricité devront désormais indiquer clairement sur leurs factures le prix TTC du kilowattheure, le montant de l’abonnement et la présence du comparateur du médiateur national de l’énergie.\n\n## Budget MaPrimeRénov' réduit, seuils d’impayés pour les locataires et hausse de la taxe attentat\nLe dispositif MaPrimeRénov' voit son budget diminuer de 30 % pour atteindre 1,8 milliard d’euros, avec un recentrage sur les rénovations d’ampleur au détriment des travaux isolés. Le coefficient de conversion utilisé dans le calcul du DPE passe de 1,9 à 1,7, améliorant ainsi le classement énergétique de certains logements. Pour les locataires, un impayé sera déclaré dès que la dette dépasse 450 € ou après trois mois de défaut de paiement. La taxe attentat, prélevée sur les contrats d’assurance automobile et habitation, passe de 6,50 € à 8,50 € par an. Le malus automobile sera déclenché à partir de 103 g de CO₂/km (contre 108 g) et son plafond maximal grimpe de 80 000 € à 90 000 €.\n\n## Augmentation des tarifs postaux\nLa Poste applique une hausse moyenne de 6,73 % de ses tarifs. Le timbre vert coûte désormais 1,67 € (contre 1,52 € en 2026) et la lettre verte suivie passe de 2,02 € à 2,17 €.",
+  "mots_cles": [
+    "pensions retraite",
+    "prix gaz",
+    "MaPrimeRénov'",
+    "taxe attentat",
+    "tarifs postaux"
+  ],
+  "rubrique": "energie",
+  "publie_le": "2026-12-28T06:19:04+00:00",
+  "photo": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e9/Individual_gas_meters.jpg/1280px-Individual_gas_meters.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "credit": "Downtowngal",
+    "licence": "CC BY-SA 4.0",
+    "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Individual_gas_meters.jpg",
+    "legende": "Natural gas meters on an outside wall of an apartment complex, Koreatown, LA",
+    "source": "Wikimedia Commons",
+    "cle": "commons:File:Individual gas meters.jpg"
+  },
+  "sources": [
+    {
+      "media": "Yahoo Actualités",
+      "titre": "Retraites, chèque énergie, logement, assurances : tout ce qui va changer dès janvier 2027",
+      "url": "https://fr.news.yahoo.com/retraites-ch%C3%A8que-%C3%A9nergie-logement-assurances-110200814.html"
+    }
+  ],
+  "modele": "groq/openai/gpt-oss-120b"
+}

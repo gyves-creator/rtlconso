@@ -1,0 +1,33 @@
+{
+  "slug": "immobilier-mondial-chute-1-5-t2-2026-france-aussi-recul",
+  "titre": "Immobilier mondial en chute : -1,5 % au T2 2026, la France aussi en recul",
+  "chapeau": "Le rapport de la Banque des règlements internationaux indique une baisse de 1,5 % des prix des logements corrigés de l'inflation au deuxième trimestre 2026, soit le seizième trimestre consécutif de recul. En France, les prix réels continuent de baisser malgré une hausse de 0,3 % depuis le début de l'année relevée par les indices SeLoger, Meilleurs Agents et Les Echos.",
+  "corps": "## 16e trimestre consécutif de baisse mondiale\nSelon la Banque des règlements internationaux, les prix des logements, une fois ajustés de l’inflation, ont reculé de 1,5 % au deuxième trimestre 2026. C’est la seizième période trimestrielle consécutive de diminution, un record depuis le début de la série en 2008. La tendance est portée par les grands marchés – États‑Unis, Chine, Royaume‑Uni, Canada et Australie – qui, bien que peu nombreux (19 sur 58 étudiés), représentent les économies les plus développées et les plus dotées en logements.\n\n## Le marché français en retrait\nLe même rapport signale que les prix réels ont également continué de reculer en France et en Allemagne, sans préciser de pourcentage. Les indices immobiliers français (SeLoger, Meilleurs Agents, Les Echos) indiquent toutefois une hausse de 0,3 % des prix depuis le 1er janvier, bien inférieure à l’inflation annuelle de 2,9 % observée en novembre. L’indice Notaires‑Insee montre une baisse de 1,2 % du volume des ventes sur un an, traduisant un désengagement des acquéreurs.\n\n## Facteurs de la dégringolade\nLe ralentissement s’explique par la fin du pic de prix atteint en 2021, suite à la forte demande post‑Covid et à la chute des taux d’intérêt. La hausse de l’inflation – 8 % aux États‑Unis, jusqu’à 10,6 % dans la zone euro – a conduit les banques centrales à relever leurs taux, réduisant l’accès au crédit. Aux États‑Unis, les prix réels ont baissé de 1,6 % au troisième trimestre, alors que le taux hypothécaire sur 30 ans s’élève à 7 %, soit le double de 3 % en 2021. En Chine, la perte de confiance des ménages et une offre abondante ont entraîné une chute de 26 % des prix depuis 2021.\n\n## À suivre pour les acquéreurs\nLes ménages qui envisagent un achat immobilier doivent surveiller l’évolution des taux d’intérêt et les indicateurs de prix locaux. En cas de doute, il est possible de consulter le site des notaires ou de solliciter le service client de son établissement bancaire pour connaître les conditions de financement actuelles.",
+  "mots_cles": [
+    "immobilier",
+    "prix",
+    "inflation",
+    "France",
+    "Banque des règlements internationaux"
+  ],
+  "rubrique": "prix-pouvoir-achat",
+  "publie_le": "2026-12-28T06:20:31+00:00",
+  "photo": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/76/Supermarket_checkout_Tegut_Tauberbischofsheim_6.jpg/1280px-Supermarket_checkout_Tegut_Tauberbischofsheim_6.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "credit": "Triplec85",
+    "licence": "CC BY-SA 4.0",
+    "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Supermarket_checkout_Tegut_Tauberbischofsheim_6.jpg",
+    "legende": "Supermarket checkout Tegut Tauberbischofsheim",
+    "source": "Wikimedia Commons",
+    "cle": "commons:File:Supermarket checkout Tegut Tauberbischofsheim 6.jpg"
+  },
+  "sources": [
+    {
+      "media": "BFMTV",
+      "titre": "Jamais l'immobilier n'avait connu une chute aussi longue: les prix des logements ont chuté pour la quatrième année consécutive au niveau mondial (en France aussi, sans que ...",
+      "url": "https://www.bfmtv.com/immobilier/jamais-l-immobilier-n-avait-connu-une-chute-aussi-longue-les-prix-des-logements-ont-chute-pour-la-quatrieme-annee-consecutive-au-niveau-mondial-en-france-aussi-sans-que-cela-ne-relance-les-ventes_AV-202612270196.html"
+    }
+  ],
+  "modele": "groq/openai/gpt-oss-120b"
+}
