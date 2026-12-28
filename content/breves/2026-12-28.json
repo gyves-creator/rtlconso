@@ -125,5 +125,24 @@
     "titres_sources": [
       "Rappel produit : Chips saveur truffe NETTO, risque de glycoalcaloïdes"
     ]
+  },
+  {
+    "titre": "Aides énergie et carburant à solliciter avant jeudi soir",
+    "texte": "Des aides au carburant et à l’énergie sont disponibles jusqu’à jeudi soir via le site chequeenergie.gouv.fr. La demande requiert le numéro fiscal, une pièce d’identité, l’avis d’impôt 2025 et une attestation de contrat d’électricité.",
+    "rubrique": "energie",
+    "publie_le": "2026-12-28T10:18:48+00:00",
+    "titres_sources": [
+      "Carburant, énergie… voici les aides à demander avant jeudi soir"
+    ]
+  },
+  {
+    "titre": "Prix du fioul et du gaz cet hiver : suivi et hausse prévue",
+    "texte": "Les tarifs du fioul domestique et du gaz sont suivis semaine après semaine, avec une hausse du gaz annoncée le 1 janvier 2027. Les chiffres officiels les comparent à l’électricité et au chèque énergie.",
+    "rubrique": "energie",
+    "publie_le": "2026-12-28T10:18:48+00:00",
+    "titres_sources": [
+      "Prix du fioul et du gaz cet hiver : où en sont-ils vraiment ?",
+      "Prix du fioul et du gaz cet hiver : où en sont-ils vraiment ?"
+    ]
   }
 ]

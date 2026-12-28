@@ -1,0 +1,33 @@
+{
+  "slug": "rappel-terrines-gourmets-perche-defaut-sterilisation",
+  "titre": "Rappel de terrines Les Gourmets du Perche pour défaut de stérilisation",
+  "chapeau": "Tous les lots de terrines 120 g et 280 g de la marque Les Gourmets du Perche, commercialisés depuis le 3 février 2026, font l’objet d’un rappel en France entière. Le défaut porte sur la stérilisation réalisée sans enregistrement précis de la température, entraînant un risque non précisé.",
+  "corps": "## Rappel couvrant l’ensemble des lots\nLa fiche officielle RappelConso indique que les terrines de 120 g et de 280 g, sous la marque Les Gourmets du Perche, sont concernées. Aucun lot n’est exclu ; la date limite de consommation affichée sur les emballages est le 1 mai 2028. La commercialisation a débuté le 3 février 2026 et les produits étaient distribués dans toute la France, notamment chez les enseignes 61 degrés l'Aigle et Tout frais tout fruits à Mortagne‑au‑Perche.\n\n## Motif du rappel et risques associés\nLe rappel est motivé par une stérilisation effectuée en l’absence d’un enregistrement de précision de température. Le texte de la fiche précise simplement « autre risque », sans détailler la nature exacte du danger pour le consommateur.\n\n## Démarches à suivre\nLes consommateurs doivent rapporter le produit au point de vente où il a été acheté et contacter ce même point de vente pour signaler le problème. La compensation prévue consiste en un échange du produit.\n\n## Points à retenir pour les acheteurs\n- Vérifier la date limite de consommation : 01/05/2028.\n- S’assurer que le produit provient bien des références 120 g ou 280 g.\n- Retourner l’article au magasin d’achat et demander l’échange.\n- Conserver le ticket de caisse ou tout justificatif d’achat pour faciliter la prise en charge.\n\nEn cas de difficulté, il est possible de signaler le problème sur la plateforme officielle SignalConso ou de solliciter l’assistance du service client du distributeur concerné.",
+  "mots_cles": [
+    "rappel",
+    "terrines",
+    "stérilisation",
+    "échange",
+    "consommateur"
+  ],
+  "rubrique": "rappels-produits",
+  "publie_le": "2026-12-28T10:18:44+00:00",
+  "photo": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/6/6b/Shelf_of_a_supermarket_and_a_store.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "credit": "CONSUMER CULTURE ACSL",
+    "licence": "CC BY-SA 4.0",
+    "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Shelf_of_a_supermarket_and_a_store.jpg",
+    "legende": "The left picture shows the front of a supermarket shelf, while the right one represents food waste",
+    "source": "Wikimedia Commons",
+    "cle": "commons:File:Shelf of a supermarket and a store.jpg"
+  },
+  "sources": [
+    {
+      "media": "RappelConso (gouvernement)",
+      "titre": "Rappel : terrines (les gourmets du perche)",
+      "url": "https://rappel.conso.gouv.fr/fiche-rappel/24496/interne"
+    }
+  ],
+  "modele": "groq/openai/gpt-oss-120b"
+}
