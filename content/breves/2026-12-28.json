@@ -98,5 +98,14 @@
     "titres_sources": [
       "UFC-Que Choisir : Nutri-Score, des logos disparus ou non actualisés en rayon"
     ]
+  },
+  {
+    "titre": "Consommation électrique plus forte à 23 h, 29 soirées en novembre",
+    "texte": "Du 2 au 30 novembre, la consommation d'électricité a dépassé celle de 22 h à 23 h pendant 29 soirées, d'après les relevés de RTE. Ce pic correspond à l'heure de mise en marche du ballon d'eau chaude.",
+    "rubrique": "energie",
+    "publie_le": "2026-12-28T09:18:46+00:00",
+    "titres_sources": [
+      "Chaque soir de novembre, la consommation d'électricité remonte entre 22 h et 23 h : pourquoi ?"
+    ]
   }
 ]
