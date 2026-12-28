@@ -250,5 +250,23 @@
     "titres_sources": [
       "Frais bancaires : la Bred toujours la plus chère, le Crédit Agricole reste le meilleur marché malgré une hausse"
     ]
+  },
+  {
+    "titre": "Livret A : intérêts prévus jusqu’à 367 € en 2026, hausse record en 2027",
+    "texte": "En 2026, le Livret A peut générer jusqu’à 367 € d’intérêts. En 2027, le relèvement du taux et du plafond devrait porter les gains à un niveau record, au-delà des montants actuels.",
+    "rubrique": "banque-assurance",
+    "publie_le": "2026-12-28T13:48:41+00:00",
+    "titres_sources": [
+      "Jusqu'à 700 euros? En 2027, le Livret A rapportera beaucoup plus que cette année"
+    ]
+  },
+  {
+    "titre": "Gaz en France : nouvelle évolution du prix prévue pour 2027",
+    "texte": "Après plusieurs mois de tensions sur les marchés, le prix du gaz devrait évoluer en 2027. Les ménages devront s’attendre à une première hausse.",
+    "rubrique": "prix-pouvoir-achat",
+    "publie_le": "2026-12-28T13:48:41+00:00",
+    "titres_sources": [
+      "Prix du gaz en France : une nouvelle évolution attendue en 2027, à quoi les ménages doivent-ils s'attendre ?"
+    ]
   }
 ]
