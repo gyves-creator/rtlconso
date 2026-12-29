@@ -1,0 +1,38 @@
+{
+  "slug": "cheque-energie-2026-site-rouvre-date-limite-jeudi-midi",
+  "titre": "Chèque énergie 2026 : le site rouvre, date limite jeudi midi",
+  "chapeau": "Le portail du chèque énergie a repris son accès le 28 décembre. Les bénéficiaires qui n’ont pas reçu le versement automatique doivent déposer leur demande en ligne avant le jeudi 31 décembre à midi.",
+  "corps": "Le site officiel du chèque énergie, fermé du 24 décembre à 12 h au 28 décembre à 8 h, est de nouveau disponible depuis le lundi 28 décembre. Une seconde interruption est prévue du jeudi 31 décembre à 12 h jusqu’au lundi 4 janvier 2027 à 8 h, période pendant laquelle aucune nouvelle demande en ligne ne pourra être saisie.\n\n## Date limite de la demande en ligne : jeudi 31 décembre à midi\nPour les foyers qui n’ont pas reçu le chèque par envoi automatique, la candidature doit être finalisée avant le jeudi 31 décembre à 12 h. La soumission en ligne reste la méthode la plus sûre, car elle évite les photocopies et les déplacements. Après cette échéance, il reste possible d’envoyer une demande papier, mais le courrier doit être posté avant le 31 décembre ; le code des relations entre le public et l’administration (article L112‑1) considère la date du cachet postal comme déterminante.\n\n## Montants du chèque énergie selon le revenu et la composition du foyer\nLe barème publié par Service Public prévoit des montants compris entre 48 € et 277 €. L’éligibilité dépend du revenu fiscal de référence (RFR) ramené à une unité de consommation (UC). Un foyer est admissible si ce revenu par UC reste inférieur à 11 000 €. Le calcul des UC attribue 1 UC au premier déclarant, 0,5 UC au second, puis 0,3 UC à chaque enfant ou proche rattaché. Ainsi, un couple sans enfant avec un RFR de 15 000 € (15 000 ÷ 1,5 = 10 000 €) peut obtenir 63 €, tandis qu’un même couple avec deux enfants (RFR 15 000 ÷ 2,1 ≈ 7 143 €) obtient 126 €. Le montant maximal de 277 € est réservé aux foyers d’au moins deux UC dont le revenu par UC est inférieur à 5 700 €.\n\n## Formalités à fournir pour la demande\nLe demandeur doit disposer d’une attestation du fournisseur d’électricité datant de moins de trois mois, comportant le numéro du point de livraison (14 chiffres). Le simulateur en ligne calcule automatiquement le montant et confirme l’éligibilité, mais il ne déclenche aucun versement. Le formulaire papier peut être téléchargé pendant que le site est ouvert et doit être complété avec les pièces justificatives avant l’envoi. En cas de déclaration tardive de revenus ou de correction fiscale, une réclamation reste possible jusqu’au 31 décembre 2027, mais la campagne 2026 ne pourra pas être rattrapée après la date limite.",
+  "mots_cles": [
+    "chèque énergie",
+    "demande en ligne",
+    "montant",
+    "revenu fiscal",
+    "unité de consommation"
+  ],
+  "rubrique": "energie",
+  "publie_le": "2026-12-29T06:18:57+00:00",
+  "photo": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/4c/Electricians_fixing_electricity_meter_4.jpg/1280px-Electricians_fixing_electricity_meter_4.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "credit": "Jeromi Mikhael",
+    "licence": "CC0",
+    "licence_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "page": "https://commons.wikimedia.org/wiki/File:Electricians_fixing_electricity_meter_4.jpg",
+    "legende": "Electricians fixing electricity meter",
+    "source": "Wikimedia Commons",
+    "cle": "commons:File:Electricians fixing electricity meter 4.jpg"
+  },
+  "sources": [
+    {
+      "media": "Economie Matin",
+      "titre": "Le site du chèque énergie a rouvert. Combien pouvez-vous encore réclamer ?",
+      "url": "https://www.economiematin.fr/cheque-energie-2026-reouverture-montant-couple"
+    },
+    {
+      "media": "Actual Immo",
+      "titre": "Chèque énergie 2026 : le site rouvre 76 heures, pourrez-vous encore réclamer jusqu'à 277 € ?",
+      "url": "https://www.actual-immo.fr/site-cheque-energie-ferme/"
+    }
+  ],
+  "modele": "groq/openai/gpt-oss-120b"
+}

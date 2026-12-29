@@ -1,0 +1,33 @@
+{
+  "slug": "cuba-recession-12-inflation-34-2026",
+  "titre": "Cuba : récession de 12 % et inflation de plus de 34 % en 2026",
+  "chapeau": "Des frappes américaines ont touché le port de La Havane alors que le pays traverse une récession de 12 % en 2026. L’inflation dépasse 34 % et les prix alimentaires ont augmenté de 50,7 % en un an, tandis que l’offre de carburant ne couvre que 7 % des besoins.",
+  "corps": "## Récession et inflation record\nLe gouvernement cubain a présenté devant le Parlement, le 18 décembre, des prévisions indiquant un recul du PIB d’environ 12 % pour l’année 2026, quatrième contraction consécutive. L’inflation dépasse 34 % sur la même période, selon les mêmes sources officielles. Le salaire moyen officiel est de 7 354 pesos par mois, chiffre qui ne suffit plus à couvrir les dépenses courantes.\n\n## Alimentation, carburant et quotidien des ménages\nL’Office national des statistiques (ONEI) indique que les prix des produits alimentaires et des biens de première nécessité ont bondi de 50,7 % en un an. Parallèlement, seulement 7 % du carburant nécessaire est disponible, aggravant les difficultés d’accès aux transports et à l’énergie. Face à cette situation, de nombreuses familles restent dépendantes des transferts d’argent envoyés par la diaspora.\n\n## Ouverture limitée du secteur privé\nDepuis juin 2026, le régime a autorisé une ouverture restreinte du secteur privé, dans le but d’atténuer les tensions économiques. Cette mesure reste marginale face à la contraction du pouvoir d’achat et à la rareté des produits essentiels.\n\n## Que faire en pratique\nLes consommateurs cubains peuvent suivre les publications de l’ONEI pour rester informés des évolutions des prix. Les organisations communautaires recommandent de recourir aux réseaux de soutien de la diaspora pour compenser la perte de revenu. Les autorités locales invitent les citoyens à signaler les pénuries critiques aux services municipaux afin d’obtenir une aide ciblée.",
+  "mots_cles": [
+    "Cuba",
+    "inflation",
+    "récession",
+    "prix alimentaires",
+    "carburant"
+  ],
+  "rubrique": "prix-pouvoir-achat",
+  "publie_le": "2026-12-29T06:19:05+00:00",
+  "photo": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/68/All_Euro_banknotes.png/1280px-All_Euro_banknotes.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "credit": "Bericht",
+    "licence": "CC0",
+    "licence_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "page": "https://commons.wikimedia.org/wiki/File:All_Euro_banknotes.png",
+    "legende": "All denominations of euro banknotes. Top: the Europa series with 200, 100, 50, 20, 10 and 5 euro banknotes. Bottom: the First series with 500, 200, 100, 50, 20, 10 and 5 euro banknotes.",
+    "source": "Wikimedia Commons",
+    "cle": "commons:File:All Euro banknotes.png"
+  },
+  "sources": [
+    {
+      "media": "La Dépêche",
+      "titre": "Frappes américaines sur Cuba : inflation record, prix alimentaires en hausse de 50 % et carburant introuvable... Comment les habitants de l'île doivent rogner sur tout",
+      "url": "https://www.ladepeche.fr/2026/12/28/frappes-americaines-sur-cuba-inflation-record-prix-alimentaires-en-hausse-de-50-et-carburant-introuvable-comment-les-habitants-de-lile-doivent-rogner-13722547.php"
+    }
+  ],
+  "modele": "groq/openai/gpt-oss-120b"
+}
