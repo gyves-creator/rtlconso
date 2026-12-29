@@ -1,0 +1,33 @@
+{
+  "slug": "21-francais-declarent-arnaque-placement-hausse-record",
+  "titre": "21 % des Français déclarent une arnaque au placement, hausse record",
+  "chapeau": "Le baromètre annuel de l'Autorité des marchés financiers révèle que plus d'un Français sur cinq s'est fait piéger par une escroquerie financière. L'AMF indique les profils les plus exposés et rappelle les signaux d'alerte à surveiller.",
+  "corps": "## 21 % des Français victimes d’une escroquerie financière\nL'Autorité des marchés financiers (AMF) a publié le 8 décembre son baromètre annuel, qui montre que 21 % des personnes interrogées déclarent avoir perdu de l’argent dans une arnaque au placement, contre 16 % l’an passé. L’enquête, menée du 4 au 21 septembre 2026 auprès de 2 013 adultes, indique une progression de plus de 31 % en un an, atteignant un niveau jamais observé auparavant.\n\n## Profils les plus exposés\nParmi les victimes, 57 % sont des hommes et la moitié ont moins de 35 ans. Les nouveaux investisseurs sont particulièrement touchés : 46 % de ceux qui ont commencé à placer leur argent il y a moins de trois ans affirment avoir été escroqués. Parallèlement, 34 % des Français envisagent d’acheter des actions dans les douze prochains mois, un intérêt qui dépasse largement les niveaux d’avant 2023.\n\n## Publicités trompeuses et hausse de l’exposition\nL’AMF signale que 39 % des répondants ont déjà reçu ou vu une proposition de placement « garanti » avec des rendements supérieurs aux produits classiques, contre 20 % en 2021 et 36 % en 2022. Ces publicités constituent l’un des facteurs d’exposition identifiés par l’autorité.\n\n## Signaux d’alerte et vérifications recommandées\nL’AMF rappelle quatre indicateurs majeurs d’une possible escroquerie : interlocuteur inconnu, promesse de rendements très élevés sans risque, pression pour agir rapidement, et demande de virement vers un RIB étranger. L’ABE Infoservice, service commun de l’AMF, de l’ACPR et de la Banque de France, ajoute que le fraudeur peut refuser toute rencontre physique, ne pas s’interroger sur le profil de l’investisseur ou inciter à mentir.\n\nPour se prémunir, l’AMF conseille de consulter ses six listes noires thématiques (Forex, options binaires, crypto‑actifs, etc.) et de vérifier que toute société ou plateforme détient les autorisations requises en France. Même en l’absence de mention sur ces listes, il convient de s’assurer de la légitimité de l’interlocuteur avant tout versement.\n\n## Quelles démarches en cas de doute ?\nEn cas de suspicion, les épargnants sont invités à signaler l’offre sur la plateforme SignalConso et à contacter l’AMF pour obtenir un avis. Le recours à un médiateur financier ou à la Banque de France peut également être envisagé pour récupérer d’éventuels fonds.",
+  "mots_cles": [
+    "arnaque placement",
+    "AMF",
+    "signaux d'alerte",
+    "investisseurs",
+    "listes noires"
+  ],
+  "rubrique": "arnaques-litiges",
+  "publie_le": "2026-12-29T13:19:24+00:00",
+  "photo": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/d/db/Phishing-przyklad.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "credit": "BeŻet at Polish Wikipedia",
+    "licence": "CC BY-SA 3.0",
+    "licence_url": "http://creativecommons.org/licenses/by-sa/3.0/",
+    "page": "https://commons.wikimedia.org/wiki/File:Phishing-przyklad.png",
+    "legende": "Grafika tłumacząca zasadę phishingu . Bank nie istnieje naprawdę, a proste logo nie jest objęte prawami autorskimi. Nazwa banku jest przypadkowa, nawiązująca wyłącznie do systemu wiki.",
+    "source": "Wikimedia Commons",
+    "cle": "commons:File:Phishing-przyklad.png"
+  },
+  "sources": [
+    {
+      "media": "Mediaterranée",
+      "titre": "Plus d'un Français sur cinq se dit victime d'une arnaque au placement",
+      "url": "https://www.mediaterranee.com/0932026-plus-dun-francais-sur-cinq-se-dit-victime-dune-arnaque-au-placement.html"
+    }
+  ],
+  "modele": "groq/openai/gpt-oss-120b"
+}

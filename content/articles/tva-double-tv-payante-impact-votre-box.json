@@ -1,0 +1,32 @@
+{
+  "slug": "tva-double-tv-payante-impact-votre-box",
+  "titre": "TVA double sur la TV payante : impact sur votre box",
+  "chapeau": "Le projet de loi de finances 2027 supprime le taux réduit de 10 % de TVA appliqué à la télévision payante, le portant à 20 %. Cette mesure pourrait se traduire par une hausse des offres triple play incluant la TV, selon la manière dont chaque opérateur facture la partie concernée.",
+  "corps": "## TVA sur la télévision payante passe de 10 % à 20 %\nLe texte de la loi de finances pour 2027, adopté le 18 décembre, prévoit de faire disparaître le taux réduit de TVA de 10 % dont bénéficient certains services de télévision. Le taux standard de 20 % serait appliqué à l’ensemble de ces prestations. Le Conseil constitutionnel, saisi le 21 décembre, doit encore se prononcer sur le budget. La suppression du taux réduit figure parmi les dispositions contestées par des sénateurs du groupe Les Républicains.\n\n## Possibles hausses des offres triple play\nInternet, téléphonie fixe et télévision sont souvent regroupés dans des offres « triple play ». Si l’accès à Internet et la téléphonie sont déjà taxés à 20 %, la partie télévision bénéficie aujourd’hui d’un taux de 10 %. En maintenant le prix hors taxes inchangé, la hausse de la TVA représenterait environ 9,1 % de la part de l’abonnement actuellement soumise au taux réduit. Les opérateurs Free, Orange, SFR et Bouygues Telecom pourraient donc être concernés. Orange indique que certains bouquets TV apparaissent sur deux lignes distinctes : l’une avec une TVA à 10 % pour les chaînes et leurs replays, l’autre à 20 % pour du contenu à la demande. Ainsi, l’impact variera d’un abonnement à l’autre, voire au sein d’un même opérateur.\n\n## Comment vérifier et réagir\nLes clients peuvent identifier la part concernée en examinant le détail de leur dernière facture internet. Les lignes libellées « TVA 10 % » correspondent à la partie qui sera réévaluée. En cas de doute, il est recommandé de contacter le service client de son fournisseur pour connaître la répartition exacte. Les offres internet sans décodage TV, proposées à moins de 30 € par mois et parfois équipées du Wi‑Fi 7, constituent une alternative pour ceux qui ne souhaitent pas absorber une éventuelle hausse. En cas de désaccord persistant, le consommateur peut saisir le médiateur des communications ou signaler le problème sur la plateforme SignalConso.",
+  "mots_cles": [
+    "TVA",
+    "télévision payante",
+    "box internet",
+    "triple play"
+  ],
+  "rubrique": "telecoms",
+  "publie_le": "2026-12-29T13:20:04+00:00",
+  "photo": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/6d/ASUS_Wi-Fi_ROUTER_TUF_6500.jpg/1280px-ASUS_Wi-Fi_ROUTER_TUF_6500.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "credit": "Dinkun Chen",
+    "licence": "CC BY-SA 4.0",
+    "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:ASUS_Wi-Fi_ROUTER_TUF_6500.jpg",
+    "legende": "ASUS Wi-Fi ROUTER TUF 6500",
+    "source": "Wikimedia Commons",
+    "cle": "commons:File:ASUS Wi-Fi ROUTER TUF 6500.jpg"
+  },
+  "sources": [
+    {
+      "media": "Ariase",
+      "titre": "La fibre à partir de 23,99€",
+      "url": "https://www.ariase.com/box/actualite/votre-box-internet-pourrait-vous-couter-plus-cher-en-2027-voici-pourquoi"
+    }
+  ],
+  "modele": "groq/openai/gpt-oss-120b"
+}
