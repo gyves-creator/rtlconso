@@ -170,5 +170,23 @@
     "titres_sources": [
       "Inflation : les prix augmentent de 2,3 % sur un an à La Réunion"
     ]
+  },
+  {
+    "titre": "Érosion du pouvoir d’achat à Maurice en 2026",
+    "texte": "En 2026, le pouvoir d’achat des ménages mauriciens s’est érodé, selon un rapport de L’Express. La hausse généralisée des prix, du crédit et de l’énergie a accentué la pression financière.",
+    "rubrique": "prix-pouvoir-achat",
+    "publie_le": "2026-12-29T13:44:35+00:00",
+    "titres_sources": [
+      "Suttyhudeo Tengur : «L’année 2026 a été marquée par une érosion préoccupante du pouvoir d’achat»"
+    ]
+  },
+  {
+    "titre": "L’Italie prévoit un plafonnement du gaz des centrales en 2027",
+    "texte": "L’Italie prévoit de plafonner le prix du gaz destiné aux centrales à partir de 2027, ce qui représenterait une économie de 17 € par foyer chaque année selon un institut. La mesure, votée le 23 décembre, attend encore l’accord de l’Union européenne.",
+    "rubrique": "energie",
+    "publie_le": "2026-12-29T13:44:35+00:00",
+    "titres_sources": [
+      "L'Italie va plafonner le prix du gaz des centrales en 2027 : 17 € d'économie par an et par foyer, selon un institut"
+    ]
   }
 ]
