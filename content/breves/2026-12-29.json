@@ -242,5 +242,23 @@
     "titres_sources": [
       "Risque de listériose : du saumon fumé vendu dans tous les Intermarché rappelé en pleine période des fêtes"
     ]
+  },
+  {
+    "titre": "Assurances habitation : hausse des tarifs liée aux coûts climatiques",
+    "texte": "Le coût des dégradations climatiques, notamment les sécheresses, a atteint 7 milliards d’euros en 2026 selon le ministère de l’Économie. Pour compenser, les assureurs prévoient d’augmenter les primes d’assurance habitation.",
+    "rubrique": "banque-assurance",
+    "publie_le": "2026-12-29T16:48:44+00:00",
+    "titres_sources": [
+      "\"Des maisons complètement inhabitables\" : le changement climatique fait grimper le prix des assurances habitations"
+    ]
+  },
+  {
+    "titre": "DPE 2027 : le coefficient électrique passe de 1,9 à 1,7",
+    "texte": "À compter du 1 janvier 2027, le coefficient de conversion de l’électricité dans le DPE sera abaissé de 1,9 à 1,7. Une simulation officielle indique que cette évolution pourrait entraîner des changements dans les diagnostics énergétiques.",
+    "rubrique": "energie",
+    "publie_le": "2026-12-29T16:48:44+00:00",
+    "titres_sources": [
+      "DPE 2027 : pourquoi la France réduit encore le poids de l’électricité dans la performance énergétique des logements"
+    ]
   }
 ]
