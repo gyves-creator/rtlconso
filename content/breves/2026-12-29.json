@@ -50,5 +50,42 @@
     "titres_sources": [
       "Rappel produit : Pâté de tête en verrines Maison Ginisty, attention à ce défaut d'étanchéité ou de conditionnement"
     ]
+  },
+  {
+    "titre": "Un couple de Palavas‑les‑Flots déjoue une escroquerie de faux coursier bancaire",
+    "texte": "Un couple de Palavas‑les‑Flots aurait été alerté par un individu se présentant comme conseiller bancaire et aurait repéré une tentative d’escroquerie au faux coursier. Sa vigilance aurait permis l’interpellation du fraudeur.",
+    "rubrique": "arnaques-litiges",
+    "publie_le": "2026-12-29T09:18:41+00:00",
+    "titres_sources": [
+      "Arnaque au faux coursier bancaire : le bon réflexe d’un couple près de Montpellier permet une interpellation",
+      "Arnaque au faux coursier bancaire : le bon réflexe d’un couple près de Montpellier permet une interpellation"
+    ]
+  },
+  {
+    "titre": "Un faux conseiller bancaire exploite données personnelles via YouTube et forum",
+    "texte": "Un imposteur se faisant passer pour conseiller bancaire aurait combiné un lien YouTube, un nom et le montant d’un paiement contesté pour tromper des victimes. Toute personne ayant relaté son expérience sous pseudonyme sur un forum pourrait voir ces informations reprises par l’escroc.",
+    "rubrique": "arnaques-litiges",
+    "publie_le": "2026-12-29T09:18:41+00:00",
+    "titres_sources": [
+      "Un lien YouTube, un nom et un faux conseiller bancaire"
+    ]
+  },
+  {
+    "titre": "Obligation d’étiquetage des OGM sur sauce soja et huiles alimentaires",
+    "texte": "La législation envisagée imposerait la mention obligatoire d’OGM sur la sauce soja et les huiles alimentaires, même en l’absence de traces d’ADN. Si des ingrédients issus d’organismes génétiquement modifiés sont employés dans la fabrication de ces produits, l’étiquetage serait requis.",
+    "rubrique": "alimentation",
+    "publie_le": "2026-12-29T09:18:41+00:00",
+    "titres_sources": [
+      "La mention d'OGM sera obligatoire sur la sauce soja et l'huile alimentaire, même en l'absence de traces d'ADN"
+    ]
+  },
+  {
+    "titre": "21 % des Français se déclareraient victimes d’une arnaque au placement",
+    "texte": "Le baromètre de l’AMF publié le 8 décembre 2026 indiquerait que 21 % des Français se disent victimes d’une arnaque au placement. Le même relevé soulignerait la nécessité de repérer les signaux d’alerte et de procéder à des vérifications.",
+    "rubrique": "arnaques-litiges",
+    "publie_le": "2026-12-29T09:18:41+00:00",
+    "titres_sources": [
+      "Plus d'un Français sur cinq se dit victime d'une arnaque au placement"
+    ]
   }
 ]
