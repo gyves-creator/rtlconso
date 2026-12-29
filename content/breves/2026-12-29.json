@@ -132,5 +132,24 @@
     "titres_sources": [
       "Pesticides : voici les 6 fruits les plus contaminés selon l'UFC-Que-Choisir, l'un des fruits préférés des Français arrive en tête de liste"
     ]
+  },
+  {
+    "titre": "Vooruit rejetterait la proposition budgétaire de Bart De Wever",
+    "texte": "Vooruit aurait refusé la nouvelle proposition de Bart De Wever, la jugeant trop préjudiciable au pouvoir d’achat. Le parti estime que le texte reste déséquilibré.",
+    "rubrique": "prix-pouvoir-achat",
+    "publie_le": "2026-12-29T12:18:43+00:00",
+    "titres_sources": [
+      "Vooruit rejette la nouvelle proposition de De Wever, « de trop fortes atteintes au pouvoir d’achat",
+      "Vooruit rejette la nouvelle proposition de De Wever, « de trop fortes atteintes au pouvoir d’achat »"
+    ]
+  },
+  {
+    "titre": "La Thaïlande créerait des centres contre les escroqueries en ligne",
+    "texte": "Face à la montée des arnaques numériques, la Thaïlande envisagerait d’ouvrir des centres spécialisés pour rapatrier les victimes de traite. Le gouvernement solliciterait une coopération internationale renforcée.",
+    "rubrique": "arnaques-litiges",
+    "publie_le": "2026-12-29T12:18:43+00:00",
+    "titres_sources": [
+      "Une minute suffit à perdre ses économies : comment la Thaïlande s’attaque aux réseaux d’escroquerie en ligne"
+    ]
   }
 ]
