@@ -151,5 +151,24 @@
     "titres_sources": [
       "Une minute suffit à perdre ses économies : comment la Thaïlande s’attaque aux réseaux d’escroquerie en ligne"
     ]
+  },
+  {
+    "titre": "Rappel de gummies au THC non autorisés sur le marché français",
+    "texte": "Des bonbons gélifiés vendus en vrac, sans marque, contenant du THC (10 mg, parfum coca‑ananas, et 30 mg, parfums fraise, myrtille, pomme) ont été rappelés. Ces denrées, non autorisées à la vente, dépassent le taux de référence aigu du delta‑9‑THC.",
+    "rubrique": "rappels-produits",
+    "publie_le": "2026-12-29T12:48:43+00:00",
+    "titres_sources": [
+      "Rappel : gummies 10 mg thc, parfums coca et ananas (sans marque, vrac)",
+      "Rappel : gummies 30 mg thc, parfums fraise, myrtille et pomme (sans marque)"
+    ]
+  },
+  {
+    "titre": "Inflation à La Réunion : hausse de 2,3 % des prix en un an",
+    "texte": "À La Réunion, l’indice des prix a progressé de 2,3 % sur un an. Les produits frais ont augmenté de 2,3 % en novembre, soit 5,1 % sur douze mois, tandis que l’inflation alimentaire globale s’établit à 0,7 %.",
+    "rubrique": "prix-pouvoir-achat",
+    "publie_le": "2026-12-29T12:48:43+00:00",
+    "titres_sources": [
+      "Inflation : les prix augmentent de 2,3 % sur un an à La Réunion"
+    ]
   }
 ]
