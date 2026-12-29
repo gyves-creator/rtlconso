@@ -1,0 +1,33 @@
+{
+  "slug": "rappel-plusieurs-conserves-thon-germon-compagnie-bretonne",
+  "titre": "Rappel de plusieurs conserves de thon germon de La Compagnie Bretonne",
+  "chapeau": "La Compagnie Bretonne a lancé un rappel de six références de thon germon en conserve suite à une teneur en PFOS légèrement supérieure à la limite réglementaire. Les consommateurs doivent cesser de consommer les produits concernés et les rapporter en magasin pour obtenir un remboursement.",
+  "corps": "## Produits et lots concernés\n\nSix références de thon germon commercialisées depuis le 21 janvier 2026 sont concernées : \n- **Thon germon au naturel 135 g** – lots $tbgn 135g$date de durabilité minimale$2029-01-21 et $tbgn 135g$date de durabilité minimale$2029-01-19. \n- **Thon germon au naturel à teneur en sodium réduite 135 g** – lot $hs tbgn 135g$date de durabilité minimale$2029-01-21. \n- **Miette de thon germon à l'huile d'olive vierge extra bio 135 g** – lots $mtbo 135g$date de durabilité minimale$2030-01-20 et $mtbo 135g$date de durabilité minimale$2030-01-22. \n- **Miette de thon germon à la sauce tomate 135 g** – lot $mto 135g$date de durabilité minimale$2028-01-23. \n- **Filets de thon germon à l'huile d'olive vierge extra bio 115 g** – lots $ftbo 115g$date de durabilité minimale$2030-01-20 et $ftbo 115g$date de durabilité minimale$2030-01-22.\n\nTous les produits ont été distribués dans les magasins de La Compagnie Bretonne et chez les revendeurs détaillants sur l’ensemble du territoire français.\n\n## Risque et consignes\n\nLe rappel intervient parce que la teneur en PFOS (acide perfluorooctanesulfonique), un polluant de la famille des PFAS, dépasse légèrement la limite réglementaire applicable. Le risque identifié porte sur la présence d’autres contaminants chimiques. Les autorités recommandent de ne plus consommer les produits et de les rapporter immédiatement au point de vente où ils ont été achetés.\n\n## Modalités de remboursement\n\nLes consommateurs peuvent obtenir un remboursement intégral en présentant le produit concerné au magasin.\n\nLes points de vente restent ouverts pour accepter les retours, et les remboursements seront effectués selon les pratiques commerciales habituelles.",
+  "mots_cles": [
+    "thon germon",
+    "PFOS",
+    "rappel",
+    "La Compagnie Bretonne",
+    "alimentation"
+  ],
+  "rubrique": "rappels-produits",
+  "publie_le": "2026-12-29T10:18:44+00:00",
+  "photo": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a7/Centro_Bot%C3%ADn_1_-_Santander.jpg/1280px-Centro_Bot%C3%ADn_1_-_Santander.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "credit": "Emilio Gómez Fernández",
+    "licence": "CC BY-SA 4.0",
+    "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Centro_Bot%C3%ADn_1_-_Santander.jpg",
+    "legende": "Exterior square of the Botín Center, in the Pereda Gardens of Santander (Cantabria, Spain). In the background a ferry from the Brittany Ferries shipping company entering the port.",
+    "source": "Wikimedia Commons",
+    "cle": "commons:File:Centro Botín 1 - Santander.jpg"
+  },
+  "sources": [
+    {
+      "media": "RappelConso (gouvernement)",
+      "titre": "Rappel : thon germon au naturel 135g (la compagnie bretonne)",
+      "url": "https://rappel.conso.gouv.fr/fiche-rappel/24514/interne"
+    }
+  ],
+  "modele": "groq/openai/gpt-oss-120b"
+}
