@@ -29,5 +29,26 @@
     "titres_sources": [
       "Minceur : pourquoi commencer un régime express au mois de janvier n'est pas forcément une bonne idée, selon l'Anses"
     ]
+  },
+  {
+    "titre": "Rappel de thon germon contaminé au PFOS par la compagnie bretonne",
+    "texte": "La compagnie bretonne aurait rappelé plusieurs conserves de thon germon, dont nature, à faible sodium, à l’huile d’olive ou à la sauce tomate. Le rappel serait dû à une teneur en PFOS légèrement supérieure à la limite réglementaire.",
+    "rubrique": "rappels-produits",
+    "publie_le": "2026-12-29T08:48:42+00:00",
+    "titres_sources": [
+      "Rappel : thon germon au naturel 135g (la compagnie bretonne)",
+      "Rappel : thon germon au naturel à teneur en sodium réduite 135g (la compagnie bretonne)",
+      "Rappel : miette de thon germon à l'huile d'olive vierge extra bio 135g (la compagnie bretonne)",
+      "Rappel : miette de thon germon à la sauce tomate 135g (la compagnie bretonne)"
+    ]
+  },
+  {
+    "titre": "Retrait du pâté de tête en verrines Ginisty pour défaut d'étanchéité",
+    "texte": "Maison Ginisty aurait retiré du marché ses pâtés de tête en verrines après la détection d’un défaut d’étanchéité du conditionnement. Le fabricant recommande aux consommateurs de ne pas consommer le produit et de le retourner au point de vente.",
+    "rubrique": "rappels-produits",
+    "publie_le": "2026-12-29T08:48:42+00:00",
+    "titres_sources": [
+      "Rappel produit : Pâté de tête en verrines Maison Ginisty, attention à ce défaut d'étanchéité ou de conditionnement"
+    ]
   }
 ]
