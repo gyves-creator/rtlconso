@@ -1,0 +1,33 @@
+{
+  "slug": "rappel-chips-creations-contaminees-glycoalcaloides",
+  "titre": "Rappel de chips Les Creations contaminées par des glycoalcaloïdes",
+  "chapeau": "Un contrôle a révélé la présence de glycoalcaloïdes dans les chips croustillantes au sel de mer de la marque Les Creations. Les consommateurs doivent cesser de les consommer et les rapporter en magasin pour obtenir un remboursement.",
+  "corps": "Les chips croustillantes au sel de mer commercialisées sous la marque Les Creations font l'objet d'un rappel officiel en France. Le produit, lancé le 21 septembre 2026, a été identifié comme contenant des glycoalcaloïdes, des substances chimiques potentiellement dangereuses. Le lot concerné porte la référence **3250393483561$257l2 - tout horaire$date de durabilité minimale$2027-05-12** et était distribué dans les enseignes Intermarché et Netto sur l'ensemble du territoire national.\n\n## Détection de glycoalcaloïdes dans le lot 3250393483561\nUn contrôle réalisé par les services compétents a mis en évidence la présence de ces composés chimiques dans le produit. Le rappel s'inscrit dans la catégorie « alimentation », sous‑catégorie « autres », et le risque identifié est décrit comme « autres contaminants chimiques ». Aucun autre produit de la même gamme n'est concerné.\n\n## Consignes de retour et remboursement\nLa conduite à tenir, telle que précisée dans la fiche officielle, consiste à ne plus consommer les chips et à les rapporter au point de vente où ils ont été achetés. Les détaillants concernés, Intermarché et Netto, sont tenus de procéder au remboursement du prix d'achat.\n\nLes consommateurs qui possèdent le lot mentionné sont invités à vérifier la date de durabilité minimale, indiquée au 12 mai 2027, et à suivre les instructions de retour. En cas de difficulté pour obtenir le remboursement, il est possible de contacter le service client du magasin ou de saisir le médiateur de la consommation.",
+  "mots_cles": [
+    "chips",
+    "rappel",
+    "glycoalcaloïdes",
+    "Les Creations",
+    "alimentation"
+  ],
+  "rubrique": "rappels-produits",
+  "publie_le": "2026-12-29T17:18:42+00:00",
+  "photo": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/35/Langenstein%27s_Supermarket_Uptown_New_Orleans%2C_Center_aisle%2C_March_2021_01.jpg/1280px-Langenstein%27s_Supermarket_Uptown_New_Orleans%2C_Center_aisle%2C_March_2021_01.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "credit": "Infrogmation of New Orleans",
+    "licence": "CC BY-SA 4.0",
+    "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Langenstein%27s_Supermarket_Uptown_New_Orleans,_Center_aisle,_March_2021_01.jpg",
+    "legende": "Langenstein's Supermarket Uptown New Orleans, Center aisle, March 2021",
+    "source": "Wikimedia Commons",
+    "cle": "commons:File:Langenstein's Supermarket Uptown New Orleans, Center aisle, March 2021 01.jpg"
+  },
+  "sources": [
+    {
+      "media": "RappelConso (gouvernement)",
+      "titre": "Rappel : chips croustillantes au sel de mer (les creations)",
+      "url": "https://rappel.conso.gouv.fr/fiche-rappel/24521/interne"
+    }
+  ],
+  "modele": "groq/openai/gpt-oss-120b"
+}
