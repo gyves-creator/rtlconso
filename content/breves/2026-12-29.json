@@ -260,5 +260,23 @@
     "titres_sources": [
       "DPE 2027 : pourquoi la France réduit encore le poids de l’électricité dans la performance énergétique des logements"
     ]
+  },
+  {
+    "titre": "Rappel de haricots verts bio surgelés 600 g vendus chez Franprix",
+    "texte": "Le produit haricots verts très fins bio surgelés 600 g commercialisé par Franprix a été rappelé pour risque d’allergie au soja. Des substances allergènes non déclarées sont à l’origine de ce retrait.",
+    "rubrique": "rappels-produits",
+    "publie_le": "2026-12-29T17:48:59+00:00",
+    "titres_sources": [
+      "Rappel : les haricots verts très fins bio surgelés 600g franprix"
+    ]
+  },
+  {
+    "titre": "Hausse prévue des prix de 4 919 produits alimentaires au Japon",
+    "texte": "Une enquête indique que les prix de 4 919 produits alimentaires et boissons au Japon devraient augmenter entre janvier et avril. Les entreprises continuent de répercuter la hausse des coûts de production.",
+    "rubrique": "prix-pouvoir-achat",
+    "publie_le": "2026-12-29T17:48:59+00:00",
+    "titres_sources": [
+      "Le Japon devrait connaître des hausses de prix alimentaires sur environ 5.000 produits d'ici avril (enquête)"
+    ]
   }
 ]
