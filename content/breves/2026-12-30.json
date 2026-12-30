@@ -237,5 +237,23 @@
     "titres_sources": [
       "RED by SFR : près de 20 000 euros, la somme escroquée à une abonnée victime d'une arnaque au faux conseiller"
     ]
+  },
+  {
+    "titre": "Huîtres, chocolat noir et foie : cadmium détecté par l'Anses",
+    "texte": "L'Anses indique que les huîtres, le chocolat noir et le foie peuvent contenir du cadmium. Le risque provient d'une exposition répétée, pas d'un repas isolé.",
+    "rubrique": "alimentation",
+    "publie_le": "2026-12-30T12:57:53+00:00",
+    "titres_sources": [
+      "Huîtres, chocolat noir et foie : pourquoi ces aliments de fêtes contiennent du cadmium selon l'Anses ?"
+    ]
+  },
+  {
+    "titre": "Prix du gaz, timbres, frais bancaires et assurance au 1er janvier 2027",
+    "texte": "À compter du 1er janvier 2027, les prix du gaz, les timbres fiscaux, les frais bancaires et la taxe sur les assurances augmentent. Ces hausses impactent le pouvoir d’achat des ménages dès le premier jour de l’année.",
+    "rubrique": "prix-pouvoir-achat",
+    "publie_le": "2026-12-30T12:57:53+00:00",
+    "titres_sources": [
+      "Prix du gaz, frais bancaires en hausse, assurances… Au 1er janvier, les Français vont casquer"
+    ]
   }
 ]
