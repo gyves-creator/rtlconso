@@ -181,5 +181,24 @@
     "titres_sources": [
       "LEP : son taux devrait remonter en février, une première depuis 2023, le revenu à ne pas dépasser"
     ]
+  },
+  {
+    "titre": "Les monarques européens alertent sur crise politique et IA",
+    "texte": "Dans leurs discours de Noël, les souverains d’Europe, dont le roi Philippe, ont exprimé des inquiétudes concernant la crise politique, le pouvoir d’achat, l’intelligence artificielle et les tensions militaires à l’horizon 2027.",
+    "rubrique": "prix-pouvoir-achat",
+    "publie_le": "2026-12-30T11:48:38+00:00",
+    "titres_sources": [
+      "Crise politique, pouvoir d’achat, intelligence artificielle, guerre… : le roi Philippe n’est pas le seul à tirer la sonnette d’alarme, voici ce qui inquiète les têtes couronnées d’Europe",
+      "Crise politique, pouvoir d’achat, intelligence artificielle, guerre… : le roi Philippe n’est pas le seul à tirer la sonnette d’alarme, voici ce qui inquiète les ..."
+    ]
+  },
+  {
+    "titre": "Guide 2027 pour choisir une carte bancaire étudiante",
+    "texte": "Un article du Télégramme propose des critères de sélection pour les cartes bancaires étudiantes, en comparant tarifs, plafonds, garanties et frais à l’étranger afin d’aider les jeunes à faire le meilleur choix.",
+    "rubrique": "banque-assurance",
+    "publie_le": "2026-12-30T11:48:38+00:00",
+    "titres_sources": [
+      "Carte bancaire étudiante : comment bien choisir en 2027 ?"
+    ]
   }
 ]
