@@ -1,0 +1,33 @@
+{
+  "slug": "rappel-godiveaux-porc-salmonelle-detectee-ardeche",
+  "titre": "Rappel de godiveaux de porc – salmonelle détectée en Ardèche",
+  "chapeau": "Des godiveaux de porc commercialisés depuis le 8 décembre 2026 sont rappelés en Ardèche en raison de la présence de salmonelle. Les lots concernés portent le code 2603090011086 et les consommateurs sont invités à les détruire ou à les retourner pour un remboursement ou un échange.",
+  "corps": "## Lots concernés – identification\r\nLe rappel porte sur les godiveaux de porc de la marque GAEC du Serre de Courpatas, commercialisés à partir du 8 décembre 2026. Le lot identifié porte le code 2603090011086, avec une date limite de consommation au 23 décembre 2026. Ces produits ont été distribués dans les magasins de producteurs « L'Arc Paysan » et « La Chèvre et le Chou » situés à Villeneuve de Berg, dans le département de l’Ardèche (07).\r\n\r\n## Risque sanitaire et consignes\r\nLa présence de salmonelle spp, responsable de la salmonellose, a été détectée dans ce lot. L’infection se manifeste par des troubles gastro‑intestinaux (diarrhée, vomissements), souvent accompagnés de fièvre et de maux de tête, apparaissant entre six heures et soixante‑douze heures après consommation. Les symptômes sont plus sévères chez les jeunes enfants, les femmes enceintes, les personnes âgées et les sujets immunodéprimés. En l’absence de signes dans les sept jours suivant la consommation, il n’est pas nécessaire de consulter un médecin.\r\n\r\n## Conduite à tenir et compensation\r\nLes consommateurs doivent immédiatement détruire les godiveaux concernés. Si le produit a déjà été cuit, une cuisson à cœur supérieure à 65 °C élimine les bactéries. Le fabricant propose un remboursement ou un échange du produit rappelé. Les détaillants concernés sont invités à accepter le retour des articles et à procéder à la compensation sans frais pour le client.",
+  "mots_cles": [
+    "rappel",
+    "salmonelle",
+    "godiveaux",
+    "Ardèche",
+    "consommateur"
+  ],
+  "rubrique": "rappels-produits",
+  "publie_le": "2026-12-30T13:20:40+00:00",
+  "photo": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/71/Langenstein%27s_Supermarket_Uptown_New_Orleans%2C_Center_aisle%2C_March_2021_02.jpg/1280px-Langenstein%27s_Supermarket_Uptown_New_Orleans%2C_Center_aisle%2C_March_2021_02.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "credit": "Infrogmation of New Orleans",
+    "licence": "CC BY-SA 4.0",
+    "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Langenstein%27s_Supermarket_Uptown_New_Orleans,_Center_aisle,_March_2021_02.jpg",
+    "legende": "Langenstein's Supermarket Uptown New Orleans, Center aisle, March 2021",
+    "source": "Wikimedia Commons",
+    "cle": "commons:File:Langenstein's Supermarket Uptown New Orleans, Center aisle, March 2021 02.jpg"
+  },
+  "sources": [
+    {
+      "media": "RappelConso (gouvernement)",
+      "titre": "Rappel : godiveaux de porc (gaec du serre de courpatas)",
+      "url": "https://rappel.conso.gouv.fr/fiche-rappel/24519/interne"
+    }
+  ],
+  "modele": "groq/openai/gpt-oss-120b"
+}

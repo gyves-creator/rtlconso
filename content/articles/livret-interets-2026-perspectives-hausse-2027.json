@@ -1,0 +1,37 @@
+{
+  "slug": "livret-interets-2026-perspectives-hausse-2027",
+  "titre": "Livret A : intérêts 2026 et perspectives de hausse en 2027",
+  "chapeau": "Les versements d’intérêts du Livret A et du LEP se font fin d’année, tandis que des révisions de taux et du plafond sont attendues pour février 2027. Les simulations montrent une possible multiplication des gains pour les épargnants qui remplissent le livret au nouveau plafond.",
+  "corps": "## Intérêts versés fin 2026\nÀ la clôture de l’année, les titulaires d’un Livret A plafonné à 22 950 €, d’un Livret d’épargne populaire (LEP) à 10 000 € et d’un Livret de développement durable et solidaire (LDDS) à 12 000 € verront leurs comptes crédités respectivement de 367,20 €, 251,67 € et 192 € d’intérêts. Ces montants sont totalement exonérés d’impôt sur le revenu et de prélèvements sociaux. Le taux du Livret A a fluctué en 2026 : 1,7 % en janvier, 1,5 % de février à juillet, puis de nouveau 1,7 % à partir du 1er août, ce qui porte le rendement moyen annuel à 1,6 %. Le LEP, réservé aux ménages aux revenus modestes, est passé de 2,7 % en janvier à 2,5 % en février, taux maintenu en août, pour un rendement moyen d’environ 2,52 %.\nLes dates d’affichage des intérêts varient selon les établissements : les clients du Crédit Agricole, du CIC et du Crédit Mutuel les verront dès le 31 décembre, ceux de la Banque Postale, de la Caisse d’Épargne et de la Banque Populaire le 1er janvier, BNP Paribas et BoursoBank le 4 janvier, Société Générale le 5 janvier et LCL le 6 janvier. Aucun retard de rémunération n’est à signaler.\n\n## Prévisions et évolutions prévues en 2027\nLe 1er février 2027, le taux du Livret A sera revu. Emmanuel Moulin, gouverneur de la Banque de France, a évoqué « un nouveau taux avoisinant les 2,5 % ». Certains économistes envisagent même 2,6 %. Parallèlement, le gouvernement a annoncé le relèvement du plafond du Livret A, qui devrait passer de 22 950 € à une fourchette comprise entre 25 000 € et 30 000 €, mesure prévue pour février 2027.\nDes simulations indiquent qu’avec un taux de 2,6 % et un plafond hypothétique de 27 500 €, les intérêts pourraient atteindre environ 683 € en 2027, contre 367,20 € pour le même solde en 2026. Cette hausse profiterait notamment aux parents qui alimentent le livret de leurs enfants.\n\nLes épargnants sont invités à surveiller les annonces officielles de la Banque de France et du ministère de l’Économie, à vérifier les dates d’affichage des intérêts auprès de leur banque et à ajuster leurs versements si le nouveau plafond entre en vigueur. Le suivi des évolutions de taux et de plafond permettra d’optimiser le rendement de l’épargne réglementée.",
+  "mots_cles": [
+    "Livret A",
+    "taux",
+    "plafond",
+    "intérêts",
+    "épargne réglementée"
+  ],
+  "rubrique": "banque-assurance",
+  "publie_le": "2026-12-30T13:19:24+00:00",
+  "photo": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/db/Paris_BdF.jpg/1280px-Paris_BdF.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "credit": "Boubloub",
+    "licence": "CC0",
+    "licence_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "page": "https://commons.wikimedia.org/wiki/File:Paris_BdF.jpg",
+    "legende": "Entrance of the Bank of France in Paris",
+    "source": "Wikimedia Commons"
+  },
+  "sources": [
+    {
+      "media": "Le Revenu",
+      "titre": "Épargne : combien vont vous rapporter votre Livret A et votre LEP fin 2026 ?",
+      "url": "https://www.lerevenu.com/diversifier-placements/epargne-retraite/epargne-combien-vont-vous-rapporter-votre-livret-a-et-votre-lep-fin-2026/"
+    },
+    {
+      "media": "PARENTS.fr",
+      "titre": "Livret A : voici combien il pourra vous rapporter en 2027, et c’est bien plus qu’en 2026",
+      "url": "https://www.parents.fr/actualites/etre-parent/livret-a-voici-combien-il-pourra-vous-rapporter-en-2027-et-cest-bien-plus-quen-2026-1164305"
+    }
+  ],
+  "modele": "groq/openai/gpt-oss-120b"
+}
