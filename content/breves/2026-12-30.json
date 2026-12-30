@@ -200,5 +200,24 @@
     "titres_sources": [
       "Carte bancaire étudiante : comment bien choisir en 2027 ?"
     ]
+  },
+  {
+    "titre": "Le prix du carbone sur le gaz et les carburants reporté à 2028",
+    "texte": "Le prix européen du carbone appliqué au gaz et aux carburants ne commencera qu’en 2028, au lieu de janvier 2027. Il sera fixé à 45 € la tonne, ce qui ajoutera 83 € par an pour 10 000 kWh de gaz.",
+    "rubrique": "energie",
+    "publie_le": "2026-12-30T12:18:40+00:00",
+    "titres_sources": [
+      "Chauffage au gaz, plein d'essence : pourquoi la hausse européenne prévue pour janvier 2027 n'arrivera qu'en 2028",
+      "Chauffage au gaz, plein d'essence : pourquoi la hausse européenne prévue pour janvier 2027 n'arrivera qu'en 2028"
+    ]
+  },
+  {
+    "titre": "Valeur du véhicule, critère principal pour choisir assurance auto",
+    "texte": "Le choix entre l’assurance au tiers, le tiers étendu et le tous risques dépend avant tout de la valeur réelle du véhicule. Ce critère prime sur le budget pour éviter de payer une couverture inadaptée.",
+    "rubrique": "banque-assurance",
+    "publie_le": "2026-12-30T12:18:40+00:00",
+    "titres_sources": [
+      "Tiers, tiers étendu ou tous risques : à quel moment changer de formule d'assurance auto ?"
+    ]
   }
 ]
