@@ -1,0 +1,42 @@
+{
+  "slug": "gaz-3-9-janvier-2027-thermostat-obligatoire-fin-cheque-energie",
+  "titre": "Gaz +3,9 % en janvier 2027, thermostat obligatoire, fin chèque énergie",
+  "chapeau": "À compter du 1 janvier 2027, le prix repère du gaz augmente de 3,9 % pour les offres indexées, passant de 206,26 à 214,37 €/MWh. Le même jour, le chèque énergie 2026 doit être réclamé avant le 31 décembre, et les constructions neuves sont tenues d’installer un thermostat.",
+  "corps": "## Hausse du prix du gaz indexé\nLe 1 janvier 2027, la Commission de régulation de l’énergie (CRE) publie un nouveau prix repère du gaz, qui passe de 206,26 à 214,37 € TTC le mégawattheure, soit une hausse de 3,9 %. Cette évolution ne concerne que les contrats dont le tarif est indexé sur ce repère ; les offres à prix fixe restent inchangées. Selon les estimations, la hausse représente environ 12 € supplémentaires par mois sur la facture moyenne.\n\n## Dernier jour pour le chèque énergie 2026\nLes foyers éligibles au chèque énergie 2026 doivent déposer leur demande avant le jeudi 31 décembre. La procédure s’effectue en ligne sur le site chequeenergie.gouv.fr ou par courrier. Le site sera indisponible à midi ce jour‑là pour maintenance jusqu’au 4 janvier. Les demandeurs doivent fournir leur avis d’imposition et une facture d’électricité récente comportant le numéro de compteur à 14 chiffres. Un appel au 0 805 204 805 est disponible du lundi au vendredi. L’aide varie de 48 à 277 € pour un revenu fiscal de référence inférieur à 11 000 € par unité de consommation. La campagne 2027 débute le 14 janvier avec un envoi automatique aux foyers identifiés ; les personnes omises peuvent déposer une réclamation en ligne ou par courrier.\n\n## Thermostat obligatoire dans les constructions neuves\nÀ partir du 1 janvier 2027, tout logement neuf ou toute nouvelle partie de bâtiment doit être équipé d’un thermostat. L’installation incombe au propriétaire, tandis que l’entretien revient au locataire. Pour les logements déjà existants, la mise en conformité est repoussée à 2030.\n\n## Redéfinition du seuil d’impayé de loyer\nLe critère d’impayé de loyer change également : il suffit que la dette cumulée dépasse 450 € ou que trois mois d’impayés s’accumulent, quel que soit le montant. Le bailleur dispose de deux mois pour informer la CAF ou la MSA, selon Service‑Public.fr. L’aide personnalisée au logement (APL, ALF, ALS) continue d’être versée, mais une commission de prévention des expulsions peut la suspendre en cas de mauvaise foi du locataire. Les locataires en difficulté sont invités à contacter rapidement leur bailleur et la CAF pour convenir d’un plan de remboursement.",
+  "mots_cles": [
+    "gaz",
+    "chèque énergie",
+    "thermostat",
+    "loyers impayés"
+  ],
+  "rubrique": "energie",
+  "publie_le": "2026-12-30T10:19:02+00:00",
+  "photo": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/db/Coin_operated_gas_meter.jpg/1280px-Coin_operated_gas_meter.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "credit": "UnifiedFunctionality",
+    "licence": "CC0",
+    "licence_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "page": "https://commons.wikimedia.org/wiki/File:Coin_operated_gas_meter.jpg",
+    "legende": "Coin operated gas meter from the 1930s, operated by PG&amp;E. Located in the Rio Vista Museum",
+    "source": "Wikimedia Commons",
+    "cle": "commons:File:Coin operated gas meter.jpg"
+  },
+  "sources": [
+    {
+      "media": "Stéphane Larue",
+      "titre": "Janvier 2027 : le gaz grimpe de 3,9 %, l’APL n’est plus coupée d’office",
+      "url": "https://stephanelarue.com/janvier-2027-le-gaz-grimpe-de-3-9-l-apl-n-est-plus-coupee-d-office/"
+    },
+    {
+      "media": "La République des Pyrénées",
+      "titre": "Prix du gaz, assurances, DPE, loyers impayés… ce qui change à partir du 1er janvier 2027",
+      "url": "https://www.larepubliquedespyrenees.fr/societe/vie-quotidienne/prix-du-gaz-assurances-dpe-loyers-impayes-ce-qui-change-a-partir-du-1er-janvier-2027-32006579.php"
+    },
+    {
+      "media": "Yahoo Actualités",
+      "titre": "Assurances, gaz, Livret A… Tout ce qui va augmenter au 1er janvier 2027",
+      "url": "https://fr.news.yahoo.com/sport/assurances-gaz-frais-medicaux-va-180442766.html"
+    }
+  ],
+  "modele": "groq/openai/gpt-oss-120b"
+}
