@@ -1,0 +1,33 @@
+{
+  "slug": "forfaits-5g-engagement-lyca-mobile-youprice-red-by-sfr",
+  "titre": "Forfaits 5G sans engagement : Lyca Mobile, YouPrice, RED by SFR",
+  "chapeau": "Trois opérateurs virtuels proposent des forfaits 5G sans engagement à partir de 8,99 €, chacun sur un réseau différent. Leurs volumes de données, tarifs et options d’itinérance varient selon les besoins de chaque consommateur.",
+  "corps": "Les offres étudiées couvrent les trois grands réseaux français et s’adressent aux usagers qui recherchent un abonnement mobile sans engagement. Elles incluent la 5G, les appels et SMS illimités en France, ainsi que des options d’itinérance à l’étranger.\n\n## Lyca Mobile – 250 Go sur le réseau Bouygues Telecom à 8,99 €\nLyca Mobile mise sur le prix. Le forfait propose 250 Go de données en 5G, 14 Go utilisables dans l’Union européenne, appels et SMS illimités en France. La carte SIM ou l’eSIM est offerte, ce qui supprime les frais d’activation. Si les tarifs restent stables, le coût annuel de la première année s’élève à environ 109 €.\n\n## YouPrice – 200 Go sur le réseau Orange à 11,99 €\nOpérateur virtuel, YouPrice donne accès au réseau d’Orange. Le forfait comprend 200 Go en 5G, appels, SMS et MMS illimités en France, et 20 Go utilisables dans l’Union européenne et les DOM. Le prix mensuel est de 11,99 €, ce qui porte le coût estimé de la première année à 149 €.\n\n## RED by SFR – forfait Voyage 35 Go à 15,99 €\nRED by SFR cible les voyageurs fréquents. Le forfait « Voyage » offre 35 Go par mois utilisables depuis 138 destinations, dont les États‑Unis, le Japon et le Maroc. En France, le volume de données a été porté de 250 à 350 Go en décembre, sans modification du prix mensuel de 15,99 €. Le coût annuel de la première année est d’environ 202 €.\n\n## Conseils pratiques\nAvant de choisir, il est recommandé de vérifier la couverture du réseau chez soi, au travail et sur les trajets habituels. La carte de couverture de l’Autorité de régulation des communications électroniques et des postes (Arcep) est disponible gratuitement en ligne. Pour conserver son numéro, il faut demander le code RIO en composant le 3179 depuis la ligne actuelle ; le nouvel opérateur assure le portage du numéro. Les frais de carte SIM étant inclus, aucune dépense supplémentaire n’est à prévoir pour l’activation.",
+  "mots_cles": [
+    "forfait mobile",
+    "5G",
+    "sans engagement",
+    "Lyca Mobile",
+    "YouPrice"
+  ],
+  "rubrique": "telecoms",
+  "publie_le": "2026-12-30T17:18:44+00:00",
+  "photo": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/10/Lyca_Mobile_pens%2C_Hillegersberg%2C_Rotterdam_%282023%29_02.jpg/1280px-Lyca_Mobile_pens%2C_Hillegersberg%2C_Rotterdam_%282023%29_02.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "credit": "Donald Trung Quoc Don (Chữ Hán: 徵國單) - Wikimedia Commons - © CC BY-SA 4.0 International . ( Want to use this image? ) Or",
+    "licence": "CC BY-SA 4.0",
+    "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Lyca_Mobile_pens,_Hillegersberg,_Rotterdam_(2023)_02.jpg",
+    "legende": "A package of Lyca Mobile-branded pens, that is located in the Rotterdammer neighbourhood of 110-Morgen, Hillegersberg-Schiebroek.",
+    "source": "Wikimedia Commons",
+    "cle": "commons:File:Lyca Mobile pens, Hillegersberg, Rotterdam (2023) 02.jpg"
+  },
+  "sources": [
+    {
+      "media": "Clubic",
+      "titre": "Quel forfait mobile choisir ? Nos 3 offres 5G sans engagement dès 8,99 €, sur trois réseaux différents",
+      "url": "https://www.clubic.com/bons-plans-646195-quel-forfait-mobile-choisir-nos-3-offres-5g-sans-engagement-des-8-99-sur-trois-reseaux-differents.html"
+    }
+  ],
+  "modele": "groq/openai/gpt-oss-120b"
+}
