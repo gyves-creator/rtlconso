@@ -154,5 +154,23 @@
       "Espagne : l'inflation recule à 3,5 % sur un an en décembre (institut de la statistique)",
       "Net ralentissement de l'inflation en Espagne..."
     ]
+  },
+  {
+    "titre": "Rappel terrines Gourmets du Perche, température non enregistrée",
+    "texte": "Les terrines de la marque Gourmets du Perche sont rappelées en raison d’un enregistrement de température absent lors de la stérilisation. Ce manquement expose les produits à un risque supplémentaire pour la sécurité alimentaire.",
+    "rubrique": "rappels-produits",
+    "publie_le": "2026-12-30T10:48:43+00:00",
+    "titres_sources": [
+      "Rappel : terrines (les gourmets du perche)"
+    ]
+  },
+  {
+    "titre": "Rappel chargeur 42 V 2 A pour trottinette et vélo, risque de choc",
+    "texte": "Un chargeur 42 V 2 A destiné aux batteries 36 V de trottinettes et vélos électriques est rappelé pour non‑conformité aux exigences de sécurité électrique. Le défaut peut entraîner un choc électrique chez les utilisateurs.",
+    "rubrique": "rappels-produits",
+    "publie_le": "2026-12-30T10:48:43+00:00",
+    "titres_sources": [
+      "Rappel : chargeur pour trottinette électrique et vélo électrique 42v 2a pour batterie 36v (sans marque)"
+    ]
   }
 ]
