@@ -1,0 +1,42 @@
+{
+  "slug": "rappel-saumon-fume-capitaine-cook-risque-listeriose",
+  "titre": "Rappel du saumon fumé Capitaine Cook pour risque de listériose",
+  "chapeau": "Un lot de saumon fumé de la marque Capitaine Cook, commercialisé du 2 au 18 décembre dans les magasins Intermarché, fait l’objet d’un rappel après la détection de Listeria monocytogenes. Les consommateurs sont invités à ne pas consommer le produit et à le rapporter en point de vente pour obtenir un remboursement.",
+  "corps": "## Lot 34753B27 rappelé dans tous les Intermarché de France\nLe produit concerné est du saumon atlantique fumé, conditionné en deux tranches, identifié par le code GTIN 3250392269906 et le numéro de lot N.34753B27. Il a été distribué dans l’ensemble du réseau Intermarché du 2 au 18 décembre, période correspondant à sa date limite de consommation.\n\n## Risque sanitaire lié à la présence de Listeria monocytogenes\nUn contrôle microbiologique a mis en évidence la bactérie Listeria monocytogenes, responsable de la listériose, dans ce lot. Cette infection alimentaire est la deuxième cause de mortalité liée à l’alimentation en France. Les personnes les plus vulnérables sont les femmes enceintes, les patients immunodéprimés, les personnes âgées et les patients atteints de certaines affections comme certains cancers.\n\n## Consignes aux consommateurs\nLes détenteurs du produit doivent impérativement cesser toute consommation. Il est recommandé de le rapporter au point de vente où il a été acheté afin d’obtenir le remboursement. En cas de consommation, les personnes présentant de la fièvre, isolée ou accompagnée de maux de tête et de courbatures doivent consulter leur médecin traitant et mentionner la prise de ce saumon.\n\n## Modalités de remboursement\nLe remboursement s’effectue directement auprès du magasin Intermarché qui a vendu le lot.",
+  "mots_cles": [
+    "saumon fumé",
+    "listériose",
+    "rappel",
+    "Intermarché",
+    "Capitaine Cook"
+  ],
+  "rubrique": "rappels-produits",
+  "publie_le": "2026-12-30T06:19:34+00:00",
+  "photo": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/da/Civens_-_Supermarch%C3%A9_Intermarch%C3%A9_%28juin_2023%29.jpg/1280px-Civens_-_Supermarch%C3%A9_Intermarch%C3%A9_%28juin_2023%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "credit": "Sebleouf",
+    "licence": "CC BY-SA 4.0",
+    "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Civens_-_Supermarch%C3%A9_Intermarch%C3%A9_(juin_2023).jpg",
+    "legende": "Supermarché Intermarché à Civens (Loire, France).",
+    "source": "Wikimedia Commons"
+  },
+  "sources": [
+    {
+      "media": "CNEWS",
+      "titre": "Rappel de produit : attention à ce saumon fumé qui ne doit surtout pas être consommé",
+      "url": "https://www.cnews.fr/sante/2026-12-29/rappel-de-produit-attention-ce-saumon-fume-qui-ne-doit-surtout-pas-etre-consomme"
+    },
+    {
+      "media": "TF1 INFO",
+      "titre": "Rappel produit : ne consommez pas ce saumon fumé vendu pendant les fêtes, il présente un risque de listériose",
+      "url": "https://www.tf1info.fr/sante/rappel-produit-ne-consommez-pas-ce-saumon-fume-vendu-pendant-les-fetes-il-presente-un-risque-de-listeriose-2485481.html"
+    },
+    {
+      "media": "L'Indépendant",
+      "titre": "Risque de listériose : rappel d'un lot de saumon fumé vendu dans tous les magasins Intermarché de France",
+      "url": "https://www.lindependant.fr/2026/12/29/risque-de-listeriose-rappel-dun-lot-de-saumon-fume-vendu-dans-tous-les-magasins-intermarche-de-france-13724280.php"
+    }
+  ],
+  "modele": "groq/openai/gpt-oss-120b"
+}

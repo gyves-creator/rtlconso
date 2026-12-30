@@ -1,0 +1,32 @@
+{
+  "slug": "carburants-hausse-nationale-stations-moins-cheres-var-alpes-maritimes",
+  "titre": "Carburants : hausse nationale et stations les moins chères en Var et Alpes‑Maritimes",
+  "chapeau": "Le litre de gazole a atteint en moyenne 1,9089 €/L le 25 décembre, soit une hausse de 1,7 centime par rapport à la semaine précédente. Dans le Var et les Alpes‑Maritimes, les stations les plus abordables affichent des prix autour de 1,83 €/L.",
+  "corps": "## Gazole moyen à 1,9089 €/L en France\nLes données publiées par le gouvernement indiquent que le litre de gazole se vendait en moyenne à 1,9089 €/L le vendredi 25 décembre 2026, soit 1,7 centime de plus que la semaine précédente. Le SP95 était à 1,9438 €/L (+0,9 centime), l’E10 à 1,8850 €/L (+1,6 centime) et le SP98 à 1,9869 €/L (+0,9 centime). Cette remontée intervient après sept semaines consécutives de baisse, amorcées dès le 1er novembre 2026 lorsque les autorités ont débloqué une partie des stocks stratégiques de gazole pour une durée de trois mois.\n\n## Stations les moins chères du Var et des Alpes‑Maritimes\nAu niveau départemental, les relevés du site officiel prix‑carburants.gouv.fr du mardi 29 décembre montrent que le gazole le moins cher était proposé à 1,829 €/L à Le Muy, dans le Var. Dans les Alpes‑Maritimes, les prix les plus bas étaient enregistrés à Cannes et à Mougins, à 1,833 €/L. D’autres stations affichent des tarifs légèrement supérieurs, mais restent dans la même fourchette.\n\n## Comment profiter des meilleurs tarifs\nLes consommateurs peuvent consulter l’outil interactif mis à disposition par le service public pour identifier les stations les plus économiques près de chez eux. Le site prix‑carburants.gouv.fr propose également une carte actualisée des prix au litre, permettant de comparer rapidement les offres locales. En cas de doute sur la conformité d’un affichage, il est possible de signaler l’anomalie via la plateforme SignalConso.",
+  "mots_cles": [
+    "carburants",
+    "gazole",
+    "prix",
+    "Var",
+    "Alpes‑Maritimes"
+  ],
+  "rubrique": "prix-pouvoir-achat",
+  "publie_le": "2026-12-30T06:19:29+00:00",
+  "photo": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c9/Tour_Charles_Quint.JPG/1280px-Tour_Charles_Quint.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "credit": "Véronique PAGNIER",
+    "licence": "Public domain",
+    "licence_url": "",
+    "page": "https://commons.wikimedia.org/wiki/File:Tour_Charles_Quint.JPG",
+    "legende": "Tour Charles Quint, actuellement musée de la libertation et du débarquement de Provence",
+    "source": "Wikimedia Commons"
+  },
+  "sources": [
+    {
+      "media": "Nice-Matin",
+      "titre": "Prix des carburants : où se trouvent les stations-service les moins chères dans les Alpes-Maritimes et le Var ? Consultez notre outil interactif",
+      "url": "https://www.nicematin.com/conso/prix-des-carburants/prix-des-carburants-ou-se-trouvent-les-stations-service-les-moins-cheres-dans-les-alpes-maritimes-et-le-var-consultez-notre-outil-interactif-10783552"
+    }
+  ],
+  "modele": "groq/openai/gpt-oss-120b"
+}
