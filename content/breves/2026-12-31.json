@@ -61,5 +61,14 @@
     "titres_sources": [
       "Monabanq : jusqu'à 320 euros offerts et un livret à 5,75% pour les nouveaux clients"
     ]
+  },
+  {
+    "titre": "RSA : seules les intérêts du Livret A sont à déclarer à la CAF",
+    "texte": "Les bénéficiaires du RSA qui détiennent un Livret A ne doivent déclarer à la CAF que les intérêts générés par ce placement. Le capital du livret n’est pas intégré au calcul du RSA et le forfait de 3 % ne s’applique pas.",
+    "rubrique": "banque-assurance",
+    "publie_le": "2026-12-31T09:49:04+00:00",
+    "titres_sources": [
+      "Vous touchez le RSA et avez un Livret A ? Le seul montant du livret à déclarer à la Caf"
+    ]
   }
 ]
