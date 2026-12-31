@@ -1,0 +1,33 @@
+{
+  "slug": "roaming-2027-nouveau-volume-donnees-minimum-europe",
+  "titre": "Roaming 2027 : nouveau volume de données minimum en Europe",
+  "chapeau": "À partir du 1 janvier 2027, les forfaits mobiles français doivent garantir un quota de données plus élevé lors de l’itinérance dans l’Union européenne. La Suisse, le Royaume‑Uni et Andorre restent exclus, ce qui impose aux usagers de vérifier les tarifs applicables avant de partir.",
+  "corps": "## Calcul du volume minimum garanti\nDepuis le 1 janvier 2027, le volume de données que votre opérateur doit mettre à disposition en itinérance se calcule en multipliant le prix TTC du forfait (hors téléphone et box) par 1,66. Ainsi, un abonnement à 12 € donne droit à 20 Go, contre 18 Go en 2026. Au‑delà de ce minimum, le tarif appliqué est plafonné à 1,20 € TTC par Go supplémentaire, contre 1,32 € TTC en 2026.\n\nPour les cartes prépayées, le calcul diffère : le crédit restant hors taxes est divisé par le prix de gros, qui passe de 1,10 € à 1,00 € HT le 1 janvier 2027. Un crédit de 5 € HT donne donc droit à 5 Go.\n\n## Tarifs supplémentaires et zones exclues\nLe supplément par Go est limité à 1 € HT (soit 1,20 € TTC). En cas de dépassement, chaque Go supplémentaire entraîne un coût de 1,20 € TTC. Le règlement prévoit également une protection pour les séjours prolongés : si l’abonné passe plus de temps à l’étranger qu’en France sur une période de quatre mois et consomme davantage, l’opérateur doit le prévenir et laisser un délai de 15 jours avant toute facturation additionnelle.\n\nLe périmètre de l’itinérance couvre les 27 pays de l’Union, ainsi que l’Islande, le Liechtenstein, la Norvège, l’Ukraine et la Moldavie (intégrées depuis le 1 janvier 2026). La Suisse, le Royaume‑Uni et Andorre ne sont pas inclus ; le tarif y est fixé librement par chaque opérateur. Par exemple, Free facture 0,20 € par Mo en Suisse, ce qui porte la facture à 60 € pour 300 Mo.\n\n## Conseils pratiques\nAvant un déplacement, consultez l’application ou le site de votre opérateur pour vérifier le volume minimum qui vous sera attribué. En cas de doute, désactivez les données mobiles à l’étranger ou optez pour le Wi‑Fi. Si vous constatez un dépassement inattendu, contactez le service client et, le cas échéant, signalez le litige sur SignalConso ou saisissez le médiateur des télécoms.",
+  "mots_cles": [
+    "roaming",
+    "données mobiles",
+    "Arcep",
+    "tarifs",
+    "Suisse"
+  ],
+  "rubrique": "telecoms",
+  "publie_le": "2026-12-31T17:18:48+00:00",
+  "photo": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/3/36/Arcep_Tchad.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "credit": "Legeekdunord",
+    "licence": "CC BY-SA 4.0",
+    "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Arcep_Tchad.jpg",
+    "legende": "Siege Arcep Tchad",
+    "source": "Wikimedia Commons",
+    "cle": "commons:File:Arcep Tchad.jpg"
+  },
+  "sources": [
+    {
+      "media": "Astuces & Aide Informatique",
+      "titre": "Forfait mobile en Europe : les Go garantis en 2027, et le piège de la Suisse et du Royaume-Uni",
+      "url": "https://www.astuces-aide-informatique.info/41630/roaming-europe-forfait-mobile"
+    }
+  ],
+  "modele": "groq/openai/gpt-oss-120b"
+}
