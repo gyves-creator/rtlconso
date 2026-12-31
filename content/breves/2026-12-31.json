@@ -25,5 +25,23 @@
     "titres_sources": [
       "Menaces cyber : ce service public gratuit vous aide en cas d'arnaque ou de piratage"
     ]
+  },
+  {
+    "titre": "Cigarettes : nouveau tarif à compter du 1er janvier 2027",
+    "texte": "Le prix des cigarettes augmentera à partir du 1er janvier 2027. Cette nouvelle hausse suscite le mécontentement des consommateurs et des buralistes.",
+    "rubrique": "prix-pouvoir-achat",
+    "publie_le": "2026-12-31T07:48:45+00:00",
+    "titres_sources": [
+      "Manifestement, l'État a besoin de sous en ce moment : le prix des cigarettes augmente (encore) pour 2027, les buralistes agacés"
+    ]
+  },
+  {
+    "titre": "Livret A : 10 000 € placés génèrent 160 € d’intérêts d’ici fin 2026",
+    "texte": "Un capital de 10 000 € placé sur le Livret A depuis le 1er janvier 2026 produira 160 € d’intérêts. Ces intérêts seront capitalisés le 31 décembre, sans retrait ni versement supplémentaire.",
+    "rubrique": "banque-assurance",
+    "publie_le": "2026-12-31T07:48:45+00:00",
+    "titres_sources": [
+      "Livret A : découvrez ce que vous rapporteront 5 000, 10 000 ou 20 000 euros au 31 décembre"
+    ]
   }
 ]
