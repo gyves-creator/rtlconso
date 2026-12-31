@@ -97,5 +97,32 @@
     "titres_sources": [
       "Validée par le Conseil constitutionnel, la loi de finances pour 2027 publiée au « Journal officiel »"
     ]
+  },
+  {
+    "titre": "Rappel de filets de saumon en raison de Listeria",
+    "texte": "Le gouvernement aurait rappelé les filets de saumon de la marque Seko après la détection de Listeria monocytogenes, agent responsable de la listériose. Les produits concernés sont retirés des rayons pour protéger les consommateurs.",
+    "rubrique": "rappels-produits",
+    "publie_le": "2026-12-31T11:18:46+00:00",
+    "titres_sources": [
+      "Rappel : filety sledziowe (seko)"
+    ]
+  },
+  {
+    "titre": "Un faux coursier bancaire arrêté à Palavas-les-Flots",
+    "texte": "Les forces de l'ordre auraient interpellé un homme se faisant passer pour un coursier d’un conseiller bancaire chez un couple de l’Hérault après que les victimes aient alerté leur banque. L’individu était suspecté d’usurper l’identité d’un représentant bancaire.",
+    "rubrique": "arnaques-litiges",
+    "publie_le": "2026-12-31T11:18:46+00:00",
+    "titres_sources": [
+      "Un faux coursier bancaire est interpellé chez un couple de l'Hérault, qui a eu le réflexe d'appeler sa banque"
+    ]
+  },
+  {
+    "titre": "L’ANSES renforce ses moyens de détection alimentaire à Boulogne",
+    "texte": "L’ANSES aurait accru les ressources de son laboratoire de Boulogne pour améliorer la détection des parasites, bactéries et microplastiques dans les aliments et l’environnement. Cette mobilisation vise à renforcer la sécurité sanitaire des assiettes.",
+    "rubrique": "alimentation",
+    "publie_le": "2026-12-31T11:18:46+00:00",
+    "titres_sources": [
+      "Boulogne : dans le labo de l’ANSES, on déploie toujours plus de moyens pour rendre nos assiettes plus sûres"
+    ]
   }
 ]
