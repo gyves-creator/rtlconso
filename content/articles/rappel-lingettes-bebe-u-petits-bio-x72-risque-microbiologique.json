@@ -1,0 +1,38 @@
+{
+  "slug": "rappel-lingettes-bebe-u-petits-bio-x72-risque-microbiologique",
+  "titre": "Rappel des lingettes bébé U petits bio x72 – risque microbiologique",
+  "chapeau": "Les lingettes bébé U tout petits bio x72, commercialisées depuis le 10 août 2026, font l’objet d’un rappel volontaire en raison d’une non‑conformité microbiologique. Les autorités sanitaires invitent les parents à cesser immédiatement leur utilisation, à les rapporter en magasin ou à les détruire pour obtenir un remboursement.",
+  "corps": "## Lot concerné et zone de vente\nLe produit concerné est identifié sous la référence « lingettes bébé U tout petits bio x72 » et porte la marque « U tout petits bio ». Le rappel porte sur le lot numéroté 3256227109355$2613177501 203, dont la date de durabilité minimale est le 20 juillet 2028. La commercialisation a débuté le 10 août 2026 et les articles ont été distribués par la Coopérative U sur l’ensemble du territoire français.\n\n## Motif du rappel et risques associés\nSelon la fiche officielle du service RappelConso, le rappel intervient suite à une non‑conformité microbiologique. Un risque microbiologique a été détecté, justifiant l’arrêt immédiat de l’usage de ces lingettes pour la toilette des nourrissons.\n\n## Conduite à tenir et remboursement\nLes consommateurs doivent immédiatement cesser d’utiliser le produit. Il est recommandé de rapporter le paquet dans le point de vente où il a été acheté, en l’occurrence les magasins de la Coopérative U, ou de le détruire de manière sécurisée. Le remboursement du produit sera effectué par le distributeur selon les modalités prévues par la fiche de rappel.\n\nLes parents disposant de ces lingettes sont invités à suivre ces consignes afin de garantir la sécurité de leurs enfants et à conserver le ticket de caisse comme justificatif lors du retour en magasin.",
+  "mots_cles": [
+    "rappel produit",
+    "lingettes bébé",
+    "risque microbiologique",
+    "Coopérative U",
+    "remboursement"
+  ],
+  "rubrique": "rappels-produits",
+  "publie_le": "2026-12-31T06:19:01+00:00",
+  "photo": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/dd/Food_packages_%281%29.jpg/1280px-Food_packages_%281%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "credit": "en:User:Rlsheehan",
+    "licence": "Public domain",
+    "licence_url": "",
+    "page": "https://commons.wikimedia.org/wiki/File:Food_packages_(1).jpg",
+    "legende": "Photo by R L Sheehan of commercially available packages. For Wikipedia.",
+    "source": "Wikimedia Commons",
+    "cle": "commons:File:Food packages (1).jpg"
+  },
+  "sources": [
+    {
+      "media": "RappelConso (gouvernement)",
+      "titre": "Rappel : lingettes bébé u tout petits bio x72",
+      "url": "https://rappel.conso.gouv.fr/fiche-rappel/24528/interne"
+    },
+    {
+      "media": "PARENTS.fr",
+      "titre": "Rappel produit : n'utilisez plus ces lingettes pour bébé vendues chez Coopérative U",
+      "url": "https://www.parents.fr/actualites/etre-parent/rappel-produit-nutilisez-plus-ces-lingettes-pour-bebe-vendues-chez-cooperative-u-1164334"
+    }
+  ],
+  "modele": "groq/openai/gpt-oss-120b"
+}

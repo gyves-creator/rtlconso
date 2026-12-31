@@ -1,0 +1,33 @@
+{
+  "slug": "nouvelles-regles-energie-logement-1er-janvier-2027-belgique",
+  "titre": "Nouvelles règles énergie et logement au 1er janvier 2027 en Belgique",
+  "chapeau": "À compter du 1 janvier 2027, le gouvernement belge introduit une série de mesures visant à encadrer les factures d’énergie, à renforcer la transition écologique des logements et à ajuster les loyers sociaux. Parmi les changements, la prime Be Home double, les chaudières au mazout sont interdites dans les rénovations lourdes en Wallonie, et le calcul du loyer social devient lié à la performance énergétique du bien.",
+  "corps": "## Prime Be Home doublée à 328 € pour 200 000 foyers bruxellois\nLe gouvernement bruxellois porte la prime Be Home de 164 € à 328 € à compter de l’exercice d’imposition 2027. Elle est versée automatiquement une fois par an et par ménage, à condition d’être titulaire d’un droit réel au 1 janvier et d’y être domicilié. Près de 200 000 foyers bruxellois sont concernés. Les bénéficiaires doivent vérifier l’attribution sur leur avis d’imposition et, le cas échéant, contacter le service fiscal de Bruxelles.\n\n## Interdiction élargie des chaudières au mazout en Wallonie\nAprès le 2026, la Wallonie étend l’interdiction d’installer ou de remplacer des chaudières au mazout (et au charbon) aux bâtiments soumis à une rénovation lourde assimilée à de la construction neuve, dès lors qu’un accès au réseau de gaz naturel existe. Cette exception disparaîtra totalement le 1 janvier 2031. Les propriétaires engagés dans des travaux doivent consulter le service urbanisme de leur commune pour s’assurer de la conformité de leurs installations.\n\n## Loyer social modulé selon le certificat PEB\nLes Sociétés de Logement de Service Public wallonnes adoptent le principe du « loyer chaud ». Le plafond, auparavant fixé à 20 % des revenus quel que soit l’état du bien, varie désormais de 20 % pour un logement classé PEB G à 26 % pour un logement classé PEB A. Cette modulation vise à encourager la rénovation énergétique tout en équilibrant la charge globale (loyer + énergie) pour les locataires. Les locataires doivent demander le certificat PEB à leur bailleur afin de connaître le pourcentage applicable.\n\n## Réduction obligatoire de la consommation d’énergie et digitalisation des permis\nEn application de la directive européenne 2023/1791, la Belgique doit réduire sa consommation d’énergie d’au moins 1,9 % par an par rapport à 2021. En Flandre, l’objectif passe à 2,5 % dès 2027 pour les bâtiments, véhicules de service et équipements, avec des exemptions possibles pour les transports publics et la Défense. Parallèlement, la procédure de demande de permis d’environnement et d’urbanisme devient entièrement numérique via la plateforme « Mon Espace », simplifiant les démarches pour les entreprises et les particuliers.",
+  "mots_cles": [
+    "prime Be Home",
+    "chaudières mazout",
+    "loyer social",
+    "réduction énergie",
+    "digitalisation permis"
+  ],
+  "rubrique": "prix-pouvoir-achat",
+  "publie_le": "2026-12-31T06:18:55+00:00",
+  "photo": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/5/50/Euro_banknotes%2C_First_series.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "credit": "Bericht",
+    "licence": "CC0",
+    "licence_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "page": "https://commons.wikimedia.org/wiki/File:Euro_banknotes,_First_series.png",
+    "legende": "All the denominations of the First series of the euro, containing 500, 200, 100, 50, 20, 10 and 5 euro banknotes.",
+    "source": "Wikimedia Commons",
+    "cle": "commons:File:Euro banknotes, First series.png"
+  },
+  "sources": [
+    {
+      "media": "RTL",
+      "titre": "Factures simplifiées, chaudières à mazout, hausse des prix de l’énergie... Voici ce qui change ce 1er janvier en matière d’énergie et de logement",
+      "url": "https://www.rtl.be/actu/belgique/societe/factures-simplifiees-chaudieres-mazout-hausse-des-prix-de-lenergie-voici-ce-qui/2026-12-31/article/811501"
+    }
+  ],
+  "modele": "groq/openai/gpt-oss-120b"
+}
