@@ -180,5 +180,23 @@
     "titres_sources": [
       "Nouveau smartphone, nouveau forfait ? Free propose 350 Go à 19,99 €/mois"
     ]
+  },
+  {
+    "titre": "Rappel d'huîtres IGP Normandie 1,5 kg pour étiquetage erroné",
+    "texte": "Un rappel de consommation concerne les huîtres IGP Normandie conditionnées en paquets de 1,5 kg, dont la date limite de consommation inscrite est jugée trop éloignée. L’anomalie d’étiquetage entraîne le retrait du produit du commerce.",
+    "rubrique": "rappels-produits",
+    "publie_le": "2026-12-31T15:18:45+00:00",
+    "titres_sources": [
+      "Rappel : huître de normandie igp n°4 (1,5kg) (-)"
+    ]
+  },
+  {
+    "titre": "Un candidat propose de réduire le prix du carburant de 17 centimes",
+    "texte": "Un candidat à la présidentielle a annoncé son intention de faire baisser le prix du carburant de 17 centimes le litre. Cette mesure viserait à atténuer la hausse actuelle des prix du carburant.",
+    "rubrique": "prix-pouvoir-achat",
+    "publie_le": "2026-12-31T15:18:45+00:00",
+    "titres_sources": [
+      "Carburant : ce candidat à la présidentielle veut baisser le prix de 17 centimes"
+    ]
   }
 ]
