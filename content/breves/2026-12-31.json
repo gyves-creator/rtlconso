@@ -160,5 +160,25 @@
     "titres_sources": [
       "Limonade artisanale et snacks Tokapi en Nutri-Score E"
     ]
+  },
+  {
+    "titre": "Impact limité du passage à l’euro sur l’inflation, selon l’Insee",
+    "texte": "Le 1er janvier 2002, les pièces et billets en euros ont été introduits dans les porte-monnaies français. L’Insee estime que ce basculement a limité l’inflation à un gain de 0,1‑0,2 point, alors que les prix ont progressé de 46 % jusqu’en 2025.",
+    "rubrique": "prix-pouvoir-achat",
+    "publie_le": "2026-12-31T14:48:43+00:00",
+    "titres_sources": [
+      "Il y a 25 ans, les pièces en euros arrivaient dans les porte-monnaies : ce que ça a vraiment changé sur les prix",
+      "Il y a 25 ans, les pièces en euros arrivaient dans les porte-monnaies : ce que ça a vraiment changé sur les prix",
+      "Il y a 25 ans, les pièces en euros arrivaient dans les porte-monnaies : ce que ça a vraiment changé sur les prix"
+    ]
+  },
+  {
+    "titre": "Free lance forfait 350 Go à 19,99 €/mois sans engagement",
+    "texte": "Free propose un forfait mobile de 350 Go de data en 5G/5G+ au prix de 19,99 € par mois. L’offre, sans engagement, est présentée comme adaptée aux nouveaux smartphones offerts à Noël.",
+    "rubrique": "telecoms",
+    "publie_le": "2026-12-31T14:48:43+00:00",
+    "titres_sources": [
+      "Nouveau smartphone, nouveau forfait ? Free propose 350 Go à 19,99 €/mois"
+    ]
   }
 ]
