@@ -1,0 +1,37 @@
+{
+  "slug": "assurance-auto-hausse-tarif-2027-role-bonus-malus",
+  "titre": "Assurance auto : hausse de tarif en 2027 et rôle du bonus‑malus",
+  "chapeau": "Les primes d’assurance automobile devraient augmenter de 3,5 % à 4,5 % en 2027 selon les prévisions des cabinets spécialisés. Le système bonus‑malus peut atténuer cette hausse, mais son efficacité dépend du coefficient du conducteur.",
+  "corps": "## Hausse prévue des primes auto en 2027\nLes cabinets Addactis et Facts & Figures anticipent une progression de 3 % à 4,5 % des tarifs d’assurance automobile pour 2027. Le coût moyen des réparations a déjà progressé de 4,1 % sur les douze derniers mois, ce qui alimente la hausse des primes pures. Dans une simulation réalisée par le comparateur LeLynx, le tarif de base passe de 800 € à 832 € lorsqu’il est relevé de 4 %.\n\n## Le bonus‑malus peut compenser, mais pas toujours\nLe bonus‑malus repose sur le coefficient du conducteur. Un assuré avec un coefficient de 1 paie 100 % du nouveau tarif : 832 €. Après une année sans accident responsable, son coefficient descend à 0,95, ce qui ramène la prime à 790,40 €, soit une économie de 9,60 €. Sans hausse, le même bonus aurait généré une économie de 40 €, la majoration de 4 % ayant donc absorbé 30,40 €.\n\nÀ l’inverse, un conducteur déjà à 0,5 (le minimum du barème) paie la moitié du nouveau tarif, soit 416 €, soit 16 € de plus que l’an passé. Le calcul du bonus‑malus s’appuie sur les sinistres survenus du 1 novembre 2025 au 31 octobre 2026 pour un contrat arrivant à échéance le 31 décembre 2026. Ainsi, un accident responsable en décembre peut impacter la prime de l’année suivante.\n\n## Options pour limiter la facture\nLes assureurs peuvent répercuter une contribution de 0,8 % des primes pour la garantie contre les émeutes. Pour une prime hors taxes de 300 €, cela représente 2,40 €. De plus, la contribution au Fonds de garantie des victimes du terrorisme passe de 6,50 € à 8,50 € par an, une hausse applicable aux contrats d’habitation et d’auto.\n\nAprès douze mois de contrat, l’assuré peut résilier son assurance auto ou habitation à tout moment, sans frais. Il est donc recommandé de comparer la nouvelle prime avec celle de 2026, de demander des devis aux garanties équivalentes et, le cas échéant, de procéder à la résiliation. Vérifier la mention « prix fixe » ou « indexé » sur le contrat permet d’identifier les offres non affectées par l’indexation.\n\n## Que faire concrètement\n- Reprendre le relevé de votre coefficient et calculer la prime attendue avec le nouveau tarif.\n- Solliciter au moins trois devis auprès d’assureurs différents, en conservant les mêmes garanties et franchises.\n- Si la nouvelle offre reste plus élevée, résilier le contrat en respectant le préavis prévu, sans frais.\n- En cas de doute, contacter le médiateur de l’assurance, dont les coordonnées sont disponibles sur le site de la DGCCRF.",
+  "mots_cles": [
+    "assurance auto",
+    "prime",
+    "bonus-malus",
+    "hausse tarifaire"
+  ],
+  "rubrique": "banque-assurance",
+  "publie_le": "2026-12-31T10:18:55+00:00",
+  "photo": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/40/Kuala_Lumpur%2C_Digital_River_ePassporte_card%2C_Malaysia.jpg/1280px-Kuala_Lumpur%2C_Digital_River_ePassporte_card%2C_Malaysia.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "credit": "Vyacheslav Argenberg",
+    "licence": "CC BY 4.0",
+    "licence_url": "https://creativecommons.org/licenses/by/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Kuala_Lumpur,_Digital_River_ePassporte_card,_Malaysia.jpg",
+    "legende": "Digital River ePassporte bank card. Kuala Lumpur International Airport (KLIA), Malaysia.",
+    "source": "Wikimedia Commons",
+    "cle": "commons:File:Kuala Lumpur, Digital River ePassporte card, Malaysia.jpg"
+  },
+  "sources": [
+    {
+      "media": "L'Automobiliste",
+      "titre": "Votre bonus peut-il effacer la hausse de l’assurance auto en 2027 ?",
+      "url": "https://lautomobiliste.fr/31/12/2026/assurance-auto-2027-bonus-hausse-prime/"
+    },
+    {
+      "media": "Stéphane Larue",
+      "titre": "Assurances, timbres, TGV : les hausses 2027 que vous pouvez encore limiter",
+      "url": "https://stephanelarue.com/assurances-timbres-tgv-les-hausses-2027-que-vous-pouvez-encore-limiter/"
+    }
+  ],
+  "modele": "groq/openai/gpt-oss-120b"
+}

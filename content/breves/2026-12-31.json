@@ -70,5 +70,32 @@
     "titres_sources": [
       "Vous touchez le RSA et avez un Livret A ? Le seul montant du livret à déclarer à la Caf"
     ]
+  },
+  {
+    "titre": "Rappel de produits muduff (celio) contaminés aux PFAS",
+    "texte": "Des analyses ont détecté des substances de la famille des PFAS dans le muduff (celio) à des concentrations supérieures aux limites européennes, exposant les consommateurs à un risque sanitaire. Le produit est rappelé par les autorités.",
+    "rubrique": "rappels-produits",
+    "publie_le": "2026-12-31T10:19:01+00:00",
+    "titres_sources": [
+      "Rappel : muduff (celio)"
+    ]
+  },
+  {
+    "titre": "Plafond des frais bancaires de succession passe à 872 euros en 2027",
+    "texte": "À compter du 1er janvier 2027, le plafond des frais bancaires appliqués lors du traitement d’une succession devrait être porté de 857 à 872 euros. Cette revalorisation concerne la clôture des comptes et produits du défunt.",
+    "rubrique": "banque-assurance",
+    "publie_le": "2026-12-31T10:19:01+00:00",
+    "titres_sources": [
+      "Frais bancaires : le plafond des frais lors du traitement d'une succession passe de 857 euros à 872 euros le 1er janvier"
+    ]
+  },
+  {
+    "titre": "Loi de finances 2027 : résiliation anticipée des contrats solaires",
+    "texte": "Le Conseil constitutionnel a validé la loi de finances 2027 publiée au Journal officiel. Les mesures les plus contestées, dont la résiliation anticipée des contrats garantissant aux producteurs d’électricité solaire, n’ont pas fait l’objet d’une censure malgré un nombre record de recours.",
+    "rubrique": "energie",
+    "publie_le": "2026-12-31T10:19:01+00:00",
+    "titres_sources": [
+      "Validée par le Conseil constitutionnel, la loi de finances pour 2027 publiée au « Journal officiel »"
+    ]
   }
 ]
