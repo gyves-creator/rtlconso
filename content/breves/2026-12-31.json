@@ -248,5 +248,23 @@
     "titres_sources": [
       "Faites attention si vous comptiez consommer ce produit durant le réveillon: Delhaize le rappelle en raison d'une date de péremption incorrecte"
     ]
+  },
+  {
+    "titre": "Fin du tarif garanti pour les panneaux solaires 2006-2010",
+    "texte": "Le Conseil constitutionnel a validé mercredi la résiliation des contrats de rachat d’électricité solaire signés entre 2006 et 2010. Les particuliers dont les panneaux ont été installés durant cette période perdront, à partir de 2027, le tarif garanti, parfois fixé à 0,58 € / kWh.",
+    "rubrique": "energie",
+    "publie_le": "2026-12-31T18:48:39+00:00",
+    "titres_sources": [
+      "Les particuliers équipés de panneaux solaires entre 2006 et 2010 perdront leur tarif garanti en 2027, parfois 0,58 euro le kWh"
+    ]
+  },
+  {
+    "titre": "Free n’accepte que deux modes de retour de la Freebox après résiliation",
+    "texte": "Après une résiliation, la Freebox ne peut être remise en boutique, Free ne proposant que l’envoi par colis avec bon de retour ou le dépôt en point relais. Le délai, les frais applicables à chaque boîtier et la preuve de dépôt doivent être conservés.",
+    "rubrique": "droits-consommateurs",
+    "publie_le": "2026-12-31T18:48:39+00:00",
+    "titres_sources": [
+      "Résiliation Freebox : ne rapportez pas la box en boutique, Free n'accepte que deux façons de la rendre"
+    ]
   }
 ]
