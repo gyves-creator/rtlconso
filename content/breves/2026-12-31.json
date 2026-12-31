@@ -198,5 +198,27 @@
     "titres_sources": [
       "Carburant : ce candidat à la présidentielle veut baisser le prix de 17 centimes"
     ]
+  },
+  {
+    "titre": "Nouvelles mentions obligatoires sur factures d’énergie dès 2027",
+    "texte": "À compter du 1 janvier 2027, les fournisseurs d’électricité et de gaz devront afficher de nouvelles mentions obligatoires, dont les données du compteur Linky, pour faciliter la comparaison des dépenses. Le site gratuit Fursac aide à décoder ces factures.",
+    "rubrique": "energie",
+    "publie_le": "2026-12-31T15:48:40+00:00",
+    "titres_sources": [
+      "Électricité en février : combien en plus sur votre facture ?",
+      "Gaz, DPE, électricité : ces changements majeurs au 1er janvier qui vont bouleverser vos factures et la valeur de votre logement",
+      "Dès vendredi, votre facture d’électricité et de gaz devra afficher ces nouvelles informations",
+      "Fursac : un site gratuit pour décrypter vos factures d'électricité et optimiser votre consommation"
+    ]
+  },
+  {
+    "titre": "Immobilier 2026 : baisse de 4,1 % des prix réels",
+    "texte": "En 2026, les prix de l’immobilier ont reculé de 4,1 % en termes réels, soit 1,3 % en valeur nominale, tandis que près de 930 000 transactions sont attendues. Cette évolution rend l’achat plus difficile malgré la baisse des prix.",
+    "rubrique": "prix-pouvoir-achat",
+    "publie_le": "2026-12-31T15:48:40+00:00",
+    "titres_sources": [
+      "Immobilier 2026 : les prix ont reculé de 4,1 % après inflation, pourquoi acheter reste difficile",
+      "Immobilier 2026 : les prix ont reculé de 4,1 % après inflation, pourquoi acheter reste difficile"
+    ]
   }
 ]
