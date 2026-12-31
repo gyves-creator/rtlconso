@@ -1,0 +1,33 @@
+{
+  "slug": "rappel-filets-poisson-salade-harengs-listeria",
+  "titre": "Rappel de filets de poisson et de salade de harengs pour listeria",
+  "chapeau": "Deux produits alimentaires sont retirés du marché en raison de la présence de Listeria monocytogenes. Les rappels concernent des filets de poisson de la marque Seko et une salade de harengs de Saint Nicolas Gourmet.",
+  "corps": "## Filets de poisson Seko rappelés dans 13 départements\nLe produit concerné est le filet de poisson « filety sledziowe » commercialisé sous la marque Seko. Le lot identifié porte le code $327k0$date limite de consommation$2027-02-21$ et était disponible dans les départements des Alpes-Maritimes, Charente-Maritime, Gard, Haute-Garonne, Isère, Loire, Nord, Hautes-Pyrénées, Rhône, Var, Vaucluse, Haute-Vienne et Val-de-Marne. La présence de Listeria monocytogenes, responsable de la listériose, a conduit les autorités sanitaires à recommander de ne plus consommer ni utiliser le produit. Les personnes ayant déjà consommé le produit et présentant fièvre, maux de tête ou courbatures sont invitées à consulter leur médecin.\n\n## Salade de harengs Saint Nicolas Gourmet rappelée en Côte-d'Or\nLa salade de harengs de la marque Saint Nicolas Gourmet, commercialisée sous les références dlc 31/12/2026 et dlc 03/01/2027, a été rappelée suite à la détection de Listeria monocytogenes. Le lot concerné porte le code 3700502001013$dlc 31/12/2026 dlc 03/01/2027$date limite de consommation$2026-12-31$2027-01-03 et était vendue dans les magasins Intermarché Les Saverney, Drapeau et Université situés en Côte-d'Or. Le rappel, effectif depuis le 23 décembre 2026, impose de ne plus consommer le produit et de le détruire. Les mêmes consignes sanitaires s’appliquent : consulter un médecin en cas de fièvre, maux de tête ou courbatures, surtout pour les femmes enceintes, les personnes immunodéprimées et les seniors. Le fabricant propose un remboursement du produit rappelé.\n\nLes consommateurs concernés sont invités à rapporter les produits aux points de vente ou à contacter le service client du fabricant pour obtenir le remboursement prévu.",
+  "mots_cles": [
+    "listeria",
+    "rappel",
+    "alimentation",
+    "filet de poisson",
+    "salade de harengs"
+  ],
+  "rubrique": "rappels-produits",
+  "publie_le": "2026-12-31T13:17:14+00:00",
+  "photo": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/24/Extra_%28Coop_supermarket%29_Bergen_Storsenter_Norway_2017-11-16_snacks_aisle_distorted_panorama.jpg/1280px-Extra_%28Coop_supermarket%29_Bergen_Storsenter_Norway_2017-11-16_snacks_aisle_distorted_panorama.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "credit": "Wolfmann",
+    "licence": "CC BY-SA 4.0",
+    "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Extra_(Coop_supermarket)_Bergen_Storsenter_Norway_2017-11-16_snacks_aisle_distorted_panorama.jpg",
+    "legende": "Snacks, paper products, etc. in Extra (Coop supermarket), Bergen Storsenter, Norway. Distorted panorama photo, October 2017.",
+    "source": "Wikimedia Commons",
+    "cle": "commons:File:Extra (Coop supermarket) Bergen Storsenter Norway 2017-11-16 snacks aisle distorted panorama.jpg"
+  },
+  "sources": [
+    {
+      "media": "RappelConso (gouvernement)",
+      "titre": "Rappel : filety sledziowe (seko)",
+      "url": "https://rappel.conso.gouv.fr/fiche-rappel/24540/interne"
+    }
+  ],
+  "modele": "groq/openai/gpt-oss-120b"
+}

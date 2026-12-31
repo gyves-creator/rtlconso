@@ -1,0 +1,33 @@
+{
+  "slug": "prix-repere-gaz-monte-3-9-janvier-12-moyenne",
+  "titre": "Le prix repère du gaz monte de 3,9 % en janvier, +12 € en moyenne",
+  "chapeau": "Le prix repère du gaz a progressé de 3,9 % en janvier, passant de 206,26 € à 214,37 € le mégawattheure. La Commission de régulation de l'énergie (CRE) estime que cette hausse se traduit en moyenne par 12 € TTC supplémentaires sur les factures des clients indexés.",
+  "corps": "## Hausse de 3,9 % du prix repère en janvier\nLe 1er janvier, le prix repère du gaz a augmenté de 3,9 %, atteignant 214,37 € TTC/MWh contre 206,26 € en décembre. Cette évolution coïncide avec l’interdiction, par l’Union européenne, des importations de gaz naturel liquéfié russe sous les anciens contrats de long terme.\n\n## Méthodologie de la CRE\nLa CRE a fixé le niveau des achats de gaz de janvier au 30 novembre, date à laquelle les stocks ne pouvaient plus influer sur le calcul. Les cotations de deux contrats sur la Bourse européenne de l’énergie (EEX) ont été utilisées : 80 % du poids pour le contrat de janvier et 20 % pour le contrat couvrant le premier trimestre 2027. Ces pondérations ne concernent qu’une composante du prix ; les réseaux, les taxes et les obligations des fournisseurs (économies d’énergie, biogaz) sont facturés séparément et ont également évolué en janvier. La CRE attribue la hausse aux prix de marché, sans isoler l’impact précis de l’embargo.\n\n## Impact moyen de 12 € sur les factures\nPour les ménages dont le contrat suit le prix repère, la CRE chiffre une augmentation moyenne de 12 € TTC en janvier. Dans la zone GRDF, le kilowattheure du profil chauffage est de 0,17708 € TTC. Avec une consommation de 1 500 kWh sur le mois, le coût de la consommation s’élève à 265,62 €, auquel s’ajoute une part d’abonnement de 30,07 €, soit un total de 295,69 €. En appliquant le repère moyen global, la facture aurait atteint 321,56 €, soit près de 26 € de plus, du fait d’un mélange de profils de consommation dans le calcul du repère.",
+  "mots_cles": [
+    "gaz",
+    "prix repère",
+    "CRE",
+    "augmentation",
+    "facture"
+  ],
+  "rubrique": "energie",
+  "publie_le": "2026-12-31T13:18:06+00:00",
+  "photo": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e9/Electricians_fixing_electricity_meter_3.jpg/1280px-Electricians_fixing_electricity_meter_3.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "credit": "Jeromi Mikhael",
+    "licence": "CC0",
+    "licence_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "page": "https://commons.wikimedia.org/wiki/File:Electricians_fixing_electricity_meter_3.jpg",
+    "legende": "Electricians fixing electricity meter",
+    "source": "Wikimedia Commons",
+    "cle": "commons:File:Electricians fixing electricity meter 3.jpg"
+  },
+  "sources": [
+    {
+      "media": "Economie Matin",
+      "titre": "Le prix repère du gaz grimpe de 3,9 % en janvier. Est-ce l’effet de l’embargo ?",
+      "url": "https://www.economiematin.fr/prix-gaz-janvier-2027-facture-gnl-russe"
+    }
+  ],
+  "modele": "groq/openai/gpt-oss-120b"
+}
