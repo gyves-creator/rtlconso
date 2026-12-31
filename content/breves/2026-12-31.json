@@ -16,5 +16,14 @@
     "titres_sources": [
       "Prix du carburant - L’État promet de préserver le pouvoir d’achat"
     ]
+  },
+  {
+    "titre": "Un service public gratuit en ligne pour lutter contre les cybermenaces",
+    "texte": "Le gouvernement lance un service public gratuit en ligne pour aider les victimes d'arnaques, de piratages ou de virus. Accessible 24 h/24, le site propose un diagnostic et des conseils pour réagir face aux cybermenaces.",
+    "rubrique": "arnaques-litiges",
+    "publie_le": "2026-12-31T06:48:50+00:00",
+    "titres_sources": [
+      "Menaces cyber : ce service public gratuit vous aide en cas d'arnaque ou de piratage"
+    ]
   }
 ]
