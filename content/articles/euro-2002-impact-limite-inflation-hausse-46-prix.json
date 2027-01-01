@@ -1,0 +1,33 @@
+{
+  "slug": "euro-2002-impact-limite-inflation-hausse-46-prix",
+  "titre": "L'euro de 2002 : impact limité sur l'inflation mais hausse de 46 % des prix",
+  "chapeau": "L'introduction de l'euro le 1er janvier 2002 n'a entraîné qu'une hausse marginale de l'inflation, alors que les prix à la consommation ont progressé de 46 % jusqu'en 2025. Selon l'Insee, l'effet direct du passage à l'euro se situe entre 0,1 et 0,2 point, tandis que le ressenti des ménages reste supérieur aux chiffres officiels.",
+  "corps": "Le 1er janvier 2002, les pièces et billets en euros sont entrés dans les porte-monnaies français, marquant la fin progressive du franc dans les caisses.\n\n## Effet mesuré du passage à l'euro\nD'après l'Insee, l'impact immédiat du basculement sur l'inflation a été très limité, estimé entre 0,1 et 0,2 point en janvier 2002. Les services ont enregistré un supplément de 0,56 point, notamment dans les hôtels, cafés et restaurants. Sur la période 2002‑2016, l'inflation annuelle moyenne s'est élevée à 1,4 %, contre 2,1 % pour la période 1986‑2001, la zone euro affichant 1,7 % sur la même tranche.\n\n## Évolution des prix de 2002 à 2025\nSur l'ensemble de la période 2002‑2025, les prix à la consommation ont augmenté de 46 % selon les mêmes données de l'Insee. Cette hausse s'est construite progressivement, année après année, et a érodé le pouvoir d'achat des ménages dont l'épargne n'a pas suivi le même rythme.\n\n## Inflation ressentie versus inflation officielle\nL'Insee a constaté un écart persistant entre l'inflation mesurée et le ressenti des ménages. L'indice officiel pèse chaque dépense selon sa part dans le budget moyen et intègre des produits dont les prix ont baissé, moins visibles pour le consommateur. En revanche, le ressenti dépend du panier de dépenses propre à chaque foyer : un ménage qui consomme fréquemment à l'extérieur ou qui se déplace beaucoup perçoit une inflation plus forte que la moyenne.\n\nLes consommateurs souhaitant suivre l'évolution de leur pouvoir d'achat peuvent consulter régulièrement les publications de l'Insee, qui détaillent à la fois l'inflation officielle et les composantes du panier de dépenses.",
+  "mots_cles": [
+    "euro",
+    "inflation",
+    "prix à la consommation",
+    "pouvoir d'achat",
+    "Insee"
+  ],
+  "rubrique": "prix-pouvoir-achat",
+  "publie_le": "2027-01-01T13:19:26+00:00",
+  "photo": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d3/Supermarket_checkout_Tegut_Tauberbischofsheim_4.jpg/1280px-Supermarket_checkout_Tegut_Tauberbischofsheim_4.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "credit": "Triplec85",
+    "licence": "CC BY-SA 4.0",
+    "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Supermarket_checkout_Tegut_Tauberbischofsheim_4.jpg",
+    "legende": "Supermarket checkout Tegut Tauberbischofsheim",
+    "source": "Wikimedia Commons",
+    "cle": "commons:File:Supermarket checkout Tegut Tauberbischofsheim 4.jpg"
+  },
+  "sources": [
+    {
+      "media": "JeChange",
+      "titre": "Il y a 25 ans, les pièces en euros arrivaient dans les porte-monnaies : ce que ça a vraiment changé sur les prix",
+      "url": "https://www.jechange.fr/banques/news/passage-euro-25-ans-pieces-billets-2002-prix-inflation"
+    }
+  ],
+  "modele": "groq/openai/gpt-oss-120b"
+}
