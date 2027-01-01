@@ -1,0 +1,32 @@
+{
+  "slug": "rappel-assiette-verre-carrefour-home-risque-casse",
+  "titre": "Rappel d'une assiette en verre Carrefour Home – risque de casse",
+  "chapeau": "Une assiette plate en verre transparente de 25 cm, commercialisée depuis septembre 2026, fait l'objet d'un rappel national. Le produit présente un danger de rupture lorsqu'il est exposé à des aliments chauds, pouvant entraîner des blessures.",
+  "corps": "## Assiette en verre 25 cm rappelée pour risque de casse\nLe dispositif de vaisselle, identifié sous la référence **ho285458** et distribué par la chaîne **Carrefour**, est concerné par un rappel officiel. Tous les lots portant le code **3617702987415** sont visés, sans distinction de sous‑lot. La commercialisation a débuté le **1 septembre 2026** et le produit était disponible dans l'ensemble du territoire français via les points de vente Carrefour.\n\n## Motif du rappel et danger encouru\nSelon la fiche officielle, le verre de l'assiette peut se fissurer ou se briser au contact d'aliments chauds. Cette rupture expose l'utilisateur à un risque de coupure ou de blessure.\n\n## Consignes aux consommateurs\nLes utilisateurs sont invités à cesser immédiatement l'usage de l'assiette. Le produit doit être rapporté au point de vente où il a été acheté afin d'obtenir un **remboursement**. Aucun autre geste n'est requis ; le fabricant ne propose pas de réparation ou d'échange.\n\n## Démarches à suivre\nPour se faire rembourser, le consommateur doit se rendre dans le magasin Carrefour le plus proche, présenter le produit ainsi que la preuve d'achat si possible, et solliciter le service client. Le remboursement sera effectué selon les modalités habituelles du magasin.\n\nCe rappel, publié le **31 décembre 2026**, s'inscrit dans le dispositif de suivi de la sécurité des biens de consommation coordonné par la Direction générale de la concurrence, de la consommation et de la répression des fraudes (DGCCRF). Les autorités invitent les usagers à rester vigilants et à signaler tout problème similaire via la plateforme **SignalConso** si nécessaire.",
+  "mots_cles": [
+    "rappel",
+    "assiette",
+    "verre",
+    "Carrefour",
+    "sécurité"
+  ],
+  "rubrique": "rappels-produits",
+  "publie_le": "2027-01-01T06:19:06+00:00",
+  "photo": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/97/Crossroad_in_winter_2.jpg/1280px-Crossroad_in_winter_2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "credit": "Victor Vizu .",
+    "licence": "CC BY-SA 3.0",
+    "licence_url": "https://creativecommons.org/licenses/by-sa/3.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Crossroad_in_winter_2.jpg",
+    "legende": "Crossroad in winter. Kharkov City.",
+    "source": "Wikimedia Commons"
+  },
+  "sources": [
+    {
+      "media": "RappelConso (gouvernement)",
+      "titre": "Rappel : assiette plate en verre transparente 25 cm (carrefour home)",
+      "url": "https://rappel.conso.gouv.fr/fiche-rappel/24539/interne"
+    }
+  ],
+  "modele": "groq/openai/gpt-oss-120b"
+}

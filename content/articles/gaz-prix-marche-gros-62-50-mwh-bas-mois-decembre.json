@@ -1,0 +1,32 @@
+{
+  "slug": "gaz-prix-marche-gros-62-50-mwh-bas-mois-decembre",
+  "titre": "Gaz : le prix du marché de gros à 62,50 €/MWh, le plus bas du mois de décembre",
+  "chapeau": "Le prix du gaz sur le marché de gros a atteint 62,50 €/MWh le 31 décembre, son niveau le plus bas depuis un mois. Le prix repère, indicateur de référence, devrait repartir à la hausse dès janvier, ce qui soulève la question du moment où la baisse se traduira sur les factures des foyers.",
+  "corps": "## 62,50 €/MWh : le plus bas du mois de décembre\nLe 31 décembre, le tarif du gaz sur le marché de gros s’est établi à 62,50 €/MWh, selon les données publiées par le suivi des cours. Il s’agit du niveau le plus bas enregistré au cours du mois de décembre, marquant une décélération par rapport aux valeurs observées les semaines précédentes.\n\n## Le prix repère du gaz en hausse en janvier\nParallèlement à ce creux, les analystes du secteur signalent une remontée du prix repère du gaz (PEG) prévue pour le mois de janvier. Le PEG, qui sert de référence aux contrats d’approvisionnement, influence directement le calcul des tarifs appliqués aux consommateurs, notamment dans le cadre des offres indexées sur le marché de gros.\n\n## Impact potentiel sur les factures des ménages\nLorsque le PEG augmente, les fournisseurs ajustent leurs tarifs selon les clauses contractuelles. Ainsi, même si le prix du gros a baissé en fin d’année, la hausse du PEG en début d’année peut retarder la visibilité de la baisse sur les factures. Les abonnés aux offres à prix fixe ne ressentiront pas immédiatement cet effet, tandis que ceux dont le contrat est indexé sur le PEG verront leurs prochains relevés évoluer en fonction du nouveau niveau de référence.\n\n## Que faire pour suivre l’évolution du prix du gaz ?\nLes consommateurs peuvent consulter régulièrement le site de leur fournisseur ou les plateformes de suivi des cours de l’énergie afin de vérifier l’évolution du PEG. En cas de doute, il est recommandé de contacter le service client pour connaître la date d’application du prochain ajustement tarifaire. Les personnes souhaitant comparer les offres peuvent se tourner vers le médiateur de l’énergie ou les associations de consommateurs pour obtenir des conseils personnalisés.",
+  "mots_cles": [
+    "gaz",
+    "prix du gros",
+    "prix repère",
+    "facture énergie",
+    "PEG"
+  ],
+  "rubrique": "energie",
+  "publie_le": "2027-01-01T06:18:49+00:00",
+  "photo": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/0/06/Gas-natural.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "credit": "CARLOS534",
+    "licence": "CC BY-SA 4.0",
+    "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Gas-natural.jpg",
+    "legende": "natural gas",
+    "source": "Wikimedia Commons"
+  },
+  "sources": [
+    {
+      "media": "Selectra",
+      "titre": "Prix du gaz au plus bas depuis un mois sur les marchés : le niveau exact du PEG ce 31 décembre",
+      "url": "https://selectra.info/energie/actualites/prix-gaz/2026-12-31"
+    }
+  ],
+  "modele": "groq/openai/gpt-oss-120b"
+}
