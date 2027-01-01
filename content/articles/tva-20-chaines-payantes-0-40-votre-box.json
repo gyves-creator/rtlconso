@@ -1,0 +1,33 @@
+{
+  "slug": "tva-20-chaines-payantes-0-40-votre-box",
+  "titre": "TVA à 20 % sur les chaînes payantes : +0,40 € sur votre box",
+  "chapeau": "Le gouvernement a décidé de porter la TVA des chaînes de télévision payantes de 10 % à 20 %. Cette hausse devrait se traduire par un supplément d’environ quarante centimes par mois sur les offres « triple play ».",
+  "corps": "Le taux de TVA appliqué aux services de télévision inclus dans les box Internet passe de 10 % à 20 %, le même niveau que la plupart des biens et services. Selon comment-economiser.fr, la mesure devrait rapporter près de 300 millions d’euros aux caisses de l’État d’ici 2027.\n\n## Un surcoût de 0,40 € mensuel estimé\n\nDans les forfaits combinant Internet, téléphonie fixe et télévision, la partie TV était auparavant taxée à 10 %. Le doublement de la TVA entraîne une hausse d’environ 9,1 % du prix TTC de cette portion. Si la part TV est évaluée à 5 €, le passage à 20 % de TVA augmente cette ligne d’environ 45 centimes, soit globalement une hausse d’environ quarante centimes par mois sur la facture totale. Les bouquets sportifs ou thématiques, comme beIN Sports ou DAZN, seront concernés, tandis que les services de streaming déjà taxés à 20 % (Netflix, Disney+, Amazon Prime Video) resteront inchangés.\n\n## Réactions des opérateurs et options pour les abonnés\n\nLe groupe Canal+ a dénoncé un alourdissement fiscal qui pourrait réduire ses marges. Les quatre grands fournisseurs (Orange, Free, Bouygues Telecom, SFR) n’ont pas encore indiqué leur choix. Trois scénarios sont envisagés : absorber le coût, le répercuter intégralement sur la facture ou l’utiliser comme prétexte pour augmenter les forfaits de façon plus large. Les abonnés disposant de chaînes payantes sont les premiers concernés, mais tous les foyers équipés d’une box avec décodeur doivent rester vigilants.\n\n**À faire** : surveiller les prochaines factures et les courriels d’information contractuelle. En cas de doute, contacter le service client de son opérateur pour préciser l’impact de la nouvelle TVA et demander, le cas échéant, un ajustement ou une explication détaillée.",
+  "mots_cles": [
+    "TVA",
+    "box Internet",
+    "chaînes payantes",
+    "facturation",
+    "opérateurs télécom"
+  ],
+  "rubrique": "telecoms",
+  "publie_le": "2027-01-01T15:19:25+00:00",
+  "photo": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/08/Wi-fi_router_in_North_York_Centre_station.jpg/1280px-Wi-fi_router_in_North_York_Centre_station.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "credit": "Al12si",
+    "licence": "CC BY-SA 4.0",
+    "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Wi-fi_router_in_North_York_Centre_station.jpg",
+    "legende": "A typical wi-fi router in Toronto subway stations",
+    "source": "Wikimedia Commons",
+    "cle": "commons:File:Wi-fi router in North York Centre station.jpg"
+  },
+  "sources": [
+    {
+      "media": "mcetv.ouest-france",
+      "titre": "La TVA sur la télévision pourrait faire grimper votre box Internet d’une quarantaine de centimes",
+      "url": "https://mcetv.ouest-france.fr/2027/tva-television-hausse-prix-box-internet/"
+    }
+  ],
+  "modele": "groq/openai/gpt-oss-120b"
+}
