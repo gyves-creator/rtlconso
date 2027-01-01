@@ -1,0 +1,32 @@
+{
+  "slug": "frais-succession-bancaire-plafonnes-872-2027",
+  "titre": "Frais de succession bancaire plafonnés à 872 € dès 2027",
+  "chapeau": "À compter du 1er janvier 2027, les établissements bancaires peuvent facturer jusqu’à 872 € pour la clôture des comptes d’un défunt. Le tarif repose sur un taux de 1 % appliqué à la somme totale dès qu’elle dépasse 10 000 €.",
+  "corps": "## Frais plafonnés à 872 € dès le 1er janvier 2027\nLes banques françaises pourront prélever, pour la gestion d’une succession, un montant maximal de 872 €, selon le décret du 28 décembre 2026 publié le 31 décembre. Ce plafond remplace celui de 857 € en vigueur en 2026. Le calcul s’appuie sur un taux de 1 % de la valeur totale des comptes courants, livrets et épargne logement, dès que le solde excède 10 000 €. Ainsi, un héritage de 40 000 € peut entraîner des frais de 400 €, alors qu’un patrimoine inférieur à 10 000 € reste gratuit.\n\n## Conditions d’application du nouveau tarif\nLe taux de 1 % s’applique à chaque établissement où le défunt détenait des comptes. Si plusieurs banques sont concernées, chaque institution facture ses propres frais, dans la limite du plafond de 872 €. Les actions et le plan d’épargne en actions (PEA) ne sont pas inclus dans ce calcul et peuvent faire l’objet de facturations séparées. Le dispositif découle de la loi entrée en vigueur le 13 novembre 2025, qui interdisait auparavant toute facturation dans trois cas de succession simple. Le Conseil constitutionnel a annulé cette interdiction le 19 juin 2026, estimant qu’elle portait une atteinte excessive à la liberté des banques, tout en maintenant le plafond de 1 %.\n\n## Banques concernées et évolution des tarifs\nLes brochures tarifaires publiées au 1er janvier 2027 indiquent que les cinq principaux réseaux bancaires – dont BNP Paribas, LCL, CIC et la Caisse d’Épargne Île‑de‑France – appliquent désormais ce nouveau barème. Les successions modestes restent gratuites tant que le solde total ne dépasse pas 10 000 €. Les établissements qui facturaient auparavant rien dans le cadre d’une succession simple, comme le CIC et la Caisse d’Épargne Île‑de‑France, ont supprimé ces lignes de leurs grilles tarifaires.\n\n## Que faire en cas de frais de succession ?\nLes héritiers peuvent consulter la notice tarifaire fournie par chaque banque ou solliciter le service client pour obtenir le détail du calcul. En cas de désaccord, il est possible de saisir le médiateur bancaire ou de déposer une réclamation auprès de l’Autorité de contrôle prudentiel et de résolution (ACPR).",
+  "mots_cles": [
+    "frais succession",
+    "banque",
+    "plafond",
+    "décret",
+    "succession simple"
+  ],
+  "rubrique": "banque-assurance",
+  "publie_le": "2027-01-01T10:18:46+00:00",
+  "photo": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/34/Italiens12.jpg/1280px-Italiens12.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "credit": "Boubloub",
+    "licence": "CC BY-SA 4.0",
+    "licence_url": "https://creativecommons.org/licenses/by-sa/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Italiens12.jpg",
+    "legende": "Building at 16, boulevard des Italiens in Paris, registered head office of BNP Paribas",
+    "source": "Wikimedia Commons"
+  },
+  "sources": [
+    {
+      "media": "JeChange",
+      "titre": "Compte d'un défunt : les frais de la banque plafonnés à 872 € dès le 1er janvier",
+      "url": "https://www.jechange.fr/banques/news/compte-defunt-frais-banque-plafond-872-euros-1er-janvier-2027"
+    }
+  ],
+  "modele": "groq/openai/gpt-oss-120b"
+}
