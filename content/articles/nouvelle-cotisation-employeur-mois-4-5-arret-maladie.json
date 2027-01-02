@@ -1,0 +1,32 @@
+{
+  "slug": "nouvelle-cotisation-employeur-mois-4-5-arret-maladie",
+  "titre": "Nouvelle cotisation employeur pour les mois 4 et 5 d'arrêt maladie",
+  "chapeau": "À compter du 1er janvier 2027, les employeurs doivent financer une cotisation de solidarité pour les quatrième et cinquième mois d'incapacité de travail. Cette mesure s’ajoute aux garanties déjà existantes et s’accompagne d’un renforcement de la parité femmes‑hommes dans les hautes fonctions de l’administration fédérale.",
+  "corps": "## Solidarité employeur pour les mois 4 et 5 d'incapacité\nDepuis le 1er janvier 2027, une cotisation de solidarité renforcée, à charge des employeurs, s’applique aux quatrième et cinquième mois d’arrêt maladie. Le dispositif complète la règle actuelle : l’employeur verse un salaire garanti pendant le premier mois, puis la mutualité prend le relais à partir du deuxième mois en versant des indemnités calculées selon la rémunération et la situation familiale du travailleur.\n\n## Parité obligatoire dans les hautes fonctions fédérales\nUne nouvelle règle impose qu’aucun genre ne puisse occuper plus de 60 % des postes de management et des fonctions nommées aux niveaux A3, A4 et A5 de l’administration fédérale. Le taux minimal de femmes dans ces fonctions est fixé à 40 % dès 2027. Pour les comités de direction des entreprises publiques Bpost, Proximus, la SNCB, Infrabel et Skeyes, le pourcentage minimal est de 33 %.\n\n## Ce que doivent vérifier les salariés\nLes salariés en arrêt maladie doivent s’assurer que leur employeur applique la nouvelle cotisation à partir du quatrième mois d’incapacité. En cas de doute, ils peuvent se rapprocher du service des ressources humaines ou du représentant du personnel pour obtenir les modalités de versement.\n\n## Déclaration simplifiée du congé de deuil\nPar ailleurs, la procédure de congé de deuil pour les fonctionnaires fédéraux a été simplifiée : une simple déclaration sur l’honneur suffit désormais, même en l’absence de déclaration préalable de la grossesse. « C’est une injustice que nous réparons », a déclaré la ministre de l’Action et de la Modernisation publiques Vanessa Matz.",
+  "mots_cles": [
+    "arrêt maladie",
+    "cotisation employeur",
+    "parité femmes hommes",
+    "pouvoir d'achat",
+    "administration fédérale"
+  ],
+  "rubrique": "prix-pouvoir-achat",
+  "publie_le": "2027-01-02T10:18:50+00:00",
+  "photo": {
+    "url": "https://upload.wikimedia.org/wikipedia/commons/b/b3/Vanessa_Matz%2C_Belgian_Minister_for_Public_Action_and_Modernisation_-_2025_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+    "credit": "Lukasz Kobus / European Union, 2025 / EC - Audiovisual Service",
+    "licence": "CC BY 4.0",
+    "licence_url": "https://creativecommons.org/licenses/by/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Vanessa_Matz,_Belgian_Minister_for_Public_Action_and_Modernisation_-_2025_(cropped).jpg",
+    "legende": "On 23 July 2025, Andrius Kubilius , European Commissioner for Defence and Space, received the visit of Vanessa Matz , Belgian Minister for Public Action and Modernisation, responsible for Public Enter",
+    "source": "Wikimedia Commons"
+  },
+  "sources": [
+    {
+      "media": "Sudinfo.be",
+      "titre": "Argent, emploi, pouvoir d’achat : voici les changements qui vont influencer votre quotidien dès janvier 27",
+      "url": "https://www.sudinfo.be/id1247042/article/2027-01-02/argent-emploi-pouvoir-dachat-voici-les-changements-qui-vont-influencer-votre"
+    }
+  ],
+  "modele": "groq/openai/gpt-oss-120b"
+}
