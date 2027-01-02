@@ -1,0 +1,32 @@
+{
+  "slug": "cheque-energie-2027-envois-criteres-eligibilite-usage",
+  "titre": "Chèque énergie 2027 : envois, critères d’éligibilité et usage",
+  "chapeau": "Le chèque énergie destiné aux ménages modestes sera expédié dès le 14 janvier 2027. Son attribution repose sur le revenu fiscal de référence et le nombre d'unités de consommation du foyer, et son utilisation doit se faire auprès d'un fournisseur ou d'un vendeur agréé.",
+  "corps": "## Envoi du chèque énergie 2027 à partir du 14 janvier\nL’Agence de services et de paiement assurera la distribution du chèque énergie 2027 dès le 14 janvier. Les foyers déjà identifiés recevront le dispositif sans aucune démarche supplémentaire, soit sous forme papier, soit sous forme d’e‑Chèque pour les bénéficiaires ayant activé le service en ligne.\n\n## Critères d’éligibilité et calcul du droit\nL’éligibilité dépend du revenu fiscal de référence du foyer, déclaré il y a deux ans, et du nombre d’unités de consommation. Une unité correspond au premier déclarant, chaque deuxième personne compte pour 0,5 unité et chaque personne supplémentaire pour 0,3 unité. Par exemple, un couple avec deux enfants représente 2,1 unités, ce qui fixe le plafond de revenu fiscal de référence à 23 100 € pour 2026. Le plafond de revenu par unité était de 11 000 € en 2026. Le barème de 2026 prévoyait un montant compris entre 48 € et 277 €, avec une moyenne de 153 € pour les 4,5 millions de foyers bénéficiaires.\n\n## Utilisation du chèque : démarches et partenaires\nLe bénéficiaire peut vérifier son droit grâce au simulateur disponible sur le site officiel chequeenergie.gouv.fr, qui requiert l’avis d’impôt et une facture d’électricité mentionnant le numéro de point de livraison à 14 chiffres. Une fois le chèque reçu, il doit être présenté à un fournisseur d’électricité ou de gaz qui accepte le dispositif – tous les grands fournisseurs le font. Le chèque papier est envoyé au fournisseur accompagné d’une copie de facture récente ; TotalEnergies, par exemple, demande d’inscrire la référence client à neuf chiffres au dos du chèque. Pour le fioul, le bois ou d’autres combustibles, le chèque est remis directement au vendeur. Un locataire du parc social peut le transmettre à son bailleur pour régler les charges de chauffage, et les résidents de logement‑foyer conventionné à l’APL l’utilisent pour la redevance. L’e‑Chèque s’active en grattant le code confidentiel imprimé et en suivant les instructions du compte bénéficiaire.",
+  "mots_cles": [
+    "chèque énergie",
+    "éligibilité",
+    "aide énergie",
+    "consommation"
+  ],
+  "rubrique": "energie",
+  "publie_le": "2027-01-02T06:18:42+00:00",
+  "photo": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/2d/Electricians_fixing_electricity_meter_5.jpg/1280px-Electricians_fixing_electricity_meter_5.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "credit": "Jeromi Mikhael",
+    "licence": "CC0",
+    "licence_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "page": "https://commons.wikimedia.org/wiki/File:Electricians_fixing_electricity_meter_5.jpg",
+    "legende": "Electricians fixing electricity meter",
+    "source": "Wikimedia Commons",
+    "cle": "commons:File:Electricians fixing electricity meter 5.jpg"
+  },
+  "sources": [
+    {
+      "media": "Stéphane Larue",
+      "titre": "Chèque énergie : qui y a droit, quel montant et comment l’utiliser",
+      "url": "https://stephanelarue.com/cheque-energie-qui-y-a-droit-quel-montant-et-comment-lutiliser/"
+    }
+  ],
+  "modele": "groq/openai/gpt-oss-120b"
+}

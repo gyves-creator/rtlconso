@@ -1,0 +1,33 @@
+{
+  "slug": "taux-credit-immobilier-janvier-2027-pres-4-20-25-ans",
+  "titre": "Taux de crédit immobilier en janvier 2027 : près de 4 % pour 20‑et‑25 ans",
+  "chapeau": "Les taux moyens des prêts immobiliers affichent en ce début d’année un niveau proche de 4 % pour les durées de 20 et 25 ans. Parallèlement, le plafond d’usure applicable aux mêmes prêts a été relevé à 5,53 % à compter du 1er janvier 2027.",
+  "corps": "## Taux moyen de 3,66 % en novembre 2026\nSelon les dernières données de l’observatoire Crédit Logement CSA, le taux d’intérêt moyen des crédits immobiliers souscrits en novembre 2026 s’établit à 3,66 %. Cette hausse représente un bond de 18 points de base en l’espace d’un mois et place les taux de référence à proximité de 4 % pour les prêts amortis sur 20 ou 25 ans.\n\n## Prévisions pour décembre 2026 et début 2027\nLes courtiers anticipent un taux moyen d’environ 3,80 % pour les dossiers signés en décembre 2026. Cette évolution rappelle les niveaux observés au premier trimestre 2024, soulignant la reprise de la tendance à la hausse des coûts d’emprunt.\n\n## Nouveau plafond d’usure à 5,53 % pour les prêts de 20 ans et plus\nÀ compter du 1er janvier 2027, le taux d’usure, qui fixe la limite maximale du TAEG que les banques peuvent proposer, passe de 5,40 % à 5,53 % pour les crédits immobiliers d’une durée de 20 ans ou supérieure. Cette majoration s’applique à toutes les catégories de prêts immobiliers au cours du premier trimestre 2027, offrant ainsi une marge supplémentaire aux établissements prêteurs.\n\nLe taux de référence des obligations d’État françaises à 10 ans, qui influence indirectement les taux de crédit, a atteint 4,75 % le 30 décembre 2026, après une brève remontée à 4,40 % à la mi‑décembre. Les banques n’ont pas encore répercuté intégralement cette hausse sur leurs barèmes.\n\n## Astuce pour les emprunteurs\nLes assurés dont le coût de l’assurance emprunteur est élevé, notamment en raison de l’âge ou de l’état de santé, sont encouragés à comparer les offres afin de réduire le TAEG global et de limiter le risque de refus de financement.",
+  "mots_cles": [
+    "taux immobilier",
+    "usure",
+    "crédit logement",
+    "OAT 10 ans",
+    "assurance emprunteur"
+  ],
+  "rubrique": "banque-assurance",
+  "publie_le": "2027-01-02T06:19:29+00:00",
+  "photo": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ee/Kuala_Lumpur%2C_Digital_River_ePassporte_bank_card%2C_Malaysia.jpg/1280px-Kuala_Lumpur%2C_Digital_River_ePassporte_bank_card%2C_Malaysia.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "credit": "Vyacheslav Argenberg",
+    "licence": "CC BY 4.0",
+    "licence_url": "https://creativecommons.org/licenses/by/4.0",
+    "page": "https://commons.wikimedia.org/wiki/File:Kuala_Lumpur,_Digital_River_ePassporte_bank_card,_Malaysia.jpg",
+    "legende": "Digital River (DRIV) ePassporte bank card. Kuala Lumpur International Airport (KLIA), Malaysia.",
+    "source": "Wikimedia Commons",
+    "cle": "commons:File:Kuala Lumpur, Digital River ePassporte bank card, Malaysia.jpg"
+  },
+  "sources": [
+    {
+      "media": "immobilier-danger",
+      "titre": "Taux de crédit immobilier en janvier 2027",
+      "url": "https://www.immobilier-danger.com/taux-immobilier-janvier-2027.html"
+    }
+  ],
+  "modele": "groq/openai/gpt-oss-120b"
+}
