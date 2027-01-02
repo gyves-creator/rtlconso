@@ -58,5 +58,36 @@
       "Bonne nouvelle pour les automobilistes : le prix des carburants va continuer de baisser en Andorre en 2027",
       "Bonne nouvelle pour les automobilistes : le prix des carburants va continuer de baisser en Andorre pour 2027"
     ]
+  },
+  {
+    "titre": "Baisse du pouvoir d’achat réduit les étrennes en fin d’année",
+    "texte": "La baisse du pouvoir d’achat pousse de nombreux Français à réduire les étrennes, qu’il s’agisse d’un petit don ou d’un cadeau, notamment aux facteurs et aux gardiens d’immeuble. Cette tendance marque un changement dans la tradition de fin d’année.",
+    "rubrique": "prix-pouvoir-achat",
+    "publie_le": "2027-01-02T12:18:35+00:00",
+    "titres_sources": [
+      "Un petit don d’argent ou un cadeau permet de marquer la fin de l’année : avec la baisse du pouvoir d'achat, les étrennes sont de moins en moins importantes",
+      "Entre inflation et baisse du pouvoir d'achat, que devient la tradition des étrennes en Creuse ?",
+      "Un petit don d’argent ou un cadeau permet de marquer la fin de l’année : avec la baisse du pouvoir d'achat, les étrennes sont de moins en moins importantes"
+    ]
+  },
+  {
+    "titre": "Frappes contre l’Iran susceptibles d’alimenter la hausse des carburants",
+    "texte": "Les récentes frappes américaines contre l’Iran pourraient déclencher une hausse immédiate des prix des carburants dès le lundi suivant. Les analystes estiment que cet impact sur les coûts est quasiment automatique.",
+    "rubrique": "prix-pouvoir-achat",
+    "publie_le": "2027-01-02T12:18:35+00:00",
+    "titres_sources": [
+      "Quel impact sur le prix des carburants en Belgique après l’attaque américaine en Iran ? « Il y aura un effet sur les coûts, c’est quasiment automatique »",
+      "“C’est quasiment automatique” : vers une flambée du prix des carburants dès lundi après les frappes en Iran",
+      "Guerre au Moyen-Orient : doit-on s'attendre à une nouvelle hausse des prix des carburants ?"
+    ]
+  },
+  {
+    "titre": "Taxe automobile passe de 18 % à 18,9 % sur certaines garanties",
+    "texte": "Le taux de taxe appliqué à certaines garanties d’assurance automobile augmente de 18 % à 18,9 %. Cette majoration fiscale se distingue de l’éventuelle hausse des cotisations que les assurés peuvent constater.",
+    "rubrique": "banque-assurance",
+    "publie_le": "2027-01-02T12:18:35+00:00",
+    "titres_sources": [
+      "Assurance auto : êtes-vous touché par la hausse de taxe ?"
+    ]
   }
 ]
