@@ -1,0 +1,33 @@
+{
+  "slug": "ingenieur-arrete-sedhiou-escroquerie-telephonique-tiktok",
+  "titre": "Ingénieur arrêté à Sédhiou pour escroquerie téléphonique sur TikTok",
+  "chapeau": "Un ingénieur civil de 32 ans a été interpellé à Sédhiou pour une escroquerie présumée consistant à vendre de faux téléphones via TikTok en usurpant l’identité du commerçant Souhaibou Télécom. Les victimes, dont un acheteur d’un iPhone 14 Pro, ont versé la moitié du prix demandé avant que le fraudeur ne bloque tout contact et ne livre aucun appareil.",
+  "corps": "## Arrestation à Sédhiou\nLe 30 décembre 2026, un acheteur s’est déclaré victime d’une escroquerie liée à l’achat d’un iPhone 14 Pro et a porté plainte. Les gendarmes de la brigade territoriale de Sédhiou, sous la responsabilité de l’adjudant‑chef Marrico, ont localisé le suspect dans le quartier Moricounda et l’ont placé en garde à vue le 31 décembre. L’ingénieur en génie civil, identifié sous les initiales M. P., est poursuivi pour escroquerie par moyen de communication électronique et usurpation d’identité numérique.\n\n## Mode opératoire sur TikTok\nSous le pseudonyme « Cheikhouna », le prévenu a diffusé sur TikTok des annonces de vente de téléphones en se faisant passer pour le commerçant Souhaibou Télécom, utilisant le nom, le logo et des contenus audiovisuels du véritable établissement. Les annonces invitaient les internautes à verser un acompte équivalant à la moitié du prix du téléphone. Une fois le paiement reçu, le fraudeur bloquait les contacts des acheteurs et ne procédait à aucune livraison. Les investigations ont déjà permis d’identifier plusieurs autres victimes potentielles.\n\n## Enquête et démarches pour les victimes\nLes autorités ont informé le procureur de la République et poursuivent leurs investigations afin d’établir le nombre exact de plaignants et le préjudice financier global. Les consommateurs sont invités à vérifier l’authenticité des comptes et des offres commerciales avant tout paiement à distance et à signaler toute suspicion d’escroquerie sur la plateforme SignalConso.",
+  "mots_cles": [
+    "escroquerie",
+    "TikTok",
+    "usurpation d'identité",
+    "Sédhiou",
+    "téléphones"
+  ],
+  "rubrique": "arnaques-litiges",
+  "publie_le": "2027-01-02T13:18:45+00:00",
+  "photo": {
+    "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ad/Sedhiou_Waterfront.jpg/1280px-Sedhiou_Waterfront.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+    "credit": "Catjacket",
+    "licence": "CC0",
+    "licence_url": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+    "page": "https://commons.wikimedia.org/wiki/File:Sedhiou_Waterfront.jpg",
+    "legende": "A view of the town of Sedhou, Senegal, from the river ferry",
+    "source": "Wikimedia Commons",
+    "cle": "commons:File:Sedhiou Waterfront.jpg"
+  },
+  "sources": [
+    {
+      "media": "Lactuacho.com",
+      "titre": "Usurpation d’identité numérique, arnaque présumée sur TikTok : un ingénieur arrêté pour de fausses ventes de téléphones",
+      "url": "https://www.lactuacho.com/usurpation-didentite-numerique-arnaque-presumee-sur-tiktok-un-ingenieur-arrete-pour-de-fausses-ventes-de-telephones/"
+    }
+  ],
+  "modele": "groq/openai/gpt-oss-120b"
+}
